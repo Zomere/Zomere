@@ -1,0 +1,108 @@
+<!-- M4 NPC 对话引擎 v3：UI V3 星湖琉璃对话模板（ribbon 名牌 + 琉璃面板 + response 选项） -->
+<view class="chat-page page-turn" style="{{safeStyle}}">
+  <view class="back-btn" bindtap="goBack">‹ 镇上</view>
+
+  <!-- NPC 立绘区（旁白/系统隐藏） -->
+  <view class="hero-viewport">
+    <block wx:if="{{npc.hasFace && !pendingChoice}}">
+      <image class="npc-face" src="{{faceSrc}}" mode="aspectFit" binderror="onFaceError" />
+    </block>
+    <image wx:elif="{{pendingChoice && pendingChoice.face}}" class="npc-face" src="{{pendingChoice.face}}" mode="aspectFit" />
+    <view wx:else class="face-placeholder"></view>
+    <view class="hero-caption" wx:if="{{npc.role}}">
+      <text class="cap-name">{{npc.name}}</text>
+      <text class="cap-role">{{npc.role}}</text>
+    </view>
+  </view>
+
+  <!-- 对话面板：星湖琉璃 -->
+  <view class="dialogue-panel ornate-dark {{current.speaker === 'narrator' ? 'narration' : ''}} {{isWhisper ? 'whisper-mode' : ''}}">
+    <view class="frame-overlay"></view>
+    <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+
+    <!-- 说话人斜切名牌 -->
+    <view class="ribbon" wx:if="{{npc.name && current.speaker !== 'narrator' && current.speaker !== 'system'}}">
+      <view class="ribbon-inner"><text class="ribbon-name">{{npc.name}}</text><text class="ribbon-bond">羁绊 {{npc.bond}}{{npc.lvName ? ' · ' + npc.lvName : ''}}</text></view>
+    </view>
+    <view class="ribbon" wx:elif="{{current.speaker === 'system'}}">
+      <view class="ribbon-inner"><text class="ribbon-name">系统</text></view>
+    </view>
+
+    <!-- 常规台词 -->
+    <block wx:if="{{finished}}">
+      <view class="end-card">
+        <text class="end-mark">✦</text>
+        <text class="end-title">{{endTitle}}</text>
+        <text class="end-sub">这一段先到这里。</text>
+        <text class="end-note" wx:if="{{endNote}}">{{endNote}}</text>
+      </view>
+      <view class="panel-actions">
+        <view class="ornate-btn primary compact opt-center" bindtap="goBack">回到镇上 →</view>
+      </view>
+    </block>
+
+    <block wx:elif="{{!pendingChoice}}">
+      <!-- 台词打字机：点击可跳过 -->
+      <view class="npc-copy {{current.speaker === 'narrator' ? 'copy-narration' : ''}} {{isWhisper ? 'copy-whisper' : ''}}" bindtap="skipTyping">
+        {{current.displayText}}<text class="type-caret" wx:if="{{!textDone}}">▏</text>
+      </view>
+
+      <!-- 生活选项（台词放完后出现） -->
+      <view wx:if="{{textDone && current.choices.length}}" class="response-list">
+        <view
+          wx:for="{{current.choices}}"
+          wx:key="choice_id"
+          class="response {{index === 0 ? 'active' : ''}}"
+          bindtap="tapChoice"
+          data-id="{{item.choice_id}}"
+        ><text class="mark">✧</text><text class="resp-text">{{item.text}}</text></view>
+      </view>
+
+      <view wx:elif="{{textDone}}" class="panel-actions">
+        <view class="ornate-btn primary compact opt-center" bindtap="nextNode">继 续 →</view>
+      </view>
+      <view wx:else class="type-hint"><text>轻点台词可以跳过</text></view>
+    </block>
+
+    <!-- 选项后的 NPC 回应 -->
+    <block wx:else>
+      <view class="npc-copy">{{pendingChoice.text}}</view>
+      <view class="panel-actions">
+        <view class="ornate-btn primary compact opt-center" bindtap="continueAfterChoice">继 续 →</view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 星光收束：完成剧本瞬间，星芒绽起后收向左上（HUD 星数方向） -->
+  <view class="star-fx" wx:if="{{starFx}}">
+    <text class="star-fx-core">✦</text>
+    <text class="star-fx-label">已收进成长手帐</text>
+  </view>
+
+  <!-- NPC 内嵌情景题（当周有效 · 每题只推一次） -->
+  <view class="nq-mask" wx:if="{{npcQuiz}}">
+    <view class="nq-card">
+      <view class="nq-head">
+        <text class="nq-tag">情境一问</text>
+        <text class="nq-who">{{npcQuiz.npcName}} · {{npcQuiz.topic}}</text>
+      </view>
+      <text class="nq-q">{{npcQuiz.question}}</text>
+      <view class="nq-opt {{npcQuiz.picked === index ? 'on' : ''}} {{npcQuiz.result && index === npcQuiz.result.answer ? 'right' : ''}} {{npcQuiz.result && npcQuiz.picked === index && index !== npcQuiz.result.answer ? 'wrong' : ''}}"
+            wx:for="{{npcQuiz.options}}" wx:key="index" bindtap="pickNpcQuiz" data-idx="{{index}}">
+        <text class="nq-idx">{{['A','B','C','D'][index]}}</text>
+        <text class="nq-txt">{{item}}</text>
+      </view>
+
+      <block wx:if="{{npcQuiz.result}}">
+        <text class="nq-res {{npcQuiz.result.correct ? 'ok' : 'no'}}">{{npcQuiz.result.correct ? '答对了 · 这一层你听出来了' : '还差一点 · 老师会在课上讲评'}}</text>
+        <text class="nq-exp">{{npcQuiz.result.explain}}</text>
+        <view class="ornate-btn primary nq-btn" bindtap="closeNpcQuiz"><text>继续对话 →</text></view>
+      </block>
+      <view wx:else class="ornate-btn primary nq-btn {{npcQuiz.picked == null ? 'dim' : ''}}" bindtap="submitNpcQuiz"><text>确 定</text></view>
+      <text class="nq-foot">这道题本周有效，过期不补答；只有你自己和老师能看到你的选择。</text>
+    </view>
+  </view>
+</view>

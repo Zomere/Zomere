@@ -1,0 +1,26 @@
+════════════════════════════════════════════
+ 栖光镇后端 · Windows 本地启动说明（2026-11-23）
+════════════════════════════════════════════
+
+前提：已装 Python 3.10+（你的是 D:\python，3.14 ✓）和 MySQL 8（记住了 root 密码）
+
+第 1 步  装依赖（在本文件夹打开 cmd）：
+    D:\python\python.exe -m pip install -r requirements.txt
+
+第 2 步  配置数据库：
+    复制 .env.example 重命名为 .env
+    记事本打开，把 DB_PASSWORD=请填你的密码 改成你的 MySQL 密码
+
+第 3 步  建库建表（首次运行执行一次即可）：
+    D:\python\python.exe -m app.init_db --seed
+
+第 4 步  启动服务（或双击 start.bat）：
+    D:\python\python.exe -m uvicorn app.main:app --port 8000
+    看到"启动服务"即成功；浏览器开 http://127.0.0.1:8000/docs 可见接口文档
+
+第 5 步  看新版节气卡：
+    微信开发者工具打开 apps/miniprogram
+    → 详情 → 本地设置 → 勾选「不校验合法域名」→ 重新编译
+    → 进镇自动弹出的节气卡即新版成品图（带"致 你的昵称"）
+
+卡住了？把报错窗口截图发群里（或发给组长转 AI 助手）。

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env.local
+.env.*.local
+tests/artifacts/
+.DS_Store
+*.log
+
+# 仓库根 .gitignore 的 .env.* 会误伤本目录的 Vite 配置。
+# 以下文件仅含 VITE_USE_MOCK / VITE_API_BASE_URL 两个非敏感变量，
+# 不含任何密钥或账号，必须随代码提交，否则拉取后无法构建或无法出演示包。
+!.env.development
+!.env.production
+!.env.production.example
+!.env.demo

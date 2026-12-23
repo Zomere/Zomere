@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/bond/bond"
+  ],
+  "subpackages": [
+    {
+      "root": "packages/map",
+      "pages": [
+        "pages/map/map",
+        "pages/world/world"
+      ]
+    },
+    {
+      "root": "packages/tower",
+      "pages": [
+        "pages/tower"
+      ]
+    },
+    {
+      "root": "packages/role",
+      "pages": [
+        "pages/dialogue"
+      ]
+    },
+    {
+      "root": "packages/scene",
+      "pages": [
+        "pages/scene"
+      ]
+    }
+  ],
+  "preloadRule": {
+    "pages/login/login": {
+      "network": "all",
+      "packages": [
+        "packages/map"
+      ]
+    }
+  },
+  "window": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#1a2238"
+  },
+  "sitemapLocation": "sitemap.json"
+}

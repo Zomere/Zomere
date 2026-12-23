@@ -1,0 +1,65 @@
+【节气卡字体说明 · 必读】
+
+一、字体为什么重要
+卡面 5 处文字各有专用字体，缺一个就会"字形不像"：
+  标题「立春」      华文新魏 STXINWEI.TTF      ← 毛笔楷，最有辨识度
+  正文段落          思源宋体 Noto Serif SC      ← 你 Windows 上没有时临时用「中宋 STZHONGS」或宋体
+  引文、称呼胶囊    楷体 simkai.ttf             ← Windows 自带「楷体」
+  落款「栖光镇…」   华文行楷 STXINGKA.TTF      ← 你 Windows 自带「华文行楷」
+  印章「栖光镇印」  华文中宋 STZHONGS.TTF      ← Windows 自带（Office 安装）
+
+二、第一步：先自检（30 秒）
+在 D:\qiguangzhen\apps\server 打开黑窗口，执行：
+    D:\python\python.exe 检查字体.py
+看输出里每一档是 [原版] 还是 [替代] / [缺失]：
+  [原版] = 用的就是母版字体，字形一致；
+  [替代] = 用了别的字体，能出卡但字形有差异；
+  [缺失] = 没找到，会退到系统里最接近的字体。
+脚本最后还会真渲一张 static\cards\_fontcheck.jpg，
+打开它跟 new-chat《成品_jpg\01_立春.jpg》并排看，字形对不对一眼就知道。
+
+三、Windows 自带字体对照（大多数电脑已经有）
+| 字体文件 | Windows 里叫什么 | 一般怎么来 |
+|---|---|---|
+| STKAITI.TTF  | 华文楷体 / 楷体 | 系统自带（部分版本叫 simkai.ttf） |
+| STXINGKA.TTF | 华文行楷       | Office / WPS 安装时附带 |
+| STZHONGS.TTF | 华文中宋       | Office / WPS 安装时附带 |
+| STXINWEI.TTF | 华文新魏       | Office / WPS 安装时附带 |
+检查方法：打开「此电脑」→ 地址栏输入 C:\Windows\Fonts → 搜索框输入 华文 或 STXINWEI。
+
+四、缺字体怎么办（三种，按推荐顺序）
+【推荐】办法 1：装 Office/WPS 的字体包
+  这些字体是微软 Office / 金山 WPS 的附属字体，装了就有：
+  - 装一次 WPS（自带华文系列全部字体），或
+  - 只装字体：网上搜"华文新魏 ttf 下载"，下载后
+    右键 .ttf → 「安装」→ 装到 C:\Windows\Fonts 即可。
+  注意：这些是商业字体，只在自己电脑上做开发/演示用没问题，
+        不要打包进小程序或公开分发（会侵权）。
+
+办法 2：用开源替代字体（完全免费、可分发、适合上线服务器）
+    标题  → 马善政毛笔楷  MaShanZheng-Regular.ttf
+    正文  → 思源宋体      NotoSerifSC-Regular.otf
+    楷体  → 霞鹜文楷      LXGWWenKai-Regular.ttf
+    落款  → 马善政毛笔楷（同上）
+  下载后放进 D:\qiguangzhen\apps\server\fonts\ 目录（没有就新建），
+  渲染器会优先读这个目录，不用装到系统里。
+  Google Fonts 搜索 Ma Shan Zheng / Noto Serif SC / LXGW WenKai 即可下载。
+
+办法 3：从别的电脑拷
+  同事电脑有这些字体的话，直接把 C:\Windows\Fonts\STXINWEI.TTF 等
+  复制到 D:\qiguangzhen\apps\server\fonts\ 也能用（同样只限本地开发）。
+
+五、优先级顺序（渲染器怎么选字体）
+  D:\qiguangzhen\apps\server\fonts\   ← 最高优先，放开源/拷来的字体
+        ↓
+  C:\Windows\Fonts                    ← 系统安装的字体
+        ↓
+  系统其他字体目录 + 智能兜底          ← 保底，不会因缺字体崩溃
+
+  想临时换字体目录，可在 .env 里加：
+      QG_FONT_DIR=D:\我的字体
+      FONT_DIR=D:\我的字体
+
+六、一句话总结
+  你 Windows 上大概率已经有楷体、行楷、中宋（WPS/Office 附带），
+  只缺「华文新魏」和「思源宋体」。装上这两个，卡面就和母版一模一样。

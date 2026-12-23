@@ -1,0 +1,224 @@
+/* ══════════ 登录 / 启程页 ══════════ */
+page { background: #0d1226; }
+.login-page {
+  position: relative;
+  min-height: 100vh;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.night-sky {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(58, 82, 152, 0.55) 0%, rgba(16, 22, 48, 0.9) 52%, #0b1022 100%),
+    linear-gradient(180deg, #131a34 0%, #0c1124 60%, #080c18 100%);
+}
+/* 湖面的一点暖光，呼应星湖面板 */
+.night-glow {
+  position: fixed;
+  left: 50%;
+  bottom: 18%;
+  width: 620rpx;
+  height: 300rpx;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(255, 208, 138, 0.22), rgba(255, 208, 138, 0));
+  filter: blur(6px);
+  pointer-events: none;
+}
+.login-scroll { position: relative; z-index: 2; height: 100vh; }
+
+.brand { padding: 26rpx 40rpx 10rpx; text-align: center; }
+.brand-en {
+  display: block;
+  font-size: 22rpx;
+  letter-spacing: 0.26em;
+  color: rgba(214, 196, 160, 0.72);
+}
+.brand-cn {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 68rpx;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #ffe9bd;
+  text-shadow: 0 0 32rpx rgba(255, 197, 110, 0.45), 0 4rpx 16rpx rgba(0, 0, 0, 0.6);
+}
+.brand-sub {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 26rpx;
+  letter-spacing: 0.1em;
+  color: #c9b995;
+}
+
+/* 星湖主面板 */
+.panel-wrap { position: relative; margin: 18rpx 34rpx 0; }
+.panel { display: block; width: 100%; filter: drop-shadow(0 10rpx 30rpx rgba(0, 0, 0, 0.55)); }
+.panel-caption {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 9%;
+  text-align: center;
+  font-size: 25rpx;
+  letter-spacing: 0.16em;
+  color: rgba(255, 235, 200, 0.92);
+  text-shadow: 0 1rpx 8rpx rgba(0, 0, 0, 0.9);
+}
+
+/* 档案纸卡 */
+.id-card {
+  position: relative;
+  margin: 22rpx 34rpx 0;
+  padding: 30rpx 30rpx 26rpx;
+  border-radius: 22rpx;
+  background: linear-gradient(180deg, rgba(252, 244, 226, 0.97), rgba(242, 230, 205, 0.97));
+  border: 2rpx solid rgba(201, 162, 75, 0.65);
+  box-shadow: 0 14rpx 40rpx rgba(0, 0, 0, 0.38), inset 0 1rpx 0 rgba(255, 255, 255, 0.6);
+}
+.card-plate { position: relative; width: 300rpx; margin: -58rpx auto 12rpx; }
+.plate-img { display: block; width: 100%; }
+.plate-text {
+  position: absolute;
+  left: 0; right: 0;   top: 0; bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #3c2f1e;
+  text-shadow: 0 1rpx 0 rgba(255, 248, 226, 0.85);
+}
+
+.field { margin-top: 14rpx; }
+.field-label { display: block; font-size: 25rpx; color: #7a6247; letter-spacing: 0.1em; margin-bottom: 10rpx; }
+.field-input {
+  height: 88rpx;
+  padding: 0 22rpx;
+  border-radius: 14rpx;
+  background: rgba(255, 253, 246, 0.9);
+  border: 1rpx solid #d6c3a0;
+  font-size: 34rpx;
+  color: #43331f;
+}
+.ph { color: #b3a184; font-size: 29rpx; }
+
+.hero-strip { white-space: nowrap; }
+.hero-chip {
+  position: relative;
+  display: inline-block;
+  width: 108rpx;
+  margin-right: 14rpx;
+  text-align: center;
+  vertical-align: top;
+}
+.hero-ava {
+  width: 108rpx; height: 108rpx;
+  border-radius: 18rpx;
+  border: 3rpx solid rgba(190, 160, 110, 0.55);
+  box-sizing: border-box;
+  filter: saturate(0.92);
+}
+.hero-chip.on .hero-ava {
+  border-color: #c9a24b;
+  box-shadow: 0 0 0 3rpx rgba(201, 162, 75, 0.28), 0 6rpx 16rpx rgba(120, 84, 20, 0.28);
+  filter: none;
+}
+.hero-tag { display: block; margin-top: 6rpx; font-size: 23rpx; color: #8a7358; }
+.hero-chip.on .hero-tag { color: #9a742a; font-weight: 700; }
+.hero-check {
+  position: absolute;
+  right: -4rpx; top: -4rpx;
+  width: 34rpx; height: 34rpx;
+  border-radius: 50%;
+  background: #c9a24b;
+  color: #fff8e6;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  box-shadow: 0 2rpx 8rpx rgba(120, 84, 20, 0.4);
+}
+
+.privacy { display: flex; align-items: flex-start; gap: 12rpx; margin-top: 26rpx; }
+.privacy-dot {
+  width: 32rpx; height: 32rpx;
+  flex-shrink: 0;
+  margin-top: 2rpx;
+  border-radius: 8rpx;
+  border: 1rpx solid #b99a6c;
+  background: rgba(255, 253, 246, 0.9);
+  font-size: 24rpx;
+  color: #fff8e6;
+  text-align: center;
+  line-height: 30rpx;
+}
+.privacy-dot.on { background: #c9a24b; border-color: #b8892f; }
+.privacy-txt { font-size: 24rpx; line-height: 1.6; color: #7a6247; }
+
+.start-btn { position: relative; width: 420rpx; margin: 30rpx auto 0; }
+.start-btn-bg { display: block; width: 100%; filter: drop-shadow(0 8rpx 18rpx rgba(20, 30, 60, 0.4)); }
+.start-btn-text {
+  position: absolute;
+  left: 0; right: 0; top: 0; bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46rpx;
+  font-weight: 700;
+  font-family: "Kaiti SC","STKaiti","KaiTi","楷体",serif;
+  letter-spacing: 0.18em;
+  padding-left: 0.18em; /* letter-spacing 末尾多出一个字距，右移补偿 */
+  color: #fdf4dc;
+  text-shadow: 0 2rpx 6rpx rgba(10, 16, 40, 0.8);
+}
+.start-btn.dim { opacity: 0.62; }
+.continue-link {
+  display: block;
+  margin-top: 18rpx;
+  text-align: center;
+  font-size: 25rpx;
+  color: #9a7c4e;
+  text-decoration: underline;
+}
+
+.foot {
+  display: block;
+  text-align: center;
+  font-size: 23rpx;
+  color: rgba(190, 176, 148, 0.6);
+  padding: 26rpx 40rpx 10rpx;
+  letter-spacing: 0.06em;
+}
+
+
+/* 实名提示条：未填时醒目提醒，填好后转为安心的确认语 */
+.reg-tip {
+  margin: 0 0 6rpx;
+  padding: 12rpx 16rpx;
+  border-radius: 12rpx;
+  font-size: 23rpx;
+  line-height: 1.5;
+  color: #8a5a1e;
+  background: rgba(255, 240, 208, 0.92);
+  border: 1rpx solid rgba(201, 162, 75, 0.6);
+  text-align: center;
+}
+.reg-tip.done {
+  color: #35604f;
+  background: rgba(226, 243, 232, 0.92);
+  border-color: rgba(93, 153, 130, 0.5);
+}
+
+/* 班级选择：下拉显示班级名、提交班级代码；手输兜底 */
+.class-picker {
+  display: flex;
+  align-items: center;
+  min-height: 72rpx;
+}
+.class-picker.ph { color: rgba(190, 176, 148, 0.6); }
+.class-switch {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #9a7c4e;
+  text-decoration: underline;
+}

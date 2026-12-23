@@ -1,0 +1,53 @@
+#!/bin/sh
+# ============================================================
+# commit-msg 钩子：校验提交信息格式
+# 格式：<类型>(<模块>): <说明>
+# 例：  feat(xuhu): 心绪湖情绪记录页支持按周回顾
+# 安装：bash scripts/install-hooks.sh
+# 绕过：git commit --no-verify   （仅救急用，事后请补规范）
+# ============================================================
+
+MSG_FILE="$1"
+FIRST_LINE=$(head -n 1 "$MSG_FILE")
+
+# 合并 / 回滚 / 自动生成类提交直接放行
+case "$FIRST_LINE" in
+  "Merge "*|"Revert "*|"fixup!"*|"squash!"*|"Initial commit"*)
+    exit 0
+    ;;
+esac
+
+# 空提交信息放行给 git 自己报错
+if [ -z "$FIRST_LINE" ]; then
+  exit 0
+fi
+
+if ! printf '%s' "$FIRST_LINE" | grep -Eq '^(feat|fix|docs|style|refactor|perf|test|build|chore|revert)\([a-zA-Z0-9_-]+\): .+'; then
+  echo ""
+  echo "=============================================================="
+  echo "  提交信息格式不对，已拦下："
+  echo "      $FIRST_LINE"
+  echo ""
+  echo "  正确格式：  <类型>(<模块>): <说明>"
+  echo "  示例：      feat(xuhu): 心绪湖情绪记录页支持按周回顾"
+  echo "              fix(teacher): 修复任务发布后学生端不刷新"
+  echo "              docs(规范): 补充分支保护与合并规则"
+  echo ""
+  echo "  类型：feat fix docs style refactor perf test build chore revert"
+  echo "  模块：home xuhu gongfang zhujiao huixiang role assess"
+  echo "        common teacher server docs build"
+  echo ""
+  echo "  详细约定见：docs/规范/分支与提交规范.md"
+  echo "  救急可加 --no-verify 跳过（事后请补规范）"
+  echo "=============================================================="
+  echo ""
+  exit 1
+fi
+
+# 提醒：说明部分过短（少于 4 个字符）也给个警告
+DESC=$(printf '%s' "$FIRST_LINE" | sed -E 's/^[a-z]+\([a-zA-Z0-9_-]+\): *//')
+if [ ${#DESC} -lt 4 ]; then
+  echo "提示：本次提交说明过短（'$DESC'），下次请写清做了什么，方便回溯。"
+fi
+
+exit 0

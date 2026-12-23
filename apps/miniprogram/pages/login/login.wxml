@@ -1,0 +1,129 @@
+<!-- 登录 / 启程页：星湖夜色 + 定稿 UI 面板，选一位主角再进镇 -->
+<view class="login-page" style="padding-top: {{sat}}px; padding-bottom: {{sab + 18}}px;">
+  <view class="night-sky"></view>
+  <view class="night-glow"></view>
+
+  <scroll-view class="login-scroll" scroll-y>
+    <view class="brand">
+      <text class="brand-en">✦ T H E   T O W N   O F   Q I G U A N G ✦</text>
+      <text class="brand-cn">栖光镇</text>
+      <text class="brand-sub">十四段旅程，点亮属于你自己的星</text>
+    </view>
+
+    <!-- 定稿 UI：星湖主面板（登录主视觉） -->
+    <view class="panel-wrap">
+      <image class="panel" src="{{ui.panel}}" mode="aspectFill" style="height:{{imgH.panel}}px" bindload="onImgFix" data-sel=".panel" data-key="panel" />
+      <text class="panel-caption">夜航的船，会把你送到镇上</text>
+    </view>
+
+    <!-- 档案卡：名字 + 主角 + 隐私确认 -->
+    <view class="id-card">
+      <view class="card-plate">
+        <image class="plate-img" src="{{ui.plate}}" mode="aspectFill" style="height:{{imgH.plate}}px" bindload="onImgFix" data-sel=".plate-img" data-key="plate" />
+        <text class="plate-text">你 的 档 案</text>
+      </view>
+
+      <!-- 学号+姓名未填时的显式提示：不填就等于没做实名，不能默默放过去 -->
+      <view class="reg-tip {{canStart ? 'done' : ''}}">
+        {{canStart ? '身份已经核对过，随时可以启程' : '先填好学号和真实姓名，才能进镇（老师按名册核对）'}}
+      </view>
+
+      <view class="field">
+        <text class="field-label">班级</text>
+        <picker
+          wx:if="{{classes.length && !manualClass}}"
+          mode="selector"
+          range="{{classes}}"
+          range-key="name"
+          value="{{classIndex}}"
+          bindchange="onClassPick"
+        >
+          <view class="field-input class-picker {{className ? '' : 'ph'}}">{{className || '点我选择班级（辅导员建班后可见）'}}</view>
+        </picker>
+        <input
+          wx:else
+          class="field-input"
+          value="{{classId}}"
+          bindinput="onClassId"
+          maxlength="32"
+          placeholder="如 DEMO-01，由辅导员发放"
+          placeholder-class="ph"
+          confirm-type="next"
+        />
+        <text class="class-switch" bindtap="toggleManualClass">{{manualClass ? '改用班级列表选择 ↑' : (classes.length ? '列表里没有？手输班级代码 ↑' : '')}}</text>
+      </view>
+
+      <view class="field">
+        <text class="field-label">学号</text>
+        <input
+          class="field-input"
+          value="{{studentNo}}"
+          bindinput="onStudentNo"
+          type="number"
+          maxlength="12"
+          placeholder="输入你的学号（实名校验用）"
+          placeholder-class="ph"
+          confirm-type="next"
+        />
+      </view>
+
+      <view class="field">
+        <text class="field-label">真实姓名</text>
+        <input
+          class="field-input"
+          value="{{realName}}"
+          bindinput="onRealName"
+          maxlength="12"
+          placeholder="输入你的真实姓名（老师名册核对）"
+          placeholder-class="ph"
+          confirm-type="done"
+        />
+      </view>
+
+      <view class="field">
+        <text class="field-label">想被怎么称呼</text>
+        <input
+          class="field-input"
+          value="{{nick}}"
+          bindinput="onNick"
+          maxlength="8"
+          placeholder="写一个名字，空着就叫你旅人"
+          placeholder-class="ph"
+          confirm-type="done"
+        />
+      </view>
+
+      <view class="field">
+        <text class="field-label">选一位主角</text>
+        <scroll-view class="hero-strip" scroll-x enhanced show-scrollbar="{{false}}">
+          <view
+            wx:for="{{heroes}}"
+            wx:key="id"
+            class="hero-chip {{item.id === picked ? 'on' : ''}}"
+            bindtap="pickHero"
+            data-id="{{item.id}}"
+          >
+            <image class="hero-ava" src="{{item.avatar}}" mode="aspectFill" />
+            <text class="hero-tag">{{item.tag}}</text>
+            <view class="hero-check" wx:if="{{item.id === picked}}">✓</view>
+          </view>
+        </scroll-view>
+      </view>
+
+      <view class="privacy" bindtap="toggleAgree">
+        <view class="privacy-dot {{agreed ? 'on' : ''}}">{{agreed ? '✓' : ''}}</view>
+        <text class="privacy-txt">我知道：名字和作答只留在这台手机上，不会出现在任何对外文档里</text>
+      </view>
+
+      <!-- 定稿 UI：星湖主按钮 -->
+      <view class="start-btn {{agreed ? '' : 'dim'}}" bindtap="start">
+        <image class="start-btn-bg" src="{{ui.btn}}" mode="aspectFill" style="height:{{imgH.btn}}px" bindload="onImgFix" data-sel=".start-btn-bg" data-key="btn" />
+        <text class="start-btn-text">{{hasProfile ? '继 续 旅 程' : '启 程'}}</text>
+      </view>
+
+      <text class="continue-link" wx:if="{{hasProfile}}" bindtap="continueTrip">用上次的档案，直接回镇上 →</text>
+    </view>
+
+    <text class="foot">栖光镇 · 大学生心理成长平台 · 本页不索取手机号与学号</text>
+  </scroll-view>
+</view>

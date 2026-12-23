@@ -1,0 +1,13 @@
+{
+  "description": "栖光镇 · 前端Demo（解压后请把 projectname 改成带目录版本号，避免与旧版本目录冲突）",
+  "appid": "touristappid",
+  "projectname": "qiguang-town-demo-v12-35",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "urlCheck": false
+  },
+  "libVersion": "3.0.0"
+}

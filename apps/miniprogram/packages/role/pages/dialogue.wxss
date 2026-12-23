@@ -1,0 +1,243 @@
+/* 对话页 · UI V3 星湖琉璃对话模板（390 设计宽，px 基准） */
+.chat-page {
+  height: 100vh;
+  box-sizing: border-box;
+  /* 底部手势条/Home 条让位：真机 env() 常为 0，用 JS 实测值 */
+  padding-bottom: var(--sab, 0px);
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 50% 8%, rgba(255, 214, 140, 0.10), transparent 46%),
+    linear-gradient(180deg, #16324e 0%, #0b1c34 100%);
+}
+
+/* NPC 立绘区 */
+.hero-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: linear-gradient(90deg, rgba(7, 30, 54, 0.68), transparent 60%);
+}
+.npc-face {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  height: 96%;
+  width: 88%;
+}
+.face-placeholder { position: absolute; inset: 0; }
+.hero-caption {
+  position: absolute;
+  right: 19px;
+  top: calc(var(--capbottom, 82px) + 14px);
+  z-index: 1;
+  width: 42%;
+  text-align: right;
+  text-shadow: 0 2px 12px #000, 0 0 5px #051526;
+  display: flex;
+  flex-direction: column;
+}
+.cap-name { font-size: 17px; font-weight: 700; color: #ffdfaa; }
+.cap-role { font-size: 14.4px; line-height: 1.8; margin-top: 8px; color: #f6dfbd; }
+
+/* 对话面板：星湖琉璃（金纹角花来自 app.wxss .frame-overlay） */
+.dialogue-panel {
+  min-height: 168px;
+  margin: -18px 8px 0;
+  padding: 52px 24px 15px;  /* 顶部加高给内嵌名牌留位，名牌不再压金框角花 */
+  z-index: 2;
+  flex-shrink: 0;
+}
+.dialogue-panel.narration { background: linear-gradient(137deg, rgba(7,30,53,0.72), rgba(22,52,78,0.78) 50%, rgba(7,28,49,0.78)); }
+
+.ribbon {
+  position: absolute;
+  z-index: 3;
+  top: 12px;          /* 原先 -15px 悬在框外，正好盖住左上角花；改内嵌 */
+  left: 18px;
+  padding: 6px 15px;
+  border: 1px solid #f1d59b;
+  transform: skewX(-9deg);
+  background: linear-gradient(#2c5273, #0c2a42);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.53);
+  color: #ffdfa1;
+}
+.ribbon-inner { display: inline-block; transform: skewX(9deg); }
+.ribbon-name { display: inline-block; font-size: 17px; font-weight: 700; }
+.ribbon-bond { display: inline-block; font-size: 12px; margin-left: 5px; color: #e8cf9e; }
+
+.npc-copy {
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 5px 0 15px;
+  min-height: 57px;
+  color: #f3e7cd;
+  position: relative;
+  z-index: 3;
+}
+.copy-narration { color: #c9d6e4; font-style: italic; }
+
+.response-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+  z-index: 3;
+  margin-bottom: 6px;
+}
+.resp-text { flex: 1; }
+
+.panel-actions {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 3;
+  padding-bottom: 4px;
+}
+
+/* ── XM-1：余波体感小字（系统不评判，只在边缘轻声说一句）── */
+.copy-whisper {
+  font-style: italic;
+  color: #b9c8d8;
+  text-align: center;
+  letter-spacing: 0.06em;
+  font-size: 16px;
+  opacity: 0.92;
+}
+.whisper-mode { border-color: rgba(160, 190, 210, 0.35); }
+
+/* ── 事件收尾卡（不重播，直接回镇）── */
+.end-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 14px 8px 6px;
+  text-align: center;
+}
+.end-mark { font-size: 16px; color: #e8bd73; letter-spacing: 0.3em; }
+.end-title { font-size: 16px; color: #f3e6cf; letter-spacing: 0.12em; }
+.end-sub { font-size: 14.4px; color: #9fb2c6; }
+.end-note {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(232, 189, 115, 0.3);
+  font-size: 14.4px;
+  font-style: italic;
+  color: #c8d6e4;
+  line-height: 1.7;
+}
+
+/* ── 星光收束动画（完成剧本瞬间）── */
+.star-fx {
+  position: fixed;
+  left: 0; top: 0; right: 0; bottom: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  background: rgba(7, 18, 32, 0.38);
+  animation: fxFade 1.7s ease both;
+}
+.star-fx-core {
+  font-size: 64px;
+  color: #ffd98a;
+  text-shadow: 0 0 30px rgba(255, 217, 138, 0.9), 0 2px 14px rgba(0, 0, 0, 0.6);
+  animation: starBurst 1.7s ease both;
+}
+.star-fx-label {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #ffe9bf;
+  letter-spacing: 0.22em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+  animation: fxLabel 1.7s ease both;
+}
+@keyframes starBurst {
+  0%   { transform: scale(0.2); opacity: 0; }
+  30%  { transform: scale(1.55); opacity: 1; }
+  60%  { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(0.55) translate(80px, -170px); opacity: 0; }
+}
+@keyframes fxFade {
+  0% { opacity: 0; } 18% { opacity: 1; } 78% { opacity: 1; } 100% { opacity: 0; }
+}
+@keyframes fxLabel {
+  0% { opacity: 0; transform: translateY(8px); }
+  25% { opacity: 1; transform: translateY(0); }
+  75% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* ── 打字机光标与跳过提示 ── */
+.type-caret {
+  color: rgba(255, 227, 169, 0.9);
+  animation: caret-blink 0.8s step-end infinite;
+}
+@keyframes caret-blink {
+  50% { opacity: 0; }
+}
+.type-hint {
+  text-align: right;
+  padding: 6px 4px 2px;
+}
+.type-hint text {
+  font-size: 12px;
+  color: rgba(214, 189, 140, 0.6);
+}
+
+/* ── NPC 内嵌情景题 ── */
+.nq-mask {
+  position: fixed; left: 0; top: 0; right: 0; bottom: 0;
+  z-index: 90;
+  background: rgba(10,16,28,0.62);
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 18px;
+}
+.nq-card {
+  width: 100%;
+  max-height: 76vh;
+  overflow-y: auto;
+  padding: 16px 15px 14px;
+  border-radius: 15px;
+  border: 1px solid rgba(201,162,75,0.55);
+  background: linear-gradient(180deg, #fdf6e4, #efe0c2);
+  box-shadow: inset 0 0 0 1px rgba(255,252,242,0.75), 0 14px 34px rgba(0,0,0,0.42);
+}
+.nq-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 9px; }
+.nq-tag { font-size: 13.2px; font-weight: 700; color: #8a5a1e; letter-spacing: 0.14em; }
+.nq-who { font-size: 11.4px; color: #97795a; }
+.nq-q {
+  display: block;
+  font-size: 15.6px; line-height: 1.7;
+  color: #4b3826;
+  font-family: "Kaiti SC","STKaiti","KaiTi","楷体",serif;
+}
+.nq-opt {
+  display: flex; gap: 8px; align-items: flex-start;
+  margin-top: 8px; padding: 9px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(160,124,70,0.42);
+  background: rgba(255,252,244,0.8);
+}
+.nq-opt.on { border-color: #b8892f; background: rgba(252,240,212,0.95); box-shadow: inset 0 0 0 1px rgba(216,182,118,0.6); }
+.nq-opt.right { border-color: #4f8a6a; background: rgba(226,244,232,0.95); }
+.nq-opt.wrong { border-color: #b06a5a; background: rgba(250,232,226,0.95); }
+.nq-idx { font-size: 12px; font-weight: 700; color: #a3805a; line-height: 1.6; }
+.nq-txt { flex: 1; font-size: 13.8px; line-height: 1.6; color: #54402c; }
+.nq-res { display: block; margin-top: 12px; font-size: 14.4px; font-weight: 700; }
+.nq-res.ok { color: #35705a; }
+.nq-res.no { color: #97543f; }
+.nq-exp {
+  display: block; margin-top: 7px; padding-top: 8px;
+  border-top: 1px dashed rgba(160,124,70,0.45);
+  font-size: 13.2px; line-height: 1.75; color: #6b563f;
+  font-family: "Kaiti SC","STKaiti","KaiTi","楷体",serif;
+}
+.nq-btn { display: flex; width: 100%; box-sizing: border-box; margin-top: 12px; }
+.nq-btn.dim { opacity: 0.6; }
+.nq-foot { display: block; margin-top: 8px; text-align: center; font-size: 10.2px; color: #9a8467; line-height: 1.6; }

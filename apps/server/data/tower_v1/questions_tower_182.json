@@ -1,0 +1,7104 @@
+{
+  "schema_version": "1.0",
+  "question_count": 182,
+  "questions": [
+    {
+      "question_id": "QG.S01.T01.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "自我意识结构",
+      "stem": "“我发现自己在陌生人面前容易紧张”主要体现自我意识的哪一方面？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自我认知"
+        },
+        {
+          "key": "B",
+          "text": "自我体验"
+        },
+        {
+          "key": "C",
+          "text": "自我调控"
+        },
+        {
+          "key": "D",
+          "text": "他人评价"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "自我认知",
+      "explanation": "识别自身的心理特点，属于对自己的认识；紧张本身是情绪体验，题干强调的是“发现”。",
+      "source_reference": "第三章·第一节 自我意识概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T02.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "自我体验",
+      "stem": "“因为这次表达不流畅，我感到很羞愧”中的“羞愧”主要属于哪一维度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自我认知"
+        },
+        {
+          "key": "B",
+          "text": "自我体验"
+        },
+        {
+          "key": "C",
+          "text": "自我调控"
+        },
+        {
+          "key": "D",
+          "text": "自我监测记录"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "自我体验",
+      "explanation": "羞愧是一种针对自身的情感体验，属于自我体验。",
+      "source_reference": "第三章·第一节 自我意识概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T03.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "自我调控",
+      "stem": "哪种做法最直接体现自我调控？",
+      "options": [
+        {
+          "key": "A",
+          "text": "比较自己和同学的成绩"
+        },
+        {
+          "key": "B",
+          "text": "注意到自己有点失落"
+        },
+        {
+          "key": "C",
+          "text": "按新计划提前练习发言"
+        },
+        {
+          "key": "D",
+          "text": "猜测别人对自己的评价"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "按新计划提前练习发言",
+      "explanation": "自我调控强调根据目标与反馈对行为作出调整。",
+      "source_reference": "第三章·第三节 自我意识的偏差与调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T04.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "事实与评价",
+      "stem": "哪一句最接近可以核对的行为事实？",
+      "options": [
+        {
+          "key": "A",
+          "text": "我一点团队精神也没有"
+        },
+        {
+          "key": "B",
+          "text": "我上周两次未按约定提交分工结果"
+        },
+        {
+          "key": "C",
+          "text": "我永远不擅长合作"
+        },
+        {
+          "key": "D",
+          "text": "大家一定觉得我不可靠"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "我上周两次未按约定提交分工结果",
+      "explanation": "具体时间与可观察行为更容易核查；其他选项包含概括判断或推测。",
+      "source_reference": "第三章·第三节 自我意识的偏差与调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T05.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "归因与整体评价",
+      "stem": "一位学生某次竞选落选后说“我毫无价值”。更恰当的判断是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这反映了一次结果被扩大成整体自我评价"
+        },
+        {
+          "key": "B",
+          "text": "这证明他确实缺少能力"
+        },
+        {
+          "key": "C",
+          "text": "这说明竞选结果决定人格"
+        },
+        {
+          "key": "D",
+          "text": "这意味着以后不该参与活动"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "这反映了一次结果被扩大成整体自我评价",
+      "explanation": "一次竞选结果不能推导出个体的整体价值。",
+      "source_reference": "第三章·第三节 自我意识的偏差与调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T06.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "乔哈里窗开放区",
+      "stem": "在乔哈里窗模型中，“自己知道、他人也知道”的信息属于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "隐藏区"
+        },
+        {
+          "key": "B",
+          "text": "盲目区"
+        },
+        {
+          "key": "C",
+          "text": "未知区"
+        },
+        {
+          "key": "D",
+          "text": "开放区"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "开放区",
+      "explanation": "开放区指自己和他人都了解的部分。",
+      "source_reference": "第三章·第一节 自我意识概述（乔哈里窗理论）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T07.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "乔哈里窗盲目区",
+      "stem": "朋友反馈“你在讨论时常常不自觉打断别人”，而你此前没有察觉。该信息原本更接近？",
+      "options": [
+        {
+          "key": "A",
+          "text": "盲目区"
+        },
+        {
+          "key": "B",
+          "text": "开放区"
+        },
+        {
+          "key": "C",
+          "text": "隐藏区"
+        },
+        {
+          "key": "D",
+          "text": "未知区"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "盲目区",
+      "explanation": "自己不知、他人已观察到的行为更接近盲目区。",
+      "source_reference": "第三章·第一节 自我意识概述（乔哈里窗理论）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T08.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "乔哈里窗隐藏区",
+      "stem": "哪种做法更符合乔哈里窗的合理应用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把私人经历全部公布才能成长"
+        },
+        {
+          "key": "B",
+          "text": "把别人的反馈全部当成事实"
+        },
+        {
+          "key": "C",
+          "text": "自主决定哪些私人信息适合分享"
+        },
+        {
+          "key": "D",
+          "text": "只看别人评价，不看自己的体验"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "自主决定哪些私人信息适合分享",
+      "explanation": "自我了解可以通过反馈与选择性分享增进，但不存在必须披露隐私的要求。",
+      "source_reference": "第三章·第一节 自我意识概述（乔哈里窗理论）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T09.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "自我同一性探索",
+      "stem": "面对专业选择仍不确定的学生，哪种做法更符合自我探索？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻沿用所有人的决定"
+        },
+        {
+          "key": "B",
+          "text": "结合信息、体验和反思逐步形成选择"
+        },
+        {
+          "key": "C",
+          "text": "因为暂时迷茫就停止所有尝试"
+        },
+        {
+          "key": "D",
+          "text": "将一次测评结果当作永久结论"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "结合信息、体验和反思逐步形成选择",
+      "explanation": "自我同一性涉及探索与承诺，不确定时期可以开展现实探索。",
+      "source_reference": "第三章·第一节 自我意识概述（自我同一性理论）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T10.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "自我评价",
+      "stem": "他人对自己提出不同意见时，较合理的做法是什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立即改变整个人生规划"
+        },
+        {
+          "key": "B",
+          "text": "一律忽略负面意见"
+        },
+        {
+          "key": "C",
+          "text": "只接受赞美"
+        },
+        {
+          "key": "D",
+          "text": "结合具体行为和证据判断哪些反馈有帮助"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "结合具体行为和证据判断哪些反馈有帮助",
+      "explanation": "外部反馈是认识自我的材料，但需要和行为证据、个人经验一起判断。",
+      "source_reference": "第三章·第三节 自我意识的偏差与调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T11.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "现实我与理想我",
+      "stem": "现实表现与理想目标存在差距时，较有建设性的第一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把目标拆解并确定一个可观察的改进行动"
+        },
+        {
+          "key": "B",
+          "text": "要求自己立刻达到理想状态"
+        },
+        {
+          "key": "C",
+          "text": "只反复想象目标"
+        },
+        {
+          "key": "D",
+          "text": "因为存在差距而否定全部能力"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "把目标拆解并确定一个可观察的改进行动",
+      "explanation": "识别差距后，采取具体行动比笼统自责更适合后续评估。",
+      "source_reference": "第三章·第三节与人生使用说明书",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T12.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "WDEP评估",
+      "stem": "WDEP中“我现在采取的方法真的有助于实现我想要的吗？”对应哪个环节？",
+      "options": [
+        {
+          "key": "A",
+          "text": "W：愿望"
+        },
+        {
+          "key": "B",
+          "text": "D：当前行为"
+        },
+        {
+          "key": "C",
+          "text": "E：评估"
+        },
+        {
+          "key": "D",
+          "text": "P：计划"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "E：评估",
+      "explanation": "E（Evaluation）关注当前行为的有效性及责任性。",
+      "source_reference": "第三章·人生使用说明书：WDEP",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S01.T13.V1",
+      "star_id": "S01",
+      "star_name": "自我认知",
+      "semester": 1,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "WDEP行动计划",
+      "stem": "哪一条最符合可执行的下一步计划？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等自己完全不紧张再开始"
+        },
+        {
+          "key": "B",
+          "text": "下次讨论前用5分钟列出两个发言要点"
+        },
+        {
+          "key": "C",
+          "text": "今后再也不能犯错"
+        },
+        {
+          "key": "D",
+          "text": "希望同伴马上改变看法"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "下次讨论前用5分钟列出两个发言要点",
+      "explanation": "具体行动包含任务与时间，且主要由本人可控制。",
+      "source_reference": "第三章·人生使用说明书：WDEP",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T01.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "情绪的信号功能",
+      "stem": "某同学收到一封重要邮件后突然感到紧张。首先可以怎样理解这种情绪？",
+      "options": [
+        {
+          "key": "A",
+          "text": "紧张必然说明危险已经发生"
+        },
+        {
+          "key": "B",
+          "text": "情绪可能提示这件事对他有重要意义"
+        },
+        {
+          "key": "C",
+          "text": "紧张证明他不适合承担任务"
+        },
+        {
+          "key": "D",
+          "text": "应立即压住紧张才能处理邮件"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "情绪可能提示这件事对他有重要意义",
+      "explanation": "情绪有提示需要、变化和重要事件的信号作用；出现紧张不能直接推出危险或能力不足。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T02.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心境与激情",
+      "stem": "某人连续几天心情低落，但没有一次特别强烈的情绪爆发。这种相对持续、弥散的状态更接近？",
+      "options": [
+        {
+          "key": "A",
+          "text": "心境"
+        },
+        {
+          "key": "B",
+          "text": "激情"
+        },
+        {
+          "key": "C",
+          "text": "突发应激反应"
+        },
+        {
+          "key": "D",
+          "text": "人格障碍"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "心境",
+      "explanation": "心境通常持续时间较长、强度相对较低，并能给多项活动染上情绪色彩。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T03.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "情绪的社会沟通功能",
+      "stem": "为什么观察他人说话时的语气和表情，有助于沟通？",
+      "options": [
+        {
+          "key": "A",
+          "text": "非语言线索能百分之百揭示真实想法"
+        },
+        {
+          "key": "B",
+          "text": "表情比说话内容永远可信"
+        },
+        {
+          "key": "C",
+          "text": "情绪表达可提供交流线索，但仍需结合语境核对"
+        },
+        {
+          "key": "D",
+          "text": "只看表情就可以判断人格类型"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "情绪表达可提供交流线索，但仍需结合语境核对",
+      "explanation": "情绪具有社会沟通功能，但线索不是读心术，推断应结合情境与沟通核对。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T04.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "情绪ABCDE中的信念",
+      "stem": "同样收到“请修改报告”的反馈，小甲认为“我彻底失败了”，小乙认为“我知道哪里需要改”。ABCDE模型特别提示两人反应差异与什么有关？",
+      "options": [
+        {
+          "key": "A",
+          "text": "邮件的字数"
+        },
+        {
+          "key": "B",
+          "text": "给反馈的时间"
+        },
+        {
+          "key": "C",
+          "text": "两人的座位"
+        },
+        {
+          "key": "D",
+          "text": "他们对事件的解释和信念"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "他们对事件的解释和信念",
+      "explanation": "ABCDE关注事件之后的信念如何影响情绪和行为反应。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T05.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "认知重评",
+      "stem": "室友没回应问候，你立刻想到“他讨厌我”。哪一步更符合认知重评？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求室友立即承认故意冷落"
+        },
+        {
+          "key": "B",
+          "text": "检视还有没有“没听见、心不在焉”等解释"
+        },
+        {
+          "key": "C",
+          "text": "逼自己相信室友一定喜欢你"
+        },
+        {
+          "key": "D",
+          "text": "宣布以后永不主动问候"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "检视还有没有“没听见、心不在焉”等解释",
+      "explanation": "认知重评是对原有解释进行证据检查并考虑其他可能，而不是无条件积极想象。",
+      "source_reference": "第六章·第三节 常见不良情绪及自我调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T06.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "情绪表达与压抑",
+      "stem": "朋友说“我很生气，但我不想冲动发消息”。哪种回应更有助于情绪管理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "生气是不成熟的表现"
+        },
+        {
+          "key": "B",
+          "text": "想生气就立刻发出去才真实"
+        },
+        {
+          "key": "C",
+          "text": "先承认情绪，再决定何时、如何沟通"
+        },
+        {
+          "key": "D",
+          "text": "以后不要再与对方说话"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "先承认情绪，再决定何时、如何沟通",
+      "explanation": "情绪出现与行为选择可以分开；调节是增加选择空间，不要求否认情绪。",
+      "source_reference": "第六章·第三节 常见不良情绪及自我调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T07.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "呼吸放松",
+      "stem": "讨论前紧张、呼吸急促，但仍能够参与活动。下列哪种做法更符合教材介绍的放松练习？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在安全处尝试缓慢、舒适的呼吸，不强迫屏息"
+        },
+        {
+          "key": "B",
+          "text": "快速连续深呼吸直到头晕"
+        },
+        {
+          "key": "C",
+          "text": "认为呼吸练习能解决所有心理疾病"
+        },
+        {
+          "key": "D",
+          "text": "完全不理会身体不适"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "在安全处尝试缓慢、舒适的呼吸，不强迫屏息",
+      "explanation": "呼吸放松是日常调节工具，应舒适、适度使用，不能替代必要的医学评估。",
+      "source_reference": "第六章·第三节 常见不良情绪及自我调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T08.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "正念练习",
+      "stem": "做正念呼吸时，注意力不断跑到明天的考试上。较合适的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "认定自己没有正念天赋"
+        },
+        {
+          "key": "B",
+          "text": "努力把所有念头彻底清空"
+        },
+        {
+          "key": "C",
+          "text": "因为走神而惩罚自己延长练习"
+        },
+        {
+          "key": "D",
+          "text": "觉察走神，再温和地把注意力带回呼吸"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "觉察走神，再温和地把注意力带回呼吸",
+      "explanation": "正念练习重在觉察与重新定向注意，走神本身不代表失败。",
+      "source_reference": "第六章·第三节 常见不良情绪及自我调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T09.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "情绪与身体反应",
+      "stem": "小华在公开发言前手心出汗、心跳加快。对此更严谨的理解是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这些变化足以证明他患有焦虑障碍"
+        },
+        {
+          "key": "B",
+          "text": "它们可能是情绪唤醒的身体表现，需结合情境理解"
+        },
+        {
+          "key": "C",
+          "text": "只要有生理反应就必须停止活动"
+        },
+        {
+          "key": "D",
+          "text": "情绪与身体完全无关"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "它们可能是情绪唤醒的身体表现，需结合情境理解",
+      "explanation": "情绪常伴随生理变化；单次表现不能据此作临床诊断。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T10.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "注意力转移",
+      "stem": "在反复争论中越想越生气，短暂离开现场散步的主要作用可能是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "证明对方观点一定错误"
+        },
+        {
+          "key": "B",
+          "text": "意味着今后不必解决分歧"
+        },
+        {
+          "key": "C",
+          "text": "暂停反应并调整状态，以便稍后处理问题"
+        },
+        {
+          "key": "D",
+          "text": "保证争论再也不会发生"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "暂停反应并调整状态，以便稍后处理问题",
+      "explanation": "适度转移注意力可降低即时激活，但必要的沟通和问题解决仍需后续进行。",
+      "source_reference": "第六章·第三节 常见不良情绪及自我调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T11.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "情绪调节的效果",
+      "stem": "某人练习了放松，依然觉得失望，但没有冲动辞职，还安排次日讨论。怎样评价更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "调节完全失败，因为失望还在"
+        },
+        {
+          "key": "B",
+          "text": "调节成功就应当再也不难过"
+        },
+        {
+          "key": "C",
+          "text": "只要控制住行动，就无须关注情绪"
+        },
+        {
+          "key": "D",
+          "text": "能够较稳妥地作出行为选择，说明练习可能产生了帮助"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "能够较稳妥地作出行为选择，说明练习可能产生了帮助",
+      "explanation": "情绪调节不以消灭负面情绪为唯一目标，也关注是否改善行为选择。",
+      "source_reference": "第六章·人生使用说明书：情绪的行为干预",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T12.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "反复情绪困扰的求助",
+      "stem": "同学持续数周明显低落，学习和生活功能受影响。哪种做法最适当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "支持其联系校内心理服务或专业医疗资源"
+        },
+        {
+          "key": "B",
+          "text": "只让他坚持正念，不必考虑其他帮助"
+        },
+        {
+          "key": "C",
+          "text": "要求他承诺从此保持快乐"
+        },
+        {
+          "key": "D",
+          "text": "根据聊天内容直接认定具体诊断"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "支持其联系校内心理服务或专业医疗资源",
+      "explanation": "持续困扰并影响功能时，需要鼓励专业评估；游戏练习不能取代专业支持。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S02.T13.V1",
+      "star_id": "S02",
+      "star_name": "情绪管理",
+      "semester": 2,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "选择替代行为",
+      "stem": "小林收到批评后想立刻退出小组。符合“行为影响情绪”思路的下一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "假装自己没被批评"
+        },
+        {
+          "key": "B",
+          "text": "先暂停回复、整理具体修改点，再决定如何与组员沟通"
+        },
+        {
+          "key": "C",
+          "text": "把所有人都拉黑"
+        },
+        {
+          "key": "D",
+          "text": "为避免再次受伤再也不参与小组"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "先暂停回复、整理具体修改点，再决定如何与组员沟通",
+      "explanation": "教材强调从可选择的行为入手，如暂停、澄清和具体行动，为情绪调节创造条件。",
+      "source_reference": "第六章·人生使用说明书：情绪的行为干预",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T01.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "压力反应的多维性",
+      "stem": "压力出现时，哪组现象最能体现压力反应可能涉及不同层面？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只影响考试分数"
+        },
+        {
+          "key": "B",
+          "text": "只影响人的想法"
+        },
+        {
+          "key": "C",
+          "text": "可能同时影响身体、情绪和行为"
+        },
+        {
+          "key": "D",
+          "text": "只有产生疾病才算压力"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "可能同时影响身体、情绪和行为",
+      "explanation": "教材将压力反应分为生理、心理等层面，个体表现可能不同。",
+      "source_reference": "第九章·第一节 压力概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T02.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "内在与外在压力源",
+      "stem": "哪项更接近内在压力源？",
+      "options": [
+        {
+          "key": "A",
+          "text": "学校临时调整考试日期"
+        },
+        {
+          "key": "B",
+          "text": "自己坚持“任何任务都必须一次满分”"
+        },
+        {
+          "key": "C",
+          "text": "宿舍停水"
+        },
+        {
+          "key": "D",
+          "text": "交通延误"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "自己坚持“任何任务都必须一次满分”",
+      "explanation": "僵化的自我要求属于内在压力源；其他选项主要是外部事件。",
+      "source_reference": "第九章·第一节 压力概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T03.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "压力不一定有害",
+      "stem": "有关压力与表现的关系，哪种说法更严谨？",
+      "options": [
+        {
+          "key": "A",
+          "text": "所有压力越高越好"
+        },
+        {
+          "key": "B",
+          "text": "压力一定损害所有人"
+        },
+        {
+          "key": "C",
+          "text": "只要不抱怨就没有压力"
+        },
+        {
+          "key": "D",
+          "text": "压力的影响与程度、情境、资源和应对方式有关"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "压力的影响与程度、情境、资源和应对方式有关",
+      "explanation": "压力对个体的影响具有情境性，不能作全有或全无的断言。",
+      "source_reference": "第九章·第一节 压力概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T04.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "识别可控因素",
+      "stem": "本周三门课同时布置作业。哪一项最有可能由学生直接调整？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每位教师的评分偏好"
+        },
+        {
+          "key": "B",
+          "text": "其他同学是否焦虑"
+        },
+        {
+          "key": "C",
+          "text": "自己任务排序与启动时间"
+        },
+        {
+          "key": "D",
+          "text": "考试范围由谁决定"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "自己任务排序与启动时间",
+      "explanation": "关注自己能够调整的具体安排，能减少对不可控事项的无效耗费。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T05.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "压力源与压力反应",
+      "stem": "小周因准备汇报而失眠，认为“失眠本身就是老师给我的任务”。这里混淆了哪两项？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外部任务与自身压力反应"
+        },
+        {
+          "key": "B",
+          "text": "学习动机与社会支持"
+        },
+        {
+          "key": "C",
+          "text": "短期目标与长期计划"
+        },
+        {
+          "key": "D",
+          "text": "专业能力与兴趣"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "外部任务与自身压力反应",
+      "explanation": "任务是可能的压力源，失眠是可能出现的反应，二者应加以区分。",
+      "source_reference": "第九章·第一节 压力概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T06.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "问题解决策略",
+      "stem": "组内分工不清导致临近截止日期仍无进展。哪项更偏向问题解决式应对？",
+      "options": [
+        {
+          "key": "A",
+          "text": "仅反复抱怨没人帮忙"
+        },
+        {
+          "key": "B",
+          "text": "重新明确任务、负责人和交付时间"
+        },
+        {
+          "key": "C",
+          "text": "假装截止日期不存在"
+        },
+        {
+          "key": "D",
+          "text": "用熬夜惩罚自己"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "重新明确任务、负责人和交付时间",
+      "explanation": "厘清任务和角色直接作用于压力情境，属于问题解决取向。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T07.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "恢复性行为",
+      "stem": "赶报告的同学连续两天减少睡眠，效率越来越差。哪项调整更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再加两杯咖啡并取消进食"
+        },
+        {
+          "key": "B",
+          "text": "只要意志坚定就无需休息"
+        },
+        {
+          "key": "C",
+          "text": "把短暂休息视为懒惰"
+        },
+        {
+          "key": "D",
+          "text": "保留必要休息，并重估任务时间与优先级"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "保留必要休息，并重估任务时间与优先级",
+      "explanation": "压力管理同时包括任务安排与恢复资源，持续剥夺休息可能加重负担。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T08.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "社会支持",
+      "stem": "小陈对小组展示感到无从下手，下列哪项属于合理寻求社会支持？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让同学替自己完成并冒名提交"
+        },
+        {
+          "key": "B",
+          "text": "只在朋友圈发牢骚而不说明需要"
+        },
+        {
+          "key": "C",
+          "text": "向老师询问评价标准，向组员商量分工"
+        },
+        {
+          "key": "D",
+          "text": "因担心被拒绝，取消全部求助"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "向老师询问评价标准，向组员商量分工",
+      "explanation": "社会支持包括信息、情感和实际协作；请求应清晰并尊重边界。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T09.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "挫折后的归因",
+      "stem": "一次面试失败后说“我做任何事都没希望”。最合适的第一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "区分具体失败与对全部能力的概括，查看可改进信息"
+        },
+        {
+          "key": "B",
+          "text": "要求自己绝不失落"
+        },
+        {
+          "key": "C",
+          "text": "直接断定面试官有恶意"
+        },
+        {
+          "key": "D",
+          "text": "立即放弃所有求职"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "区分具体失败与对全部能力的概括，查看可改进信息",
+      "explanation": "由单一挫折推及整体能力属于过度概括；分析具体反馈更有行动价值。",
+      "source_reference": "第九章·第二节 挫折概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T10.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "情绪处理与任务处理",
+      "stem": "临近期末既焦虑又有大量未完成任务。哪种组合更周全？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只练放松，任务不用动"
+        },
+        {
+          "key": "B",
+          "text": "拆解一个待办并安排可行的休息或放松"
+        },
+        {
+          "key": "C",
+          "text": "只增加学习时长，忽略身体信号"
+        },
+        {
+          "key": "D",
+          "text": "要求同学承担自己的全部任务"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "拆解一个待办并安排可行的休息或放松",
+      "explanation": "问题处理与情绪调节可以并行，相互支持。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T11.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "压力边界沟通",
+      "stem": "知远同时承担四项工作，又接到新请求。哪种回应最负责任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立即答应以免别人失望"
+        },
+        {
+          "key": "B",
+          "text": "全部拒绝且不说明"
+        },
+        {
+          "key": "C",
+          "text": "先确认完成条件与时间，说明目前容量，再协商优先级"
+        },
+        {
+          "key": "D",
+          "text": "先接下，再等超时才告诉对方"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "先确认完成条件与时间，说明目前容量，再协商优先级",
+      "explanation": "明确边界并协商工作量，可减少过量承诺和冲突。",
+      "source_reference": "第九章·人生使用说明书：压力解码与现实选择",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T12.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "计划未完成的修订",
+      "stem": "减压计划连续两天没做到，怎样调整更符合教材的行动导向？",
+      "options": [
+        {
+          "key": "A",
+          "text": "据执行记录找阻碍，把动作缩小并重新安排"
+        },
+        {
+          "key": "B",
+          "text": "为保连续天数补填已完成"
+        },
+        {
+          "key": "C",
+          "text": "认为自己意志薄弱无法改变"
+        },
+        {
+          "key": "D",
+          "text": "立刻增加三倍任务"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "据执行记录找阻碍，把动作缩小并重新安排",
+      "explanation": "通过反馈修订环境、目标与难度，比造假或自责更可持续。",
+      "source_reference": "第九章·人生使用说明书：压力解码与现实选择",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S03.T13.V1",
+      "star_id": "S03",
+      "star_name": "压力应对",
+      "semester": 2,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "应对边界与求助",
+      "stem": "朋友因压力出现明显功能下降，并表达“完全扛不住了”。哪种回应最适合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "告诉他只需再坚强一点"
+        },
+        {
+          "key": "B",
+          "text": "要求保密，避免找老师"
+        },
+        {
+          "key": "C",
+          "text": "以游戏题目判定是否患病"
+        },
+        {
+          "key": "D",
+          "text": "认真倾听并鼓励联系校内或专业支持，必要时及时寻求紧急帮助"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "认真倾听并鼓励联系校内或专业支持，必要时及时寻求紧急帮助",
+      "explanation": "支持与转介属于适当应对；存在严重困扰时不能只靠自助策略。",
+      "source_reference": "第十章·心理危机识别、预防与专业求助内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T01.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "倾听的含义",
+      "stem": "小组讨论中，哪种行为最体现积极倾听？",
+      "options": [
+        {
+          "key": "A",
+          "text": "边玩手机边说“我听着”"
+        },
+        {
+          "key": "B",
+          "text": "在对方说完后复述要点并核对理解"
+        },
+        {
+          "key": "C",
+          "text": "对方开口前就给建议"
+        },
+        {
+          "key": "D",
+          "text": "用自己的经历不断打断"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "在对方说完后复述要点并核对理解",
+      "explanation": "积极倾听包括专注、回应与核对理解，不能仅靠听见声音。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T02.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "非语言沟通",
+      "stem": "关于语气、目光和姿态等非语言信息，哪种说法合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它们可以影响沟通，但需要结合情境理解"
+        },
+        {
+          "key": "B",
+          "text": "只要眼神闪躲就证明说谎"
+        },
+        {
+          "key": "C",
+          "text": "肢体语言能完全替代口头澄清"
+        },
+        {
+          "key": "D",
+          "text": "文化与个人差异不会影响解读"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "它们可以影响沟通，但需要结合情境理解",
+      "explanation": "非语言信号具有沟通作用，但不能据单个行为读心或断定动机。",
+      "source_reference": "第七章·第一节 人际关系概述与沟通理论",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T03.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "光环效应",
+      "stem": "因为同学演讲特别好，就认定他一定擅长协调所有人际冲突，这更接近哪种心理效应？",
+      "options": [
+        {
+          "key": "A",
+          "text": "近因效应"
+        },
+        {
+          "key": "B",
+          "text": "互惠效应"
+        },
+        {
+          "key": "C",
+          "text": "自我暴露效应"
+        },
+        {
+          "key": "D",
+          "text": "光环效应"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "光环效应",
+      "explanation": "光环效应指某一突出特点影响对其他未验证特点的整体判断。",
+      "source_reference": "第七章·人际吸引、心理效应与信任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T04.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "人际关系中的边界",
+      "stem": "朋友要求看你与家人的私人聊天记录。下列回应哪项更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因为是朋友就必须提供"
+        },
+        {
+          "key": "B",
+          "text": "要维系关系就不能拒绝"
+        },
+        {
+          "key": "C",
+          "text": "清楚说明不愿分享私人记录，并可解释自己愿意谈的部分"
+        },
+        {
+          "key": "D",
+          "text": "直接公开其他朋友的记录作为交换"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "清楚说明不愿分享私人记录，并可解释自己愿意谈的部分",
+      "explanation": "关系亲近不等于失去隐私决定权，明确而尊重的拒绝可以维护边界。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T05.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "观察与评价",
+      "stem": "宿舍讨论时发生争执，哪一句更符合非暴力沟通中的“观察”？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“你从来不尊重别人”"
+        },
+        {
+          "key": "B",
+          "text": "“我刚才说话时被打断了两次”"
+        },
+        {
+          "key": "C",
+          "text": "“你就是故意挑事”"
+        },
+        {
+          "key": "D",
+          "text": "“所有人都觉得你不讲理”"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "“我刚才说话时被打断了两次”",
+      "explanation": "观察描述可核对的行为，避免把动机推断或人格评判当事实。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T06.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "感受与评判",
+      "stem": "下列哪种表达主要在陈述自己的感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“你让我丢人现眼”"
+        },
+        {
+          "key": "B",
+          "text": "“你显然很自私”"
+        },
+        {
+          "key": "C",
+          "text": "“你应该知道我在想什么”"
+        },
+        {
+          "key": "D",
+          "text": "“听到这个决定，我有些失落和担心”"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "“听到这个决定，我有些失落和担心”",
+      "explanation": "感受是对自身体验的表达，不等同于对他人性质或意图下判断。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T07.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "明确请求",
+      "stem": "小组成员希望组长减少临时安排。哪种请求最清晰？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“下次需要增补任务时，能否提前一天在群里说明？”"
+        },
+        {
+          "key": "B",
+          "text": "“以后你要懂事一点”"
+        },
+        {
+          "key": "C",
+          "text": "“反正你就是不体谅别人”"
+        },
+        {
+          "key": "D",
+          "text": "“最好大家都不要麻烦我”"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "“下次需要增补任务时，能否提前一天在群里说明？”",
+      "explanation": "具体、可执行且能协商的请求比笼统要求或指责更利于合作。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T08.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "知觉检核",
+      "stem": "星野看到同伴在活动后匆匆离开，担心对方生气。哪项属于知觉检核？",
+      "options": [
+        {
+          "key": "A",
+          "text": "告诉别人“他肯定讨厌我们”"
+        },
+        {
+          "key": "B",
+          "text": "当众指责对方没礼貌"
+        },
+        {
+          "key": "C",
+          "text": "描述观察到的离开行为，并私下询问是否有其他原因"
+        },
+        {
+          "key": "D",
+          "text": "因为自己的感觉强烈就无需核实"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "描述观察到的离开行为，并私下询问是否有其他原因",
+      "explanation": "知觉检核要求区分观察与解释，并通过询问核对对方意思。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T09.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "信任的建立",
+      "stem": "初识同学主动分享私事后，怎样看待信任建立更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要自我暴露就必须回报同等私密信息"
+        },
+        {
+          "key": "B",
+          "text": "信任需要时间与一致行为，也尊重披露的自主程度"
+        },
+        {
+          "key": "C",
+          "text": "分享越隐私，关系就必然越牢固"
+        },
+        {
+          "key": "D",
+          "text": "不分享隐私说明没有建立关系的能力"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "信任需要时间与一致行为，也尊重披露的自主程度",
+      "explanation": "信任通常需要逐步建立；自我披露并非等价交换义务。",
+      "source_reference": "第七章·人际吸引、心理效应与信任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T10.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "冲突中的协商",
+      "stem": "两位室友对关灯时间意见不同，哪种方式更接近双赢协商？",
+      "options": [
+        {
+          "key": "A",
+          "text": "各说各的，谁声音大听谁的"
+        },
+        {
+          "key": "B",
+          "text": "让其中一人永久放弃需求"
+        },
+        {
+          "key": "C",
+          "text": "轮流暗中破坏对方安排"
+        },
+        {
+          "key": "D",
+          "text": "说清各自作息需要，商量能执行的关灯与照明方案"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "说清各自作息需要，商量能执行的关灯与照明方案",
+      "explanation": "通过明确需求与可执行规则协商，比压服对方或回避更有利于长期相处。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T11.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "线上误解",
+      "stem": "同学只回复了“收到”，你认为他故意冷淡。最合理的沟通顺序是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "核对对方所指与当时情境，再表达自己的困惑"
+        },
+        {
+          "key": "B",
+          "text": "立即发朋友圈批评他"
+        },
+        {
+          "key": "C",
+          "text": "截屏传到全班请大家评理"
+        },
+        {
+          "key": "D",
+          "text": "默认短回复说明关系破裂"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "核对对方所指与当时情境，再表达自己的困惑",
+      "explanation": "文字交流线索有限，先核实再表达可避免误读和扩散。",
+      "source_reference": "第七章·第一节 人际关系概述与沟通理论",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T12.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "倾听与建议的顺序",
+      "stem": "朋友说最近学习压力大，眼眶发红。下列哪种回应更有帮助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“别人比你辛苦多了”"
+        },
+        {
+          "key": "B",
+          "text": "“别哭了，我知道你应该做什么”"
+        },
+        {
+          "key": "C",
+          "text": "“听起来你很难受，你愿意说说最困扰你的部分吗？”"
+        },
+        {
+          "key": "D",
+          "text": "“你就是抗压能力差”"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "“听起来你很难受，你愿意说说最困扰你的部分吗？”",
+      "explanation": "倾听与共情优先了解对方需要，再考虑支持或建议。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S04.T13.V1",
+      "star_id": "S04",
+      "star_name": "人际沟通",
+      "semester": 2,
+      "release_week": 3,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "沟通后关系仍紧张",
+      "stem": "一次坦诚沟通后，对方仍不愿和好。哪种理解更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "你沟通得正确就应该立即和好"
+        },
+        {
+          "key": "B",
+          "text": "自己的表达可以负责，但他人的选择需要尊重"
+        },
+        {
+          "key": "C",
+          "text": "说明之前所有沟通都没有价值"
+        },
+        {
+          "key": "D",
+          "text": "可以不断施压直到对方同意"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "自己的表达可以负责，但他人的选择需要尊重",
+      "explanation": "沟通能提升理解，却不能控制对方意愿；应尊重双方边界。",
+      "source_reference": "第七章·人生使用说明书：需求协商",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T01.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "生命的唯一性",
+      "stem": "教材讨论生命的唯一性和有限性，主要提示我们什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每个人必须走相同的人生道路"
+        },
+        {
+          "key": "B",
+          "text": "生命价值只能由社会地位决定"
+        },
+        {
+          "key": "C",
+          "text": "应珍视个人的独特经历与有限时间"
+        },
+        {
+          "key": "D",
+          "text": "生命意义只在获得奖项后出现"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "应珍视个人的独特经历与有限时间",
+      "explanation": "生命具有不可重复与有限的特征，价值探索应联系个人经历与选择。",
+      "source_reference": "第十章·生命教育概述及珍爱生命、关爱他人、承担责任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T02.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "意义来源的多样性",
+      "stem": "下列哪组都可能成为个人体验生命意义的来源？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工作投入、关爱关系、公益服务"
+        },
+        {
+          "key": "B",
+          "text": "只有收入与职位"
+        },
+        {
+          "key": "C",
+          "text": "只有别人的赞扬"
+        },
+        {
+          "key": "D",
+          "text": "只有没有挫折的生活"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "工作投入、关爱关系、公益服务",
+      "explanation": "教材在生命意义建构中提出公益服务、技能精进和关系发展等实践路径。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T03.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "价值与结果",
+      "stem": "一件重视的事情没有立即得到赞美，怎样理解最恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "说明付出必然没有意义"
+        },
+        {
+          "key": "B",
+          "text": "说明做事者必须加倍付出"
+        },
+        {
+          "key": "C",
+          "text": "价值完全取决于外界打分"
+        },
+        {
+          "key": "D",
+          "text": "行动的意义可与个人价值方向有关，不必只由即时评价决定"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "行动的意义可与个人价值方向有关，不必只由即时评价决定",
+      "explanation": "意义可能来自投入、联系和成长，不能简化为他人的即时反馈。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T04.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "生活中的价值辨认",
+      "stem": "小陈说“我很重视友谊”，哪项更接近把价值落实到行动？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求朋友每天证明在乎自己"
+        },
+        {
+          "key": "B",
+          "text": "本周为一位朋友安排一次不被打扰的倾听"
+        },
+        {
+          "key": "C",
+          "text": "只把“友情第一”写进签名"
+        },
+        {
+          "key": "D",
+          "text": "把个人全部安排都交给朋友决定"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "本周为一位朋友安排一次不被打扰的倾听",
+      "explanation": "价值方向可以转化为可观察、可选择且尊重边界的具体行为。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T05.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "意义与他人的选择",
+      "stem": "闻山先生想帮助一位年轻人探索方向。哪种说法更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“我来决定哪条路对你最有意义”"
+        },
+        {
+          "key": "B",
+          "text": "“你必须选择服务大众才算有价值”"
+        },
+        {
+          "key": "C",
+          "text": "“可以先看你重视什么，再尝试一种小行动”"
+        },
+        {
+          "key": "D",
+          "text": "“只要目标宏大就不必考虑现实条件”"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "“可以先看你重视什么，再尝试一种小行动”",
+      "explanation": "意义探索应尊重主体性，由自身重视的方向与现实条件逐步形成行动。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T06.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "多种人生角色",
+      "stem": "有同学认为“成绩不优秀，我就没有存在价值”。哪种回应更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "学习表现是人生一个方面，关系、创造和服务等也可能有价值"
+        },
+        {
+          "key": "B",
+          "text": "如果没拿奖项确实很难有价值"
+        },
+        {
+          "key": "C",
+          "text": "只要夸奖他就能解决全部困扰"
+        },
+        {
+          "key": "D",
+          "text": "让他彻底放弃学习以免焦虑"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "学习表现是人生一个方面，关系、创造和服务等也可能有价值",
+      "explanation": "生命价值不应单一系于某项外在表现；也需理解其真实困扰。",
+      "source_reference": "第十章·生命教育概述及珍爱生命、关爱他人、承担责任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T07.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "面对阶段性迷茫",
+      "stem": "毕业在即的学生仍没想清楚未来的意义。哪一步更可行？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立即作出永远不更改的选择"
+        },
+        {
+          "key": "B",
+          "text": "因为迷茫而停止接触世界"
+        },
+        {
+          "key": "C",
+          "text": "照搬最成功同学的目标"
+        },
+        {
+          "key": "D",
+          "text": "从一个重视的方向出发，先安排可行的探索体验"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "从一个重视的方向出发，先安排可行的探索体验",
+      "explanation": "意义和生涯方向可以通过行动、体验与反馈逐步澄清。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T08.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "关系中的意义",
+      "stem": "为家人做了一件小事但对方没有预期的反应，哪种判断合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "对方必须感激自己"
+        },
+        {
+          "key": "B",
+          "text": "可以关注行动是否符合自己的关爱价值，也尊重对方感受"
+        },
+        {
+          "key": "C",
+          "text": "应立刻宣布家人不懂得珍惜"
+        },
+        {
+          "key": "D",
+          "text": "以后所有关系投入都没有意义"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "可以关注行动是否符合自己的关爱价值，也尊重对方感受",
+      "explanation": "关爱不等于控制回应；行动价值与结果应区分。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T09.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "挫折与意义",
+      "stem": "小满经历一次落选，感到失落。哪种理解符合生命教育？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有战胜所有挫折才有意义"
+        },
+        {
+          "key": "B",
+          "text": "难过说明她缺少价值观"
+        },
+        {
+          "key": "C",
+          "text": "挫折可以与继续探索意义并存，无须强迫自己立刻积极"
+        },
+        {
+          "key": "D",
+          "text": "一旦失败就应重建全新的人格"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "挫折可以与继续探索意义并存，无须强迫自己立刻积极",
+      "explanation": "生命发展包含不确定与失落，不需要以持续愉快作为成长条件。",
+      "source_reference": "第十章·生命教育概述及珍爱生命、关爱他人、承担责任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T10.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "服务与自主",
+      "stem": "同学想通过志愿活动寻找意义，但最近体力和时间不足。哪种做法更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在能力范围内选择合适参与方式，必要时调整投入"
+        },
+        {
+          "key": "B",
+          "text": "强制自己参加所有服务"
+        },
+        {
+          "key": "C",
+          "text": "为了被认可瞒报服务时长"
+        },
+        {
+          "key": "D",
+          "text": "以服务名义替他人决定需求"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "在能力范围内选择合适参与方式，必要时调整投入",
+      "explanation": "公益服务应与真实能力、边界及对服务对象的尊重相一致。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T11.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "具体行动与宏愿",
+      "stem": "“我要让世界变得更好”和“周五前把公共图书整理好”相比，后者更适合作为近期行动计划，因为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它听起来不够高尚"
+        },
+        {
+          "key": "B",
+          "text": "它不用任何努力"
+        },
+        {
+          "key": "C",
+          "text": "它能保证解决所有社会问题"
+        },
+        {
+          "key": "D",
+          "text": "有明确对象、时间和可检验的执行行为"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "有明确对象、时间和可检验的执行行为",
+      "explanation": "价值目标可长期保留，近期步骤需要清晰可做以便反馈调整。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T12.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "他人的生命困惑",
+      "stem": "朋友说“我最近常觉得活着没意义”，但没有透露更多情况。你最应如何回应？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立即替他确定人生意义"
+        },
+        {
+          "key": "B",
+          "text": "认真倾听、进一步关心其安全状况，并帮助其联系可信赖支持"
+        },
+        {
+          "key": "C",
+          "text": "告诉他这只是想得太多"
+        },
+        {
+          "key": "D",
+          "text": "因为怕尴尬而回避话题"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "认真倾听、进一步关心其安全状况，并帮助其联系可信赖支持",
+      "explanation": "面对潜在危机表达应认真对待，不能简单说教；应重视安全与支持资源。",
+      "source_reference": "第十章·心理危机识别、预防与专业求助内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S05.T13.V1",
+      "star_id": "S05",
+      "star_name": "价值与意义",
+      "semester": 2,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "意义与行动的复盘",
+      "stem": "完成一次自己选择的志愿任务后，哪种复盘最能促进长期意义探索？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只看别人给了多少赞"
+        },
+        {
+          "key": "B",
+          "text": "只评价自己是否比他人优秀"
+        },
+        {
+          "key": "C",
+          "text": "记录做了什么、重视什么、遇到何种限制以及下次怎样调整"
+        },
+        {
+          "key": "D",
+          "text": "把一次体验当成永远不变的人生答案"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "记录做了什么、重视什么、遇到何种限制以及下次怎样调整",
+      "explanation": "将价值、行动、反馈和限制联系起来，可以支持持续探索。",
+      "source_reference": "第十章·人生使用说明书：生命意义建构",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T01.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "学习的自主性",
+      "stem": "从高中进入大学后，较能体现自主学习特点的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只等教师安排所有任务"
+        },
+        {
+          "key": "B",
+          "text": "为自己的学习目标选择资源并监控进度"
+        },
+        {
+          "key": "C",
+          "text": "只学习即将考试的内容"
+        },
+        {
+          "key": "D",
+          "text": "把课程计划完全交给同伴"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "为自己的学习目标选择资源并监控进度",
+      "explanation": "自主学习强调学习者参与目标、策略、进程和反馈的管理。",
+      "source_reference": "第五章·第二节 大学生学习心理影响因素与特点",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T02.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "元认知监控",
+      "stem": "复习时合上书，尝试说出刚学到的知识，并检查哪里记不清。这主要体现？",
+      "options": [
+        {
+          "key": "A",
+          "text": "元认知监控"
+        },
+        {
+          "key": "B",
+          "text": "对所有困难的逃避"
+        },
+        {
+          "key": "C",
+          "text": "只靠机械重复"
+        },
+        {
+          "key": "D",
+          "text": "外部奖赏管理"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "元认知监控",
+      "explanation": "主动检验理解程度是对学习过程的监控，有利于发现知识缺口。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T03.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "建构主义学习",
+      "stem": "教师让学生结合已有经验讨论一个问题，再共同修正理解。哪种理论更强调学习者主动建构意义？",
+      "options": [
+        {
+          "key": "A",
+          "text": "经典条件作用"
+        },
+        {
+          "key": "B",
+          "text": "单纯刺激—反应训练"
+        },
+        {
+          "key": "C",
+          "text": "只重背诵的学习观"
+        },
+        {
+          "key": "D",
+          "text": "建构主义学习理论"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "建构主义学习理论",
+      "explanation": "建构主义强调基于经验、情境和互动主动建构知识。",
+      "source_reference": "第五章·第一节 学习概述与学习理论",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T04.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "社会学习",
+      "stem": "小华观察学长如何使用文献数据库，再模仿尝试。这较符合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "习得性无助"
+        },
+        {
+          "key": "B",
+          "text": "无条件反射"
+        },
+        {
+          "key": "C",
+          "text": "观察学习"
+        },
+        {
+          "key": "D",
+          "text": "遗忘曲线"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "观察学习",
+      "explanation": "社会学习理论强调观察榜样及其行为后果在学习中的作用。",
+      "source_reference": "第五章·第一节 学习概述与学习理论",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T05.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "学习动机的不同来源",
+      "stem": "同学因想理解家乡水资源问题而主动学习统计方法。这主要反映？",
+      "options": [
+        {
+          "key": "A",
+          "text": "学习只可能来自外部惩罚"
+        },
+        {
+          "key": "B",
+          "text": "兴趣与个人价值可能激发学习动力"
+        },
+        {
+          "key": "C",
+          "text": "学习目标越模糊越有动力"
+        },
+        {
+          "key": "D",
+          "text": "只有排名能维持坚持"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "兴趣与个人价值可能激发学习动力",
+      "explanation": "与兴趣、目标和个人价值相联系的动机，可以推动自主学习。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T06.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "处理拖延的起步",
+      "stem": "你一直不敢开始一份长报告。哪项更符合教材的“五分钟启动”思路？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先用五分钟列出报告的小标题"
+        },
+        {
+          "key": "B",
+          "text": "等灵感完全出现才动手"
+        },
+        {
+          "key": "C",
+          "text": "设定“一次写完不得修改”的规则"
+        },
+        {
+          "key": "D",
+          "text": "不断提醒自己不能失败"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "先用五分钟列出报告的小标题",
+      "explanation": "降低启动门槛并先行动一小步，是应对拖延的可执行方法。",
+      "source_reference": "第五章·人生使用说明书：需求驱动与行为先行",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T07.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "目标具体化",
+      "stem": "下列哪条学习目标最便于实施与检查？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提高所有课程成绩"
+        },
+        {
+          "key": "B",
+          "text": "尽快变得勤奋"
+        },
+        {
+          "key": "C",
+          "text": "以后不再拖延"
+        },
+        {
+          "key": "D",
+          "text": "本周三晚完成两篇指定文献的摘要并标出疑问"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "本周三晚完成两篇指定文献的摘要并标出疑问",
+      "explanation": "具体目标包含对象、时间和可观察产出，便于执行与反馈。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T08.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "资源管理策略",
+      "stem": "公共自习室总让小林分心，她准备期末复习。最符合资源管理策略的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "反复责怪自己专注力差"
+        },
+        {
+          "key": "B",
+          "text": "拒绝一切学习帮助"
+        },
+        {
+          "key": "C",
+          "text": "选择适合的环境并安排专注与休息时段"
+        },
+        {
+          "key": "D",
+          "text": "在嘈杂环境坚持到精疲力尽"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "选择适合的环境并安排专注与休息时段",
+      "explanation": "资源管理包括学习环境、时间和可获得支持的合理使用。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T09.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "考试焦虑的注意焦点",
+      "stem": "考试前反复想“我一定会挂科”，哪种调整更有帮助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保证自己一定会满分"
+        },
+        {
+          "key": "B",
+          "text": "把注意力转向今天能完成的复习与自测任务"
+        },
+        {
+          "key": "C",
+          "text": "彻底停止复习以免焦虑"
+        },
+        {
+          "key": "D",
+          "text": "反复寻找别人比自己差的证据"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "把注意力转向今天能完成的复习与自测任务",
+      "explanation": "将注意力从不可完全控制的结果转向可控行为，有助于减轻无效担忧。",
+      "source_reference": "第五章·人生使用说明书：需求驱动与行为先行",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T10.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "合理使用AI",
+      "stem": "AI给出一篇看似完整的参考文献，但你无法查到原文。应当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "核验文献是否真实存在，再决定是否引用"
+        },
+        {
+          "key": "B",
+          "text": "因为AI写得流畅就直接采用"
+        },
+        {
+          "key": "C",
+          "text": "删去引用信息冒充原创"
+        },
+        {
+          "key": "D",
+          "text": "请AI再编一个DOI让它更可信"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "核验文献是否真实存在，再决定是否引用",
+      "explanation": "教材讨论学习中合理使用AI；生成内容的真实性、来源与学术诚信仍需学生核实。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T11.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "习得性无助",
+      "stem": "小周几次考试失利后认为“努力也没用”，不再尝试学习策略。这种表现更接近？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主动探索学习"
+        },
+        {
+          "key": "B",
+          "text": "高水平自主学习"
+        },
+        {
+          "key": "C",
+          "text": "健康的动机调节"
+        },
+        {
+          "key": "D",
+          "text": "习得性无助相关的消极预期"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "习得性无助相关的消极预期",
+      "explanation": "多次负面经历后形成对努力无效的预期，可能减少后续尝试。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T12.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "学习计划复盘",
+      "stem": "连续三天没能执行“每天学四小时”的计划，最有效的下一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再把计划提高到六小时"
+        },
+        {
+          "key": "B",
+          "text": "删除记录，重新开始假装成功"
+        },
+        {
+          "key": "C",
+          "text": "查看阻碍并拆出可执行的小目标，尝试后继续记录"
+        },
+        {
+          "key": "D",
+          "text": "认定自己不适合大学生活"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "查看阻碍并拆出可执行的小目标，尝试后继续记录",
+      "explanation": "学习调节需根据实际反馈调整目标与策略，不应以过高目标制造持续挫败。",
+      "source_reference": "第五章·人生使用说明书：需求驱动与行为先行",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S06.T13.V1",
+      "star_id": "S06",
+      "star_name": "学习与成长",
+      "semester": 1,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "迁移学习策略",
+      "stem": "同学学会了检索练习，想用于另一门课程。最能体现策略迁移的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只说“我知道这方法”"
+        },
+        {
+          "key": "B",
+          "text": "在新课程尝试提取练习，并根据效果调整"
+        },
+        {
+          "key": "C",
+          "text": "照搬别人的学习时长"
+        },
+        {
+          "key": "D",
+          "text": "仍坚持反复阅读，即使发现理解不足"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "在新课程尝试提取练习，并根据效果调整",
+      "explanation": "真正的迁移是把方法用于新任务并检验效果，而非停留在概念认知。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T01.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "生涯规划的动态性",
+      "stem": "关于职业生涯规划，哪种说法最符合教材的基本思路？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一次选择必须终身不变"
+        },
+        {
+          "key": "B",
+          "text": "只需要毕业前决定一次"
+        },
+        {
+          "key": "C",
+          "text": "规划会随自我认知和环境变化而调整"
+        },
+        {
+          "key": "D",
+          "text": "职业发展完全由兴趣测验决定"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "规划会随自我认知和环境变化而调整",
+      "explanation": "教材强调生涯规划是长期、分阶段且可以动态调整的过程。",
+      "source_reference": "第四章·职业生涯规划概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T02.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "生涯彩虹图",
+      "stem": "舒伯的生涯彩虹图提醒我们关注什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人在不同生命阶段承担的多种社会角色及投入"
+        },
+        {
+          "key": "B",
+          "text": "工作角色决定其他所有角色"
+        },
+        {
+          "key": "C",
+          "text": "所有人在每个年龄都应承担相同角色"
+        },
+        {
+          "key": "D",
+          "text": "职业兴趣的六种固定组合"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "人在不同生命阶段承担的多种社会角色及投入",
+      "explanation": "生涯彩虹图展示生命历程中不同角色的广度与投入程度。",
+      "source_reference": "第四章·职业生涯发展理论（舒伯、霍兰德）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T03.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "霍兰德兴趣类型",
+      "stem": "霍兰德职业兴趣理论常用的RIASEC中，I代表？",
+      "options": [
+        {
+          "key": "A",
+          "text": "现实型"
+        },
+        {
+          "key": "B",
+          "text": "艺术型"
+        },
+        {
+          "key": "C",
+          "text": "社会型"
+        },
+        {
+          "key": "D",
+          "text": "研究型"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "研究型",
+      "explanation": "I（Investigative）通常指研究型，关注探索、分析和理解问题。",
+      "source_reference": "第四章·职业生涯发展理论（舒伯、霍兰德）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T04.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "影响生涯的因素",
+      "stem": "下列哪组最完整地反映职业选择需要考虑的因素？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只看父母意见"
+        },
+        {
+          "key": "B",
+          "text": "兴趣能力价值观、岗位要求和环境条件"
+        },
+        {
+          "key": "C",
+          "text": "只比较职位名称是否好听"
+        },
+        {
+          "key": "D",
+          "text": "只参考短视频里的高收入案例"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "兴趣能力价值观、岗位要求和环境条件",
+      "explanation": "教材把内在特质与行业、岗位、教育和实践等外在因素共同纳入生涯决策。",
+      "source_reference": "第四章·职业生涯规划概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T05.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "岗位信息核验",
+      "stem": "招聘帖声称“无需任何技能，入职后月薪极高”，却没有可查单位。更妥当的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直接支付报名费"
+        },
+        {
+          "key": "B",
+          "text": "据广告决定自己的能力高低"
+        },
+        {
+          "key": "C",
+          "text": "查看单位与岗位的可核实信息，谨慎评估风险"
+        },
+        {
+          "key": "D",
+          "text": "告诉同学这一定是理想职业"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "查看单位与岗位的可核实信息，谨慎评估风险",
+      "explanation": "环境探索应核验岗位来源和条件，不能把未经证实的宣传当作事实。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T06.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "兴趣与能力的区分",
+      "stem": "小赵喜欢剪视频，但还没有相关实习经历。哪项做法更符合生涯探索？",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过课程、作品练习和访谈进一步了解兴趣与能力要求"
+        },
+        {
+          "key": "B",
+          "text": "仅凭喜欢就认定适合所有传媒岗位"
+        },
+        {
+          "key": "C",
+          "text": "因为没经验就彻底放弃"
+        },
+        {
+          "key": "D",
+          "text": "让职业测评替自己作最终决定"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "通过课程、作品练习和访谈进一步了解兴趣与能力要求",
+      "explanation": "兴趣是重要线索，但能力与岗位条件还需要通过实践和信息收集检验。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T07.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "职业决策中的权衡",
+      "stem": "两份实习在成长机会、地点与时间投入上各有利弊，怎样比较更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "谁先联系就无条件选谁"
+        },
+        {
+          "key": "B",
+          "text": "按照朋友圈点赞数决定"
+        },
+        {
+          "key": "C",
+          "text": "只看单一薪酬指标"
+        },
+        {
+          "key": "D",
+          "text": "列出个人重视标准并比较每项证据与限制"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "列出个人重视标准并比较每项证据与限制",
+      "explanation": "多维比较更有助于权衡现实约束与个人价值。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T08.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "行动计划的可执行性",
+      "stem": "“我毕业前要进入喜欢的行业”，对应的下一步哪项最具体？",
+      "options": [
+        {
+          "key": "A",
+          "text": "努力成为优秀人才"
+        },
+        {
+          "key": "B",
+          "text": "本周找两份岗位说明，标出3项常见技能要求"
+        },
+        {
+          "key": "C",
+          "text": "相信机会会自动出现"
+        },
+        {
+          "key": "D",
+          "text": "反复担心行业变化"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "本周找两份岗位说明，标出3项常见技能要求",
+      "explanation": "可执行计划应是有时间、对象与反馈方式的小步骤。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T09.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "避免盲目从众",
+      "stem": "周围同学都准备考公，小刘也很焦虑。哪种做法较合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因为大家报名就立即报名"
+        },
+        {
+          "key": "B",
+          "text": "不再考虑家庭与经济条件"
+        },
+        {
+          "key": "C",
+          "text": "核对自己的目标、条件和考试要求后再决定"
+        },
+        {
+          "key": "D",
+          "text": "凡是热门选择都不可信"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "核对自己的目标、条件和考试要求后再决定",
+      "explanation": "理性独立的生涯决策需要结合个人情况与现实信息，避免完全从众。",
+      "source_reference": "第四章·择业心理问题与应对内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T10.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "职业角色与生活角色",
+      "stem": "一份实习机会很有吸引力，但会严重挤压必要照顾家人的时间。最应考虑什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不同角色的责任和资源配置，需要进行权衡"
+        },
+        {
+          "key": "B",
+          "text": "职业角色高于一切其他角色"
+        },
+        {
+          "key": "C",
+          "text": "只要有机会就不能拒绝"
+        },
+        {
+          "key": "D",
+          "text": "任何兼顾都说明缺少职业追求"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "不同角色的责任和资源配置，需要进行权衡",
+      "explanation": "生涯发展包含多重角色，平衡程度随阶段和个人条件不同。",
+      "source_reference": "第四章·职业生涯发展理论（舒伯、霍兰德）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T11.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "反馈调整",
+      "stem": "完成两次实习后发现原先喜欢的岗位工作内容与预期不同。更成熟的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "假装没有发现差异"
+        },
+        {
+          "key": "B",
+          "text": "坚持原定方向不准改变"
+        },
+        {
+          "key": "C",
+          "text": "认为之前的探索完全浪费"
+        },
+        {
+          "key": "D",
+          "text": "整理体验与信息，修订职业目标或探索路径"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "整理体验与信息，修订职业目标或探索路径",
+      "explanation": "生涯规划是探索—决策—执行—反馈的循环，反馈可以促成调整。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T12.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "职业信息的证据层次",
+      "stem": "某位学长说“这个行业人人都加班”，而公开调查只涉及少数企业。应如何处理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把学长经验当成全行业规律"
+        },
+        {
+          "key": "B",
+          "text": "把个别经历与行业总体判断区分，进一步核对多个来源"
+        },
+        {
+          "key": "C",
+          "text": "直接认定学长故意夸张"
+        },
+        {
+          "key": "D",
+          "text": "因为调查有限，就无需了解行业"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "把个别经历与行业总体判断区分，进一步核对多个来源",
+      "explanation": "职业探索要区分样本体验和普遍结论，谨慎处理证据局限。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S07.T13.V1",
+      "star_id": "S07",
+      "star_name": "生涯发展",
+      "semester": 1,
+      "release_week": 5,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "需求与行动一致",
+      "stem": "学生说自己重视自主探索，却把所有决定交给别人的建议。哪项更符合教材现实疗法的行动思路？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让朋友替自己报名一切项目"
+        },
+        {
+          "key": "B",
+          "text": "停止寻找任何建议"
+        },
+        {
+          "key": "C",
+          "text": "先明确想要的，再检视当前行为并尝试自主完成一项探索"
+        },
+        {
+          "key": "D",
+          "text": "要求自己不再犹豫"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "先明确想要的，再检视当前行为并尝试自主完成一项探索",
+      "explanation": "生涯决策可使用WDEP检验当前选择与目标的关系，计划需由本人可执行。",
+      "source_reference": "第四章·人生使用说明书：主动选择与微小行动",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T01.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "积极体验与困难",
+      "stem": "“积极心理”更合理的理解是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "任何时候都必须快乐"
+        },
+        {
+          "key": "B",
+          "text": "有压力的人不可能拥有积极体验"
+        },
+        {
+          "key": "C",
+          "text": "忽略困难才能产生希望"
+        },
+        {
+          "key": "D",
+          "text": "可以关注资源与积极体验，同时承认现实困难"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "可以关注资源与积极体验，同时承认现实困难",
+      "explanation": "积极体验与困难可以并存；积极心理不等于否认失落或强迫乐观。",
+      "source_reference": "补充微课：积极心理与现实困难（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T02.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "识别具体积极事件",
+      "stem": "哪一条记录最适合回顾日常积极体验？",
+      "options": [
+        {
+          "key": "A",
+          "text": "今天午休时我和同学一起散步十分钟"
+        },
+        {
+          "key": "B",
+          "text": "我的人生永远完美"
+        },
+        {
+          "key": "C",
+          "text": "我比所有同学更幸福"
+        },
+        {
+          "key": "D",
+          "text": "所有人都应该感谢我"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "今天午休时我和同学一起散步十分钟",
+      "explanation": "可观察的具体事件有利于发现体验及其发生条件。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T03.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "乐观品质",
+      "stem": "在困难任务开始前，哪种想法更接近现实且有行动性的乐观？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要想好结果就一定成功"
+        },
+        {
+          "key": "B",
+          "text": "结果尚不确定，我可以准备并寻求帮助"
+        },
+        {
+          "key": "C",
+          "text": "绝对不能承认可能失败"
+        },
+        {
+          "key": "D",
+          "text": "遇到障碍说明自己没有希望"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "结果尚不确定，我可以准备并寻求帮助",
+      "explanation": "教材将乐观品质列为挫折应对的一部分；健康乐观不否认限制和不确定性。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T04.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理资源",
+      "stem": "除个人努力外，哪项也可能是应对挫折的积极心理资源？",
+      "options": [
+        {
+          "key": "A",
+          "text": "拒绝所有帮助"
+        },
+        {
+          "key": "B",
+          "text": "反复比较他人失败"
+        },
+        {
+          "key": "C",
+          "text": "一位可信赖的朋友提供实际建议"
+        },
+        {
+          "key": "D",
+          "text": "要求自己永不休息"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "一位可信赖的朋友提供实际建议",
+      "explanation": "支持性关系能够帮助个体应对困难，并不削弱个人主动性。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T05.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "小好事观察",
+      "stem": "你连续一天没找到“值得高兴的事”，完成积极体验练习时最适合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "编造一件以完成打卡"
+        },
+        {
+          "key": "B",
+          "text": "认定自己心理异常"
+        },
+        {
+          "key": "C",
+          "text": "要求朋友给自己制造快乐"
+        },
+        {
+          "key": "D",
+          "text": "如实记录，下一次再留意，不强迫产生快乐"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "如实记录，下一次再留意，不强迫产生快乐",
+      "explanation": "积极体验观察不应以造假或强迫情绪为代价。",
+      "source_reference": "补充微课：积极心理与现实困难（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T06.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "优势识别",
+      "stem": "你想发现自己的长处，以下哪种依据更有帮助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "回顾具体做过的事与他人可核实的反馈"
+        },
+        {
+          "key": "B",
+          "text": "只凭人格测试的一个分数"
+        },
+        {
+          "key": "C",
+          "text": "把朋友的全部优点当作自己的"
+        },
+        {
+          "key": "D",
+          "text": "因为一次失败否定所有长处"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "回顾具体做过的事与他人可核实的反馈",
+      "explanation": "将优势与实际行为、情境和反馈联系起来，有助于避免空泛标签。",
+      "source_reference": "第二章·第二节 大学生人格发展特点与完善",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T07.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "感恩表达的边界",
+      "stem": "小满想感谢经常照顾她的同伴，哪种做法更尊重双方？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求对方必须接受公开表扬"
+        },
+        {
+          "key": "B",
+          "text": "先确认对方是否愿意被公开提及，再选择适当表达"
+        },
+        {
+          "key": "C",
+          "text": "未经同意发出对方私密照片"
+        },
+        {
+          "key": "D",
+          "text": "把感恩变成每天必须完成的考核"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "先确认对方是否愿意被公开提及，再选择适当表达",
+      "explanation": "善意表达也需要尊重对方自主权和隐私。",
+      "source_reference": "补充微课：积极心理与现实困难（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T08.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "积极解释与证据",
+      "stem": "作品落选后，有人说“失败只是暂时的，我要看反馈”。这比哪种做法更有建设性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "核对具体修改建议"
+        },
+        {
+          "key": "B",
+          "text": "与同伴讨论下一步"
+        },
+        {
+          "key": "C",
+          "text": "把一次失败解释为终身没有价值"
+        },
+        {
+          "key": "D",
+          "text": "尝试调整一个可控步骤"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "把一次失败解释为终身没有价值",
+      "explanation": "把事件具体化和可调整化，有助于保持行动空间；全局性自我否定会阻碍尝试。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T09.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "积极体验的重复条件",
+      "stem": "某次参加社团活动让你很投入，下一步哪种探索更有依据？",
+      "options": [
+        {
+          "key": "A",
+          "text": "强迫自己天天参加直到疲惫"
+        },
+        {
+          "key": "B",
+          "text": "认定这件事必然适合所有人"
+        },
+        {
+          "key": "C",
+          "text": "完全不再观察其他兴趣"
+        },
+        {
+          "key": "D",
+          "text": "辨认当时哪些条件有帮助，再尝试一次并观察效果"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "辨认当时哪些条件有帮助，再尝试一次并观察效果",
+      "explanation": "通过检验情境和行为条件，可将偶然体验转化为可持续探索。",
+      "source_reference": "补充微课：积极心理与现实困难（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T10.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "自我关怀",
+      "stem": "同学因一次表现不佳不断责备自己，哪种回应更接近教材的自我关怀？",
+      "options": [
+        {
+          "key": "A",
+          "text": "承认失望，同时具体检查可以改进的一步"
+        },
+        {
+          "key": "B",
+          "text": "对自己宣布必须完美"
+        },
+        {
+          "key": "C",
+          "text": "一律推卸责任避免难过"
+        },
+        {
+          "key": "D",
+          "text": "把所有批评都当成敌意"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "承认失望，同时具体检查可以改进的一步",
+      "explanation": "自我关怀可以与承担责任、修订行为并存，并非纵容或否认问题。",
+      "source_reference": "第二章·第二节 大学生人格发展特点与完善",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T11.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "对他人情绪的尊重",
+      "stem": "朋友分享失恋后的伤心，你正在进行积极心理练习。哪种回应更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“我每天都很快乐，你也要学我”"
+        },
+        {
+          "key": "B",
+          "text": "“难过很正常；你想说说吗？需要我怎样陪你？”"
+        },
+        {
+          "key": "C",
+          "text": "“只要数三件好事就不会伤心”"
+        },
+        {
+          "key": "D",
+          "text": "“这说明你抗压能力差”"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "“难过很正常；你想说说吗？需要我怎样陪你？”",
+      "explanation": "对他人痛苦的共情应先于鼓励积极思考，不能用积极话语否认体验。",
+      "source_reference": "补充微课：积极心理与现实困难（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T12.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "积极行动与评估",
+      "stem": "连续尝试一周“晚饭后走动五分钟”后，怎样评估其价值更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只看快乐分数是否达到10分"
+        },
+        {
+          "key": "B",
+          "text": "要求全班执行同一动作"
+        },
+        {
+          "key": "C",
+          "text": "看行为是否安全可行、可持续，并按反馈调整"
+        },
+        {
+          "key": "D",
+          "text": "一天没做就宣布整周失败"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "看行为是否安全可行、可持续，并按反馈调整",
+      "explanation": "积极行为要考虑个体差异、可持续性与反馈，避免以单一情绪指标判定价值。",
+      "source_reference": "第九章·人生使用说明书：压力解码与现实选择",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S08.T13.V1",
+      "star_id": "S08",
+      "star_name": "积极心理",
+      "semester": 2,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "积极心理的边界",
+      "stem": "某人长期痛苦并明显影响基本生活，积极心理练习的合理角色是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "足以替代所有专业帮助"
+        },
+        {
+          "key": "B",
+          "text": "说明本人不够积极才会痛苦"
+        },
+        {
+          "key": "C",
+          "text": "只有心情改善才值得就诊"
+        },
+        {
+          "key": "D",
+          "text": "可以作为辅助自我照顾，但应同时考虑专业评估和支持"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "可以作为辅助自我照顾，但应同时考虑专业评估和支持",
+      "explanation": "日常练习不能替代必要的专业服务，应把安全与功能放在前面。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T01.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理健康的动态观",
+      "stem": "以下哪项最符合教材对心理健康的理解？",
+      "options": [
+        {
+          "key": "A",
+          "text": "心理健康意味着从不焦虑"
+        },
+        {
+          "key": "B",
+          "text": "心理健康是可以随生活处境变化的多维状态"
+        },
+        {
+          "key": "C",
+          "text": "只有没有诊断的人才需要心理教育"
+        },
+        {
+          "key": "D",
+          "text": "心理健康完全取决于性格"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "心理健康是可以随生活处境变化的多维状态",
+      "explanation": "教材把心理健康视为多维、动态的状态，情绪波动不自动等于异常。",
+      "source_reference": "第一章·第一节 心理健康与大学生心理发展",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T02.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理健康影响因素",
+      "stem": "哪组因素均可能影响大学生心理健康？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有遗传因素"
+        },
+        {
+          "key": "B",
+          "text": "只有学习成绩"
+        },
+        {
+          "key": "C",
+          "text": "只有手机使用时长"
+        },
+        {
+          "key": "D",
+          "text": "生物、心理和社会环境因素"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "生物、心理和社会环境因素",
+      "explanation": "教材采用生物、心理与社会多个层面理解心理健康影响因素。",
+      "source_reference": "第一章·第一节 心理健康与大学生心理发展",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T03.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理咨询的功能",
+      "stem": "大学生心理咨询的核心功能包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "情绪疏导、认知调整、资源链接等"
+        },
+        {
+          "key": "B",
+          "text": "直接替学生决定所有选择"
+        },
+        {
+          "key": "C",
+          "text": "保证一次咨询治愈疾病"
+        },
+        {
+          "key": "D",
+          "text": "取代学校所有医疗服务"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "情绪疏导、认知调整、资源链接等",
+      "explanation": "心理咨询有疏导、支持、调整与资源链接等功能，不提供对结果的绝对保证。",
+      "source_reference": "第一章·第二节 心理咨询概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T04.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "正常困扰与疾病",
+      "stem": "考试前偶尔紧张，最合理的判断是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "已满足某种精神障碍诊断"
+        },
+        {
+          "key": "B",
+          "text": "说明这个人心理不健康"
+        },
+        {
+          "key": "C",
+          "text": "需结合持续时间、严重程度及功能影响，不能凭一次紧张诊断"
+        },
+        {
+          "key": "D",
+          "text": "只要紧张就不该参加考试"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "需结合持续时间、严重程度及功能影响，不能凭一次紧张诊断",
+      "explanation": "日常紧张常见；判断是否需要专业评估不能仅依据单一感受。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T05.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "可持续健康习惯",
+      "stem": "想改善上课久坐带来的疲劳，哪种计划更适合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻规定所有人每天高强度运动两小时"
+        },
+        {
+          "key": "B",
+          "text": "依自身身体条件安排短时活动与休息，并观察反应"
+        },
+        {
+          "key": "C",
+          "text": "坚持不喝水直到下课"
+        },
+        {
+          "key": "D",
+          "text": "把身体不适全部解释为缺乏意志"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "依自身身体条件安排短时活动与休息，并观察反应",
+      "explanation": "可持续习惯应安全、可行、尊重个体差异，避免极端规则。",
+      "source_reference": "补充卡：身心健康习惯与安全边界（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T06.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "心理与生理相互联系",
+      "stem": "一周熬夜后更易烦躁，哪种理解较合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "身体状态可能影响情绪与注意，值得调整休息安排"
+        },
+        {
+          "key": "B",
+          "text": "烦躁一定是人格缺陷"
+        },
+        {
+          "key": "C",
+          "text": "情绪与身体没有联系"
+        },
+        {
+          "key": "D",
+          "text": "只要打卡就能消除所有影响"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "身体状态可能影响情绪与注意，值得调整休息安排",
+      "explanation": "教材介绍了情绪的生理基础，身心调适需兼顾身体状态。",
+      "source_reference": "第六章·情绪概述、分类、功能与理论内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T07.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "求助的时机",
+      "stem": "同学的焦虑已持续较长时间并妨碍上课和睡眠，哪项做法更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚持隐瞒直到完全不能上课"
+        },
+        {
+          "key": "B",
+          "text": "仅靠星塔答题自我诊断"
+        },
+        {
+          "key": "C",
+          "text": "查几个帖子自行决定处方药"
+        },
+        {
+          "key": "D",
+          "text": "联系学校心理咨询或有资质的医疗机构评估"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "联系学校心理咨询或有资质的医疗机构评估",
+      "explanation": "持续困扰及功能受损时应考虑专业评估，平台不能承担诊疗。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T08.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "生活节律调整",
+      "stem": "小赵打算改善晚间作息，哪种方案更具有可检验性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求自己从此永不熬夜"
+        },
+        {
+          "key": "B",
+          "text": "只许自己白天睡觉"
+        },
+        {
+          "key": "C",
+          "text": "选一个较固定的上床准备时间，尝试数日并根据结果微调"
+        },
+        {
+          "key": "D",
+          "text": "以一次睡眠好坏给人格打分"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "选一个较固定的上床准备时间，尝试数日并根据结果微调",
+      "explanation": "具体且可调整的生活方案比绝对化要求更可执行。",
+      "source_reference": "补充卡：身心健康习惯与安全边界（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T09.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "社会支持与健康",
+      "stem": "刚入大学觉得孤单时，哪项更可能是建设性尝试？",
+      "options": [
+        {
+          "key": "A",
+          "text": "逼自己立即交到十个亲密朋友"
+        },
+        {
+          "key": "B",
+          "text": "从一个低压力活动开始认识同伴，必要时使用校内支持"
+        },
+        {
+          "key": "C",
+          "text": "认为孤独等于性格有缺陷"
+        },
+        {
+          "key": "D",
+          "text": "只通过刷屏避免任何现实联系"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "从一个低压力活动开始认识同伴，必要时使用校内支持",
+      "explanation": "支持性关系可帮助适应，探索应遵循个人节奏。",
+      "source_reference": "第一章·第一节 心理健康与大学生心理发展",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T10.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "风险信息辨识",
+      "stem": "短视频称“某种保健品适合所有焦虑者，立即见效”。最适合的反应是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不据未经核验宣传自行替代必要诊疗，查询可靠医学来源"
+        },
+        {
+          "key": "B",
+          "text": "因为播放量高就直接购买"
+        },
+        {
+          "key": "C",
+          "text": "转发给所有同学并保证有效"
+        },
+        {
+          "key": "D",
+          "text": "以个人经历证明产品对所有人有效"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "不据未经核验宣传自行替代必要诊疗，查询可靠医学来源",
+      "explanation": "健康信息应审慎核对，避免一概而论和不当自我治疗。",
+      "source_reference": "补充卡：身心健康习惯与安全边界（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T11.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "习惯失败后的反馈",
+      "stem": "连续几天尝试课间活动，有一天因生病未完成。怎样处理最好？",
+      "options": [
+        {
+          "key": "A",
+          "text": "为凑连续纪录补填完成"
+        },
+        {
+          "key": "B",
+          "text": "立即加倍运动补回来"
+        },
+        {
+          "key": "C",
+          "text": "断定自己缺乏健康意识"
+        },
+        {
+          "key": "D",
+          "text": "如实记录，依据身体状况调整或暂停活动"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "如实记录，依据身体状况调整或暂停活动",
+      "explanation": "身体状况和现实限制应优先考虑，习惯记录不应诱导造假或惩罚。",
+      "source_reference": "补充卡：身心健康习惯与安全边界（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T12.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "朋友求助与保密",
+      "stem": "朋友透露严重心理困扰并请你“千万不要告诉任何人”。哪种回应更妥当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "承诺无论风险多高都保密"
+        },
+        {
+          "key": "B",
+          "text": "直接把事情发到班群"
+        },
+        {
+          "key": "C",
+          "text": "尊重隐私，同时说明涉及安全风险时应寻求合适的专业帮助"
+        },
+        {
+          "key": "D",
+          "text": "要求朋友只把问题告诉游戏NPC"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "尊重隐私，同时说明涉及安全风险时应寻求合适的专业帮助",
+      "explanation": "隐私应受到尊重，但明显安全风险需要连接适当支持资源。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S09.T13.V1",
+      "star_id": "S09",
+      "star_name": "身心健康",
+      "semester": 1,
+      "release_week": 1,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "身心健康的综合选择",
+      "stem": "考试周同时有压力、睡眠紊乱和饮食不规律。哪种行动组合更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同时制定十项激进计划"
+        },
+        {
+          "key": "B",
+          "text": "先识别最紧迫需求，安排可行任务、休息与必要求助"
+        },
+        {
+          "key": "C",
+          "text": "认为心理状态好就不必照顾身体"
+        },
+        {
+          "key": "D",
+          "text": "只关注成绩而忽略其他方面"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "先识别最紧迫需求，安排可行任务、休息与必要求助",
+      "explanation": "身心健康管理应考虑多个维度，并从可执行的优先事项开始。",
+      "source_reference": "第一章·人生使用说明书：五大需求",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T01.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "事实与推断",
+      "stem": "公告栏上出现一张署名“知远”的纸条。现在能够直接确认什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一定是知远本人写的"
+        },
+        {
+          "key": "B",
+          "text": "知远一定同意全部内容"
+        },
+        {
+          "key": "C",
+          "text": "纸上有这个署名，真实作者仍需核实"
+        },
+        {
+          "key": "D",
+          "text": "这张纸条一定是伪造的"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "纸上有这个署名，真实作者仍需核实",
+      "explanation": "可观察到的署名与关于作者身份的推断，是两个不同层次的命题。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T02.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "证据来源",
+      "stem": "哪种信息通常更适合作为核查一条公开政策消息的起点？",
+      "options": [
+        {
+          "key": "A",
+          "text": "发布机关的正式公开文件"
+        },
+        {
+          "key": "B",
+          "text": "同学群里转发但没有来源的截屏"
+        },
+        {
+          "key": "C",
+          "text": "匿名评论区的猜测"
+        },
+        {
+          "key": "D",
+          "text": "标题夸张的自媒体摘要"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "发布机关的正式公开文件",
+      "explanation": "涉及政策、规则等信息时，应优先核对原始发布机构及完整文本。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T03.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "批判性思维的态度",
+      "stem": "教材提出拓展认知边界与培养批判性思维，更接近下面哪种态度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "任何观点都必须反对"
+        },
+        {
+          "key": "B",
+          "text": "只怀疑自己不喜欢的人"
+        },
+        {
+          "key": "C",
+          "text": "尊重权威所以不需查证"
+        },
+        {
+          "key": "D",
+          "text": "基于理由和证据审视观点，也愿意修正自己的看法"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "基于理由和证据审视观点，也愿意修正自己的看法",
+      "explanation": "批判性思维不是逢事否定，而是重视证据、逻辑和可修正性。",
+      "source_reference": "第二章·第二节 大学生人格发展特点与完善",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T04.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "个人经历的局限",
+      "stem": "小满说“我认识的三个人都这样，所以所有大学生都这样”。主要问题在于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她没有描述情绪"
+        },
+        {
+          "key": "B",
+          "text": "少数个例不足以推出整体结论"
+        },
+        {
+          "key": "C",
+          "text": "认识的人数太少就不能说话"
+        },
+        {
+          "key": "D",
+          "text": "任何生活观察都没有价值"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "少数个例不足以推出整体结论",
+      "explanation": "个别经验可提示问题，却通常不足以支持关于总体的强结论。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T05.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "相关与因果",
+      "stem": "调查发现刷视频时间较长的学生成绩偏低，哪项结论目前更谨慎？",
+      "options": [
+        {
+          "key": "A",
+          "text": "刷视频必然直接导致低成绩"
+        },
+        {
+          "key": "B",
+          "text": "成绩差必然导致刷视频"
+        },
+        {
+          "key": "C",
+          "text": "两者存在观察到的关联，但仅凭此不能确定因果"
+        },
+        {
+          "key": "D",
+          "text": "所有学生都应该停用手机"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "两者存在观察到的关联，但仅凭此不能确定因果",
+      "explanation": "相关关系不能单独确定因果方向或排除其他变量。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T06.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "信息传播前的核对",
+      "stem": "群聊传出“某学生作弊被处分”，没有公开通知或可靠证据。最合适的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "暂缓传播，避免侵犯隐私并核实可靠来源"
+        },
+        {
+          "key": "B",
+          "text": "立刻转到其他群询问"
+        },
+        {
+          "key": "C",
+          "text": "从沉默判断传言一定真实"
+        },
+        {
+          "key": "D",
+          "text": "让同学猜测当事人名字"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "暂缓传播，避免侵犯隐私并核实可靠来源",
+      "explanation": "未经核实的敏感信息不能当事实传播，尤其应顾及当事人的名誉和隐私。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T07.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "替代解释",
+      "stem": "某位同学一次发言很少，你认为“他不重视团队”。批判性思维首先要求？",
+      "options": [
+        {
+          "key": "A",
+          "text": "证明安静的人都不负责"
+        },
+        {
+          "key": "B",
+          "text": "无需了解其他可能"
+        },
+        {
+          "key": "C",
+          "text": "只听赞同你的人解释"
+        },
+        {
+          "key": "D",
+          "text": "考虑信息不足的情况，并寻找可核对的行为证据"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "考虑信息不足的情况，并寻找可核对的行为证据",
+      "explanation": "单一行为可能有多种原因，不能跳过证据直接作动机判断。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T08.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "证据与论点匹配",
+      "stem": "论文声称“所有新生都喜欢线上教学”，依据仅是某班自愿填写的问卷。主要问题是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "问卷不能用于任何研究"
+        },
+        {
+          "key": "B",
+          "text": "样本覆盖与自选参加可能限制结论推广"
+        },
+        {
+          "key": "C",
+          "text": "线上教学一定不好"
+        },
+        {
+          "key": "D",
+          "text": "只要数据是数字就可代表所有学生"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "样本覆盖与自选参加可能限制结论推广",
+      "explanation": "样本选择与代表性会影响推论范围，应让结论匹配证据。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T09.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "观点修正",
+      "stem": "你公开发布的信息后来被证实有误。哪种做法最负责任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "假装没有发过"
+        },
+        {
+          "key": "B",
+          "text": "偷偷修改后不考虑影响"
+        },
+        {
+          "key": "C",
+          "text": "说明更正并考虑此前传播范围"
+        },
+        {
+          "key": "D",
+          "text": "继续引用原说法以维护面子"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "说明更正并考虑此前传播范围",
+      "explanation": "承认并更正错误是证据导向的表现；更正范围应顾及实际传播影响。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T10.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "疑问的提出",
+      "stem": "阅读一个研究结论时，哪组问题最有助于检验它？",
+      "options": [
+        {
+          "key": "A",
+          "text": "作者是谁、依据什么、研究对象是谁、有哪些局限"
+        },
+        {
+          "key": "B",
+          "text": "有多少转发、有多少点赞"
+        },
+        {
+          "key": "C",
+          "text": "文章排版是否华丽"
+        },
+        {
+          "key": "D",
+          "text": "能否证明我原本一定正确"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "作者是谁、依据什么、研究对象是谁、有哪些局限",
+      "explanation": "来源、方法、样本和局限是评估研究论证的重要信息。",
+      "source_reference": "第五章·第二节 大学生学习心理影响因素与特点",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T11.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "识别断章取义",
+      "stem": "一篇报道只引用受访者的半句话，完整访谈还包含相反的限定条件。哪种处理最合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "以后拒绝阅读任何报道"
+        },
+        {
+          "key": "B",
+          "text": "认为只要是真实引文就无需语境"
+        },
+        {
+          "key": "C",
+          "text": "只依据标题决定立场"
+        },
+        {
+          "key": "D",
+          "text": "查阅完整语境，并修订对该说法的理解"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "查阅完整语境，并修订对该说法的理解",
+      "explanation": "局部引述可能改变原意，核对上下文有助于减少误解。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T12.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "多源冲突",
+      "stem": "两个公开网页对同一统计数字给出不同版本。哪项做法更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只选更顺眼的一项"
+        },
+        {
+          "key": "B",
+          "text": "核对统计口径、时间范围与原始来源"
+        },
+        {
+          "key": "C",
+          "text": "把数字相加取平均"
+        },
+        {
+          "key": "D",
+          "text": "宣布所有官方数字都不可信"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "核对统计口径、时间范围与原始来源",
+      "explanation": "来源冲突时应先检查定义、时间和统计范围，而非凭偏好选择。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S10.T13.V1",
+      "star_id": "S10",
+      "star_name": "批判性思维",
+      "semester": 1,
+      "release_week": 2,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "证据与行动",
+      "stem": "你发现室友被误传“偷了东西”，而你只知道他曾经过现场。哪种行动符合事实核验与关系责任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "当众质问室友直到承认"
+        },
+        {
+          "key": "B",
+          "text": "把猜测写进公告提醒大家"
+        },
+        {
+          "key": "C",
+          "text": "说明目前证据不足，停止扩散并建议通过适当渠道核实"
+        },
+        {
+          "key": "D",
+          "text": "为保护朋友散布另一位同学的姓名"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "说明目前证据不足，停止扩散并建议通过适当渠道核实",
+      "explanation": "经过现场不能推出实施行为，应防止把未证实推断变成公开指控。",
+      "source_reference": "补充微课：信息证据与批判性核验（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T01.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "责任与自主权",
+      "stem": "帮助别人时，怎样理解“承担责任”更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "帮助时可以替别人决定所有事情"
+        },
+        {
+          "key": "B",
+          "text": "尊重对方意愿与授权，明确自己能承担的部分"
+        },
+        {
+          "key": "C",
+          "text": "善意行为永远不会造成伤害"
+        },
+        {
+          "key": "D",
+          "text": "所有公共工作都由热心者完成"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "尊重对方意愿与授权，明确自己能承担的部分",
+      "explanation": "社会责任包含尊重他人主体性、知情意愿及自身责任边界。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T02.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "公共事务分工",
+      "stem": "志愿活动前确认谁负责布置、谁负责安全检查，主要在建立什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "团队里谁最受欢迎"
+        },
+        {
+          "key": "B",
+          "text": "谁可以不遵守规则"
+        },
+        {
+          "key": "C",
+          "text": "谁必须承担全部风险"
+        },
+        {
+          "key": "D",
+          "text": "清楚的任务职责与协作机制"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "清楚的任务职责与协作机制",
+      "explanation": "明确责任、接口和交接可减少遗漏及彼此推诿。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T03.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "关爱他人",
+      "stem": "教材讨论“关爱他人，始于共情与倾听”，哪项更符合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先了解当事人的处境和需要，再考虑自己能提供的帮助"
+        },
+        {
+          "key": "B",
+          "text": "在未询问的情况下公布其困难"
+        },
+        {
+          "key": "C",
+          "text": "为了显得热心而替他回答"
+        },
+        {
+          "key": "D",
+          "text": "只要给予建议就算充分理解"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "先了解当事人的处境和需要，再考虑自己能提供的帮助",
+      "explanation": "关爱需要理解对方的经验与真实需要，不能把好意当成自动授权。",
+      "source_reference": "第十章·生命教育概述及珍爱生命、关爱他人、承担责任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T04.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "承担与越权",
+      "stem": "阿达担心小林很累，未经同意替她退出了报名。此举最值得反思的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "效率还不够高"
+        },
+        {
+          "key": "B",
+          "text": "报名材料没有统一字体"
+        },
+        {
+          "key": "C",
+          "text": "可能越过小林的自主决定权"
+        },
+        {
+          "key": "D",
+          "text": "说明关心他人毫无意义"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "可能越过小林的自主决定权",
+      "explanation": "善意动机不能自动正当化替他人做决定，应沟通并取得同意。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T05.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "可信的交接",
+      "stem": "小组工作临时无法按时完成，较负责任的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等最后一刻再失联"
+        },
+        {
+          "key": "B",
+          "text": "尽早说明进度与困难，协商调整或移交"
+        },
+        {
+          "key": "C",
+          "text": "为保评分虚报已完成"
+        },
+        {
+          "key": "D",
+          "text": "悄悄删除原任务"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "尽早说明进度与困难，协商调整或移交",
+      "explanation": "及时沟通风险、说明进度和交接责任，是公共协作的重要部分。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T06.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "公共空间使用",
+      "stem": "活动结束后发现公共教室椅子凌乱。哪项更符合社会责任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要不是自己放乱就无关"
+        },
+        {
+          "key": "B",
+          "text": "把问题拍照放网上指责其他班"
+        },
+        {
+          "key": "C",
+          "text": "等后面的人处理"
+        },
+        {
+          "key": "D",
+          "text": "与同伴确认分工，在安全条件下恢复场地并报告损坏物"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "与同伴确认分工，在安全条件下恢复场地并报告损坏物",
+      "explanation": "公共责任可以体现在小而具体的善后行为，以及尊重公共资源。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T07.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "服务对象的选择权",
+      "stem": "志愿者想为有需要的居民拍照记录活动。哪种做法正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先说明用途并取得合适授权，尊重拒绝拍摄"
+        },
+        {
+          "key": "B",
+          "text": "先拍再问，拒绝时再考虑"
+        },
+        {
+          "key": "C",
+          "text": "把照片发到群里征求大家意见"
+        },
+        {
+          "key": "D",
+          "text": "参加活动就视为同意公开肖像"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "先说明用途并取得合适授权，尊重拒绝拍摄",
+      "explanation": "记录、发布他人形象须尊重其知情选择和隐私。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T08.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "社会责任与能力边界",
+      "stem": "有人请普通学生志愿者处理明显超出自己能力的严重心理危机。应当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "为证明热心独自承担全部处理"
+        },
+        {
+          "key": "B",
+          "text": "保证自己能治愈对方"
+        },
+        {
+          "key": "C",
+          "text": "立即联系合适的专业人员或紧急支持，按既定程序协助"
+        },
+        {
+          "key": "D",
+          "text": "因不专业而直接离开、不作任何连接"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "立即联系合适的专业人员或紧急支持，按既定程序协助",
+      "explanation": "负责任的帮助包括识别能力边界和向专业资源转介。",
+      "source_reference": "第十章·心理危机识别、预防与专业求助内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T09.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "贡献与评价",
+      "stem": "同组同学承担了不容易被看到的资料核对工作，成果展示时怎样做更公平？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只表扬上台发言的人"
+        },
+        {
+          "key": "B",
+          "text": "如实说明不同成员的工作与贡献"
+        },
+        {
+          "key": "C",
+          "text": "谁与组长关系好谁有功"
+        },
+        {
+          "key": "D",
+          "text": "所有人的贡献都不必记录"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "如实说明不同成员的工作与贡献",
+      "explanation": "公平协作需要认可不同环节的实际付出，不能只看可见表现。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T10.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "对错误的负责",
+      "stem": "你在活动通知里写错地点，已有不少同学转发。哪项做法更负责？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等到活动开始再解释"
+        },
+        {
+          "key": "B",
+          "text": "只告诉一位朋友"
+        },
+        {
+          "key": "C",
+          "text": "删除自己手机里的消息就当解决"
+        },
+        {
+          "key": "D",
+          "text": "及时更正并向受影响的渠道通知"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "及时更正并向受影响的渠道通知",
+      "explanation": "公共信息的更正需要考虑传播范围和实际受影响的人。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T11.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "合作中的分歧",
+      "stem": "团队对社区活动方案意见不同，怎样推进更符合协作责任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确共同目标、听取不同意见，再依据条件确定分工"
+        },
+        {
+          "key": "B",
+          "text": "将反对者排除在活动外"
+        },
+        {
+          "key": "C",
+          "text": "以人数优势剥夺对方表达机会"
+        },
+        {
+          "key": "D",
+          "text": "一直争论而不决定执行安排"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "明确共同目标、听取不同意见，再依据条件确定分工",
+      "explanation": "公共协作需要目标、协商、适度决策与明确执行责任。",
+      "source_reference": "第七章·第三节 人际关系问题及调适",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T12.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "避免强迫服务",
+      "stem": "某项志愿活动要求每人连续工作很长时间，但部分参与者有健康限制。如何安排更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "将无法参加者定义为不负责任"
+        },
+        {
+          "key": "B",
+          "text": "让大家隐瞒不适完成打卡"
+        },
+        {
+          "key": "C",
+          "text": "提供可选择的岗位和合理退出机制，保障安全"
+        },
+        {
+          "key": "D",
+          "text": "按坚持时间判断人品"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "提供可选择的岗位和合理退出机制，保障安全",
+      "explanation": "服务应兼顾公平、可参与性与实际安全，不能以牺牲健康证明责任。",
+      "source_reference": "补充微课：社会责任与合作授权（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S11.T13.V1",
+      "star_id": "S11",
+      "star_name": "社会责任",
+      "semester": 2,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "服务后的反思",
+      "stem": "一次公益活动结束后，哪种复盘最有助于责任意识发展？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只统计自己得到的称赞"
+        },
+        {
+          "key": "B",
+          "text": "核对实际需求、完成情况、遗留问题与改进责任"
+        },
+        {
+          "key": "C",
+          "text": "只写“我们很有爱心”"
+        },
+        {
+          "key": "D",
+          "text": "认为做过好事就不需接受反馈"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "核对实际需求、完成情况、遗留问题与改进责任",
+      "explanation": "社会责任包含对服务效果、未完成事项及后续改进的诚实检视。",
+      "source_reference": "第十章·生命教育概述及珍爱生命、关爱他人、承担责任内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T01.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "创造性尝试",
+      "stem": "更符合创造性学习特征的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在已有资料基础上提出新组合，并检验是否有用"
+        },
+        {
+          "key": "B",
+          "text": "只寻找与范例一模一样的答案"
+        },
+        {
+          "key": "C",
+          "text": "不允许试错"
+        },
+        {
+          "key": "D",
+          "text": "认为有创意的人不必学习基础知识"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "在已有资料基础上提出新组合，并检验是否有用",
+      "explanation": "教材提出创新性学习特点，创造性探索既需要已有知识也需要尝试和检验。",
+      "source_reference": "第五章·第二节 大学生学习心理影响因素与特点",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T02.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "审美表达的多样性",
+      "stem": "两位同学对同一幅画有不同感受。较恰当的理解是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一定有一人的感受不正常"
+        },
+        {
+          "key": "B",
+          "text": "应由更有名的同学决定唯一感受"
+        },
+        {
+          "key": "C",
+          "text": "审美体验可能不同，可讨论依据而不强制一致"
+        },
+        {
+          "key": "D",
+          "text": "不同理解说明作品毫无价值"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "审美体验可能不同，可讨论依据而不强制一致",
+      "explanation": "审美表达存在个人经验和文化背景差异，讨论应尊重多元感受。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T03.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "创作过程与结果",
+      "stem": "评价一个小型创作练习，哪项证据最能说明学生进行了实际探索？",
+      "options": [
+        {
+          "key": "A",
+          "text": "作品是否得到最多点赞"
+        },
+        {
+          "key": "B",
+          "text": "是否提出初稿、尝试修改并说明选择"
+        },
+        {
+          "key": "C",
+          "text": "作者是否自称天才"
+        },
+        {
+          "key": "D",
+          "text": "是否符合评委的个人喜好"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "是否提出初稿、尝试修改并说明选择",
+      "explanation": "对学习任务而言，可观察的尝试、修订与表达理由比主观优劣判断更可核验。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T04.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "创意与现实限制",
+      "stem": "准备为小镇设计指示牌时，除了画面美观，还应优先考虑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "字越小越精致"
+        },
+        {
+          "key": "B",
+          "text": "所有人必须喜欢同一种颜色"
+        },
+        {
+          "key": "C",
+          "text": "只需符合作者的兴趣"
+        },
+        {
+          "key": "D",
+          "text": "辨识度、使用场景与实际需要"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "辨识度、使用场景与实际需要",
+      "explanation": "创作解决具体问题时，需要兼顾目标对象和使用条件。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T05.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "从观察开始创作",
+      "stem": "知远想画一处建筑却总觉得“不好看”。哪一步更适合开始？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先观察光线、结构或使用场景，选一个细节尝试表达"
+        },
+        {
+          "key": "B",
+          "text": "因为不会画就立刻放弃"
+        },
+        {
+          "key": "C",
+          "text": "照抄别人作品并署自己姓名"
+        },
+        {
+          "key": "D",
+          "text": "只用“我没有天赋”概括问题"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "先观察光线、结构或使用场景，选一个细节尝试表达",
+      "explanation": "具体观察能够提供创作材料和可调整的起点。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T06.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "多种表现媒介",
+      "stem": "活动允许表达“我眼中的栖光镇”，有人擅长文字不擅长绘画。合理做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "强制所有人用同一种媒介"
+        },
+        {
+          "key": "B",
+          "text": "只接收画得最像照片的作品"
+        },
+        {
+          "key": "C",
+          "text": "在任务许可范围内选择文字、图像等媒介完成表达"
+        },
+        {
+          "key": "D",
+          "text": "认为文字表达没有创造性"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "在任务许可范围内选择文字、图像等媒介完成表达",
+      "explanation": "不同媒介都可以承载创造与审美表达，评价应遵循明确的任务目标。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T07.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "反馈与修改",
+      "stem": "作品初稿收到“信息太密集”的反馈，最合适的下一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把反馈当作人身攻击"
+        },
+        {
+          "key": "B",
+          "text": "尝试减少一处元素并检查可读性"
+        },
+        {
+          "key": "C",
+          "text": "立刻删除全部作品"
+        },
+        {
+          "key": "D",
+          "text": "否认受众的使用感受"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "尝试减少一处元素并检查可读性",
+      "explanation": "将反馈转化为可检验的单项调整，有助于创作迭代。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T08.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "创作伦理",
+      "stem": "准备公开展出拼贴作品，使用了陌生网友的照片。哪种处理更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "认为网络图片都可以随意署名"
+        },
+        {
+          "key": "B",
+          "text": "不标来源也没有关系"
+        },
+        {
+          "key": "C",
+          "text": "只要不收费就绝对没有问题"
+        },
+        {
+          "key": "D",
+          "text": "核查使用许可和隐私授权，必要时换用合法素材"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "核查使用许可和隐私授权，必要时换用合法素材",
+      "explanation": "创作自由不排除著作权、肖像与隐私等规范。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T09.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "审美判断的理由",
+      "stem": "你更喜欢两张海报中的第一张。哪种表达更适合审美讨论？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“第一张的层级清楚，远处也能看清标题”"
+        },
+        {
+          "key": "B",
+          "text": "“不喜欢第一张的人没有品位”"
+        },
+        {
+          "key": "C",
+          "text": "“因为我喜欢，所以它对所有人最好”"
+        },
+        {
+          "key": "D",
+          "text": "“任何设计都不需要理由”"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "“第一张的层级清楚，远处也能看清标题”",
+      "explanation": "以具体特征和使用目标说明偏好，有利于讨论与比较。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T10.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "文化元素的使用",
+      "stem": "准备把传统节气元素放进小镇主题卡，最合理的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "随机使用任何古诗句而不核对"
+        },
+        {
+          "key": "B",
+          "text": "将不同节气物候混为一谈"
+        },
+        {
+          "key": "C",
+          "text": "核对节气、物候与文化语境，再进行适当创新表达"
+        },
+        {
+          "key": "D",
+          "text": "把所有图案都称为古代真实样式"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "核对节气、物候与文化语境，再进行适当创新表达",
+      "explanation": "以准确理解为基础开展文化创造，避免把虚构内容冒充传统事实。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T11.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "创作挫折与自我评价",
+      "stem": "第一次绘画不满意，就说“我没有创造力”。更合理的推断是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "这是经科学检验的稳定人格结论"
+        },
+        {
+          "key": "B",
+          "text": "一次成果不足以评价整体能力，可分析具体待改进之处"
+        },
+        {
+          "key": "C",
+          "text": "说明今后不应接触艺术"
+        },
+        {
+          "key": "D",
+          "text": "只有高手才可以修改作品"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "一次成果不足以评价整体能力，可分析具体待改进之处",
+      "explanation": "表现受任务、练习与情境影响，不能以单次成败判定整体能力。",
+      "source_reference": "第二章·第一节 人格概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T12.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "协作创作",
+      "stem": "两位同学共同设计活动海报，对风格有分歧。哪种方式最适合推进？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让声音最大的人决定"
+        },
+        {
+          "key": "B",
+          "text": "把两份作品随意拼在一起"
+        },
+        {
+          "key": "C",
+          "text": "彼此指责对方没有审美"
+        },
+        {
+          "key": "D",
+          "text": "先明确用途与评价标准，再各做小样比较并商量"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "先明确用途与评价标准，再各做小样比较并商量",
+      "explanation": "共享使用目标与可检验的小样，有助于把审美差异转化为协商问题。",
+      "source_reference": "补充微课：创造与审美表达（教材相关内容的教学延伸）",
+      "source_type": "SUPPLEMENTARY_LESSON",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S12.T13.V1",
+      "star_id": "S12",
+      "star_name": "创造与审美",
+      "semester": 1,
+      "release_week": 4,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "创造性的迁移",
+      "stem": "工坊找到一种更省时的整理材料方法，想推广到书屋。下一步应做什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先了解书屋的需求与限制，小范围试用并依据反馈调整"
+        },
+        {
+          "key": "B",
+          "text": "因为曾成功就立即要求全镇照做"
+        },
+        {
+          "key": "C",
+          "text": "未经同意改动所有人的工作流程"
+        },
+        {
+          "key": "D",
+          "text": "把一次尝试描述成对任何场景都适用"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "先了解书屋的需求与限制，小范围试用并依据反馈调整",
+      "explanation": "创造性方法的迁移需要检验新情境是否适用，不能简单照搬。",
+      "source_reference": "第五章·第二节 大学生学习心理影响因素与特点",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T01.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理复原能力",
+      "stem": "关于心理复原能力（韧性），哪种理解更恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "有韧性的人从不难过"
+        },
+        {
+          "key": "B",
+          "text": "遭遇挫折后能借助资源与策略逐渐适应和调整"
+        },
+        {
+          "key": "C",
+          "text": "韧性意味着必须独自承担所有压力"
+        },
+        {
+          "key": "D",
+          "text": "只要一次失败就说明缺乏韧性"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "遭遇挫折后能借助资源与策略逐渐适应和调整",
+      "explanation": "韧性与适应、恢复和资源使用有关，不等于没有负面情绪。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T02.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "挫折的概念",
+      "stem": "小组展示未达到目标，产生失落和挫败感。哪种解释更符合教材？",
+      "options": [
+        {
+          "key": "A",
+          "text": "任何不顺利都证明人格有问题"
+        },
+        {
+          "key": "B",
+          "text": "必须是重大灾难才叫挫折"
+        },
+        {
+          "key": "C",
+          "text": "挫折只指外界阻碍，不涉及主观体验"
+        },
+        {
+          "key": "D",
+          "text": "当目标受阻时可能体验到挫折，反应因人而异"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "当目标受阻时可能体验到挫折，反应因人而异",
+      "explanation": "挫折涉及需要或目标受阻及个体的认知、情绪反应。",
+      "source_reference": "第九章·第二节 挫折概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T03.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "社会支持与复原",
+      "stem": "为什么在困难时期建立支持网络可能有帮助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可获得信息、理解或实际协助，提高应对资源"
+        },
+        {
+          "key": "B",
+          "text": "能够保证困难不再发生"
+        },
+        {
+          "key": "C",
+          "text": "可以让别人承担全部选择责任"
+        },
+        {
+          "key": "D",
+          "text": "可以自动消除一切负面情绪"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "可获得信息、理解或实际协助，提高应对资源",
+      "explanation": "社会支持能增加应对资源，但不能保证结果或替代主体判断。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T04.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "心理防御的差异",
+      "stem": "把一次挫败后的精力投入新的、建设性的服务行动，更接近哪种心理防御机制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "攻击"
+        },
+        {
+          "key": "B",
+          "text": "退化"
+        },
+        {
+          "key": "C",
+          "text": "升华"
+        },
+        {
+          "key": "D",
+          "text": "逃避"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "升华",
+      "explanation": "升华是将冲动或挫败相关能量引向社会认可和有建设性的活动。",
+      "source_reference": "第九章·第二节 挫折概述",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T05.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "失败信息的具体化",
+      "stem": "阿哲的作品被退回，评语写“结构不够稳固”。最适合的第一步是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "认定自己不适合任何创作"
+        },
+        {
+          "key": "B",
+          "text": "检查结构问题并设计一次小范围修改"
+        },
+        {
+          "key": "C",
+          "text": "把评委评价解释为否定整个人"
+        },
+        {
+          "key": "D",
+          "text": "停止与所有人合作"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "检查结构问题并设计一次小范围修改",
+      "explanation": "具体反馈指向可修订的任务问题，较笼统自责更有帮助。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T06.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "接纳复杂情绪",
+      "stem": "失去重要比赛机会后仍很难过，哪种回应有助于复原？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求自己今天必须恢复正常"
+        },
+        {
+          "key": "B",
+          "text": "假装没有发生过"
+        },
+        {
+          "key": "C",
+          "text": "说明只要伤心就不够坚强"
+        },
+        {
+          "key": "D",
+          "text": "承认失落，同时决定何时恢复日常行动并寻找支持"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "承认失落，同时决定何时恢复日常行动并寻找支持",
+      "explanation": "适应包括承认情绪和逐步恢复功能，不要求立即快乐。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T07.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "可控与不可控",
+      "stem": "小华因为天气导致活动取消而失望。哪项更可控？",
+      "options": [
+        {
+          "key": "A",
+          "text": "联系相关人员协商改期或替代方案"
+        },
+        {
+          "key": "B",
+          "text": "让天气马上变好"
+        },
+        {
+          "key": "C",
+          "text": "让所有人必须不失望"
+        },
+        {
+          "key": "D",
+          "text": "保证下次永远不会有意外"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "联系相关人员协商改期或替代方案",
+      "explanation": "对无法改变的事件，可调整自己的应对、沟通和后续行动。",
+      "source_reference": "第九章·人生使用说明书：压力解码与现实选择",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T08.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "挫折后的帮助",
+      "stem": "朋友多次受挫，开始回避所有课程交流。怎样支持更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "告诉他弱者才需要帮助"
+        },
+        {
+          "key": "B",
+          "text": "代替他决定退学"
+        },
+        {
+          "key": "C",
+          "text": "询问他当前最困难的部分，支持其使用校内资源并逐步尝试"
+        },
+        {
+          "key": "D",
+          "text": "只推荐“坚持到底”，不看具体处境"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "询问他当前最困难的部分，支持其使用校内资源并逐步尝试",
+      "explanation": "支持需要评估实际障碍并提供资源连接，避免单一口号。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T09.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "合理的目标调整",
+      "stem": "一项长期计划因为身体原因无法继续按原强度进行。哪种调整合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把暂停等于失败"
+        },
+        {
+          "key": "B",
+          "text": "根据身体条件修订步骤和时限，必要时寻求专业建议"
+        },
+        {
+          "key": "C",
+          "text": "隐瞒不适强行完成"
+        },
+        {
+          "key": "D",
+          "text": "删除此前所有努力记录"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "根据身体条件修订步骤和时限，必要时寻求专业建议",
+      "explanation": "复原既包含坚持也包含尊重现实限制、调整计划。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T10.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "成长型解释",
+      "stem": "一次答题挑战未通过，哪种解释最有利于后续学习？",
+      "options": [
+        {
+          "key": "A",
+          "text": "我永远不可能学好心理学"
+        },
+        {
+          "key": "B",
+          "text": "这证明我缺乏价值"
+        },
+        {
+          "key": "C",
+          "text": "考核一定有问题，不必复盘"
+        },
+        {
+          "key": "D",
+          "text": "哪些知识点没掌握？我能采取什么练习？"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "哪些知识点没掌握？我能采取什么练习？",
+      "explanation": "对具体可改进环节进行分析，有助于保留行动可能性。",
+      "source_reference": "第二章·第二节 大学生人格发展特点与完善",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T11.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "复原与休息",
+      "stem": "知远反复加班后注意力下降，还觉得休息是“投降”。更有助于韧性的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把恢复性休息纳入计划，检查任务量与支持资源"
+        },
+        {
+          "key": "B",
+          "text": "继续减少睡眠以锻炼坚强"
+        },
+        {
+          "key": "C",
+          "text": "完全忽略身体信号"
+        },
+        {
+          "key": "D",
+          "text": "认为无法完成全部任务就没有贡献"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "把恢复性休息纳入计划，检查任务量与支持资源",
+      "explanation": "长期适应需要资源恢复、合理边界和行动调整，不能等同于无限坚持。",
+      "source_reference": "第九章·第三节 压力与挫折的应对策略",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T12.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "风险与韧性",
+      "stem": "同学在重大挫折后提出明确伤害自己的想法。哪项最恰当？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让他独自冷静一天"
+        },
+        {
+          "key": "B",
+          "text": "把它当成普通挫折练习"
+        },
+        {
+          "key": "C",
+          "text": "认真对待安全风险，尽快联系专业和紧急支持，不让其独自承担"
+        },
+        {
+          "key": "D",
+          "text": "鼓励他靠意志克服并承诺保密"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "认真对待安全风险，尽快联系专业和紧急支持，不让其独自承担",
+      "explanation": "明确自伤意念是需要及时评估的安全信号，不能用常规韧性训练代替危机帮助。",
+      "source_reference": "第十章·心理危机识别、预防与专业求助内容",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S13.T13.V1",
+      "star_id": "S13",
+      "star_name": "困境与韧性",
+      "semester": 2,
+      "release_week": 6,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "复盘第二次尝试",
+      "stem": "一项学习方法尝试失败后，下列哪组复盘问题最有意义？",
+      "options": [
+        {
+          "key": "A",
+          "text": "别人为什么总比我好"
+        },
+        {
+          "key": "B",
+          "text": "我做了什么、哪里受阻、能调整哪一小步、需要何种支持"
+        },
+        {
+          "key": "C",
+          "text": "我怎么证明自己从来没失败"
+        },
+        {
+          "key": "D",
+          "text": "能不能把记录改成已经成功"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "我做了什么、哪里受阻、能调整哪一小步、需要何种支持",
+      "explanation": "复盘可用反馈、可控步骤和支持资源促成下一次适应。",
+      "source_reference": "第九章·人生使用说明书：压力解码与现实选择",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T01.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 1,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "WDEP各环节",
+      "stem": "WDEP中，哪个字母对应“评估当前做法是否有帮助”？",
+      "options": [
+        {
+          "key": "A",
+          "text": "W"
+        },
+        {
+          "key": "B",
+          "text": "D"
+        },
+        {
+          "key": "C",
+          "text": "E"
+        },
+        {
+          "key": "D",
+          "text": "P"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "E",
+      "explanation": "E是Evaluation，评估当前行为与目标、需求的匹配程度。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T02.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 2,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "整体行为",
+      "stem": "现实疗法中的“整体行为”包括哪些相互关联的方面？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有外部行动和考试分数"
+        },
+        {
+          "key": "B",
+          "text": "行动、思维、情绪及生理反应"
+        },
+        {
+          "key": "C",
+          "text": "只有人格和智力"
+        },
+        {
+          "key": "D",
+          "text": "只有情绪和朋友评价"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "行动、思维、情绪及生理反应",
+      "explanation": "教材将行动、思维、情绪和生理反应看作相互联系的整体。",
+      "source_reference": "第二章·人生使用说明书：整体行为",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T03.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 3,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "行动证据",
+      "stem": "哪项最属于能够核对的行动证据？",
+      "options": [
+        {
+          "key": "A",
+          "text": "我很想提高沟通能力"
+        },
+        {
+          "key": "B",
+          "text": "我应该以后更自律"
+        },
+        {
+          "key": "C",
+          "text": "我觉得明天一定能做好"
+        },
+        {
+          "key": "D",
+          "text": "昨晚按计划发出了分工确认消息"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "昨晚按计划发出了分工确认消息",
+      "explanation": "行动证据是实际发生的可观察行为，与愿望、评价和预测不同。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T04.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 4,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "BASIC",
+      "knowledge_point": "目标与行动",
+      "stem": "“我希望更有规律地学习”之后，最需要补充什么才能成为可执行计划？",
+      "options": [
+        {
+          "key": "A",
+          "text": "具体时间、动作和检查方式"
+        },
+        {
+          "key": "B",
+          "text": "一句鼓舞人心的口号"
+        },
+        {
+          "key": "C",
+          "text": "更多关于他人的评价"
+        },
+        {
+          "key": "D",
+          "text": "确保结果绝对成功的承诺"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "具体时间、动作和检查方式",
+      "explanation": "可执行目标应有具体行为、适当条件与反馈办法。",
+      "source_reference": "第五章·人生使用说明书：需求驱动与行为先行",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T05.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 5,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "整合学习与沟通",
+      "stem": "小组研究报告迟迟没有进展，大家对资料和任务缺少明确安排。哪种组合策略更合理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "各自熬夜并避免讨论"
+        },
+        {
+          "key": "B",
+          "text": "只讨论远期愿景不启动"
+        },
+        {
+          "key": "C",
+          "text": "把报告拆成阶段任务，并为每步设定期限和检查方式"
+        },
+        {
+          "key": "D",
+          "text": "要求组长独自完成"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "把报告拆成阶段任务，并为每步设定期限和检查方式",
+      "explanation": "结合学习策略与行动计划，可以将模糊目标转为可落实和反馈的步骤。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T06.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 6,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "评估当前策略",
+      "stem": "你想增加课外阅读，却每天睡前刷视频到很晚。WDEP的E环节最适合问？",
+      "options": [
+        {
+          "key": "A",
+          "text": "我是不是永远没有意志力"
+        },
+        {
+          "key": "B",
+          "text": "当前做法有没有帮助我接近阅读目标？"
+        },
+        {
+          "key": "C",
+          "text": "朋友为什么都比我爱阅读"
+        },
+        {
+          "key": "D",
+          "text": "我怎样让别人替我改变"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "当前做法有没有帮助我接近阅读目标？",
+      "explanation": "E环节关注当前行为的有效性，避免转为人格定论。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T07.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 7,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "替代行为设计",
+      "stem": "你打算自主阅读一门新课，却总因资料太多而迟迟不动。哪项更符合“目标—行动—反馈”的整合思路？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先收集更多资料直到全部读完"
+        },
+        {
+          "key": "B",
+          "text": "要求自己第一次就完全掌握"
+        },
+        {
+          "key": "C",
+          "text": "先用五分钟筛选两项核心资料，读一小段并记录疑问"
+        },
+        {
+          "key": "D",
+          "text": "因为暂时不懂就换掉整个专业"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "先用五分钟筛选两项核心资料，读一小段并记录疑问",
+      "explanation": "把自主学习的目标拆成可控小步，并用执行结果调整，是整合行动的体现。",
+      "source_reference": "第五章·人生使用说明书：需求驱动与行为先行",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T08.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 8,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "选择可控步骤",
+      "stem": "目标是“找到实习”，但岗位是否录取不可控。哪项更合适作为短期计划？",
+      "options": [
+        {
+          "key": "A",
+          "text": "本周完善一版简历并核对两个岗位要求"
+        },
+        {
+          "key": "B",
+          "text": "规定用人单位必须录取"
+        },
+        {
+          "key": "C",
+          "text": "仅每天预测结果"
+        },
+        {
+          "key": "D",
+          "text": "用朋友圈点赞决定岗位是否合适"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "本周完善一版简历并核对两个岗位要求",
+      "explanation": "应把目标转化为自己可执行的探索步骤，而非要求外部结果确定。",
+      "source_reference": "第四章·生涯规划制定与实施内容（探索、决策、执行、反馈）",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T09.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 9,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "记录与自评",
+      "stem": "成长记录里，哪种写法最有助于后续调整？",
+      "options": [
+        {
+          "key": "A",
+          "text": "我今天很没用"
+        },
+        {
+          "key": "B",
+          "text": "别人都比我强"
+        },
+        {
+          "key": "C",
+          "text": "今天原定读20页，实际读8页；明天改成10页并减少干扰"
+        },
+        {
+          "key": "D",
+          "text": "我今后绝不能改变计划"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "今天原定读20页，实际读8页；明天改成10页并减少干扰",
+      "explanation": "行为记录应区分目标、实际与下一步调整，避免以标签代替反馈。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T10.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 10,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "APPLICATION",
+      "knowledge_point": "资源与风险",
+      "stem": "行动计划执行时出现明显持续的心理困扰。整合性应对还需要什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一律继续挑战，不准暂停"
+        },
+        {
+          "key": "B",
+          "text": "识别自己能力边界并使用适当专业支持"
+        },
+        {
+          "key": "C",
+          "text": "因为失败而删除全部进度"
+        },
+        {
+          "key": "D",
+          "text": "把游戏中的打卡当作诊断结果"
+        }
+      ],
+      "correct_option": "B",
+      "correct_answer_text": "识别自己能力边界并使用适当专业支持",
+      "explanation": "行动导向不意味着忽视安全；持续严重困扰应纳入求助和风险管理。",
+      "source_reference": "第一章·第三节 大学生心理问题和心理疾病及其应对",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T11.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 11,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "跨领域整合",
+      "stem": "同学担心公开汇报，一方面准备不足，另一方面总怕表现不佳。哪种方案较周全？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只告诉自己不要紧张"
+        },
+        {
+          "key": "B",
+          "text": "取消汇报并永久回避"
+        },
+        {
+          "key": "C",
+          "text": "仅想象自己会得高分，不准备内容"
+        },
+        {
+          "key": "D",
+          "text": "将材料拆成练习步骤，尝试自测并向同伴征求具体反馈"
+        }
+      ],
+      "correct_option": "D",
+      "correct_answer_text": "将材料拆成练习步骤，尝试自测并向同伴征求具体反馈",
+      "explanation": "学习任务拆解、自我监控与社会资源可以协同作用于复杂任务。",
+      "source_reference": "第五章·第三节 学习心理困扰和调适方法",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T12.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 12,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "反馈后的迭代",
+      "stem": "一项行动两次都没有完成，但你已知道障碍是时间安排冲突。哪项更合适？",
+      "options": [
+        {
+          "key": "A",
+          "text": "缩小行动量、调整执行时段并继续验证"
+        },
+        {
+          "key": "B",
+          "text": "为了得到星星把未做改成已做"
+        },
+        {
+          "key": "C",
+          "text": "说明自我成长毫无可能"
+        },
+        {
+          "key": "D",
+          "text": "只保留目标不再尝试"
+        }
+      ],
+      "correct_option": "A",
+      "correct_answer_text": "缩小行动量、调整执行时段并继续验证",
+      "explanation": "基于真实执行反馈修改条件，体现自我调控与计划迭代。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    },
+    {
+      "question_id": "QG.S14.T13.V1",
+      "star_id": "S14",
+      "star_name": "整合与行动",
+      "semester": 1,
+      "release_week": 7,
+      "channel": "TOWER",
+      "sequence": 13,
+      "question_type": "SINGLE_CHOICE",
+      "difficulty": "INTEGRATION",
+      "knowledge_point": "整合方案的质量",
+      "stem": "比较以下两个成长方案，哪个更适合持续追踪？",
+      "options": [
+        {
+          "key": "A",
+          "text": "“成为一个没有缺点的人”"
+        },
+        {
+          "key": "B",
+          "text": "“从此每天都必须幸福”"
+        },
+        {
+          "key": "C",
+          "text": "“每周尝试一次具体沟通行动，记录结果并根据反馈调整”"
+        },
+        {
+          "key": "D",
+          "text": "“只要有人赞美就证明自己变好了”"
+        }
+      ],
+      "correct_option": "C",
+      "correct_answer_text": "“每周尝试一次具体沟通行动，记录结果并根据反馈调整”",
+      "explanation": "可执行、可记录、能迭代的计划比绝对化目标更适合行动学习。",
+      "source_reference": "第三章·人生使用说明书：WDEP与自我意识",
+      "source_type": "TEXTBOOK_RELATED",
+      "points": 1,
+      "content_version": "V1",
+      "publish_status": "PUBLISHED"
+    }
+  ]
+}

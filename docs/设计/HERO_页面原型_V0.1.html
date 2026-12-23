@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人生主角 HERO · 首版 MVP 页面原型 V0.1</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+body { background:#EFEDE6; display:flex; height:100vh; overflow:hidden; }
+/* ===== 左侧导航 ===== */
+#nav { width:270px; background:#fff; border-right:1px solid #E0DED4; overflow-y:auto; flex-shrink:0; }
+#nav h1 { font-size:15px; padding:16px 16px 4px; color:#3C3489; }
+#nav .ver { font-size:11px; color:#888; padding:0 16px 12px; border-bottom:1px solid #EEE; }
+.nav-group { padding:10px 12px 4px; font-size:12px; color:#BA7517; font-weight:600; }
+.nav-item { padding:8px 16px 8px 24px; font-size:13px; color:#444; cursor:pointer; border-left:3px solid transparent; }
+.nav-item:hover { background:#F5F3EC; }
+.nav-item.active { background:#EEEDFE; border-left-color:#534AB7; color:#3C3489; font-weight:600; }
+.nav-item .pg { color:#999; font-size:11px; margin-right:6px; }
+/* ===== 预览区 ===== */
+#stage { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:20px; overflow:auto; }
+#stage-title { font-size:14px; color:#666; margin-bottom:12px; }
+#stage-title b { color:#3C3489; }
+/* ===== 手机框 ===== */
+.phone { width:390px; height:800px; background:#fff; border-radius:28px; border:8px solid #2C2C2A; overflow:hidden; position:relative; flex-shrink:0; box-shadow:0 8px 30px rgba(0,0,0,.18); }
+.screen { width:100%; height:100%; overflow-y:auto; background:#F7F5EF; position:relative; }
+/* ===== PC 框 ===== */
+.pc { width:980px; height:640px; background:#fff; border-radius:10px; border:1px solid #CCC; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,.15); display:flex; flex-direction:column; }
+.pc-browser { height:34px; background:#F1EFE8; display:flex; align-items:center; padding:0 12px; gap:6px; flex-shrink:0; }
+.pc-browser i { width:10px; height:10px; border-radius:50%; background:#D3D1C7; display:block; }
+.pc-url { flex:1; background:#fff; border-radius:5px; font-size:11px; color:#888; padding:4px 10px; margin-left:8px; }
+.pc-body { flex:1; display:flex; overflow:hidden; }
+.pc-side { width:180px; background:#0F6E56; color:#fff; padding:16px 0; flex-shrink:0; }
+.pc-side .t { padding:0 18px 14px; font-size:15px; font-weight:600; border-bottom:1px solid rgba(255,255,255,.2); margin-bottom:10px; }
+.pc-side .it { padding:9px 18px; font-size:13px; opacity:.85; }
+.pc-side .it.on { background:rgba(255,255,255,.15); opacity:1; border-left:3px solid #FAC775; }
+.pc-main { flex:1; background:#F7F7F4; overflow-y:auto; padding:20px; }
+.pc-top { height:44px; background:#fff; border-bottom:1px solid #E5E5E0; display:flex; align-items:center; justify-content:flex-end; padding:0 20px; gap:14px; font-size:13px; color:#555; flex-shrink:0; }
+/* ===== 通用组件 ===== */
+.btn { display:block; width:100%; padding:13px 0; border:none; border-radius:24px; font-size:16px; text-align:center; cursor:pointer; }
+.btn-primary { background:#534AB7; color:#fff; }
+.btn-gold { background:#BA7517; color:#fff; }
+.btn-ghost { background:transparent; color:#534AB7; border:1px solid #534AB7; }
+.btn-disabled { background:#D3D1C7; color:#888; }
+.btn-wx { background:#07C160; color:#fff; }
+.btn-teal { background:#0F6E56; color:#fff; border-radius:6px; padding:8px 18px; width:auto; font-size:13px; }
+.card { background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 2px 8px rgba(60,52,137,.06); }
+.tag { display:inline-block; font-size:11px; padding:2px 10px; border-radius:10px; }
+.tag-doing { background:#FAEEDA; color:#BA7517; }
+.tag-done { background:#E1F5EE; color:#0F6E56; }
+.tag-lock { background:#F1EFE8; color:#888; }
+.tag-todo { background:#EEEDFE; color:#534AB7; }
+.tag-over { background:#FCEBEB; color:#A32D2D; }
+.privacy-bar { background:#FFF6E5; border:1px solid #FAC775; border-radius:10px; padding:8px 12px; font-size:12px; color:#854F0B; display:flex; gap:8px; align-items:flex-start; }
+.input { width:100%; border:1.5px solid #D3D1C7; border-radius:10px; padding:11px 12px; font-size:15px; background:#fff; }
+.input:focus { border-color:#534AB7; outline:none; }
+textarea.input { min-height:110px; resize:none; line-height:1.6; }
+.field-label { font-size:13px; color:#666; margin:14px 0 6px; }
+.err { color:#A32D2D; font-size:12px; margin-top:5px; }
+.dlg { background:rgba(255,255,255,.96); border-radius:14px; padding:14px 16px; position:relative; box-shadow:0 4px 14px rgba(0,0,0,.12); }
+.dlg .who { position:absolute; top:-13px; left:16px; background:#534AB7; color:#fff; font-size:12px; padding:3px 14px; border-radius:11px; }
+.dlg p { font-size:15px; line-height:1.75; color:#2C2C2A; margin-top:6px; }
+.dlg .next-hint { text-align:right; font-size:11px; color:#BA7517; margin-top:6px; }
+.portrait { background:#E4E1F5; border-radius:12px; display:flex; align-items:center; justify-content:center; color:#7F77DD; font-size:12px; }
+.scene-img { background:linear-gradient(180deg,#DCE4F5,#F3EDE0); display:flex; align-items:center; justify-content:center; color:#8A93B8; font-size:12px; }
+.tabbar { position:absolute; bottom:0; left:0; right:0; height:62px; background:#fff; border-top:1px solid #ECEAE2; display:flex; }
+.tabbar .tb { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:11px; color:#999; gap:3px; }
+.tabbar .tb.on { color:#534AB7; font-weight:600; }
+.tabbar .tb i { width:22px; height:22px; border-radius:7px; background:#ECEAE2; display:block; }
+.tabbar .tb.on i { background:#534AB7; }
+.topbar { height:56px; background:#fff; display:flex; align-items:center; padding:0 16px; gap:10px; border-bottom:1px solid #F0EEE6; }
+.topbar .ava { width:34px; height:34px; border-radius:50%; background:#E4E1F5; }
+.topbar .nm { font-size:14px; font-weight:600; color:#2C2C2A; }
+.topbar .lv { font-size:11px; color:#BA7517; background:#FAEEDA; border-radius:8px; padding:1px 7px; }
+.topbar .xp { margin-left:auto; font-size:12px; color:#534AB7; }
+.step-dots { display:flex; gap:6px; justify-content:center; }
+.step-dots i { width:8px; height:8px; border-radius:50%; background:#D3D1C7; }
+.step-dots i.on { background:#534AB7; }
+.scale-row { display:flex; gap:5px; }
+.scale-row .sc { flex:1; height:44px; border-radius:9px; background:#fff; border:1.5px solid #D3D1C7; display:flex; align-items:center; justify-content:center; font-size:14px; color:#666; }
+.scale-row .sc.on { background:#534AB7; color:#fff; border-color:#534AB7; font-weight:600; }
+.opt { background:#fff; border:1.5px solid #D3D1C7; border-radius:12px; padding:13px 14px; font-size:15px; margin-bottom:10px; }
+.opt.sel { border-color:#534AB7; background:#EEEDFE; }
+.opt.right { border-color:#0F6E56; background:#E1F5EE; }
+.opt.wrong { border-color:#A32D2D; background:#FCEBEB; }
+.star { width:34px; height:34px; border-radius:50%; background:#F1EFE8; display:flex; align-items:center; justify-content:center; font-size:10px; color:#B4B2A9; }
+.star.lit { background:#FAC775; color:#854F0B; font-weight:600; }
+.progress { height:8px; background:#ECEAE2; border-radius:4px; overflow:hidden; }
+.progress i { display:block; height:100%; background:#534AB7; border-radius:4px; }
+.tbl { width:100%; border-collapse:collapse; background:#fff; font-size:13px; }
+.tbl th { background:#F1EFE8; text-align:left; padding:9px 10px; color:#555; font-weight:600; border-bottom:1px solid #E5E3DA; }
+.tbl td { padding:9px 10px; border-bottom:1px solid #F0EEE6; color:#333; }
+.num-card { background:#fff; border-radius:10px; padding:14px; flex:1; }
+.num-card .n { font-size:24px; font-weight:600; color:#0F6E56; }
+.num-card .l { font-size:12px; color:#888; margin-top:4px; }
+.anno { position:absolute; background:#A32D2D; color:#fff; font-size:10px; border-radius:50%; width:20px; height:20px; display:flex; align-items:center; justify-content:center; z-index:5; }
+</style>
+</head>
+<body>
+<div id="nav">
+  <h1>人生主角 HERO · 页面原型</h1>
+  <div class="ver">首版 MVP V0.1 ｜ 2026-10-12 ｜ 学生端 390px / 教师端 1440 布局（演示缩放）</div>
+  <div id="nav-list"></div>
+</div>
+<div id="stage">
+  <div id="stage-title"></div>
+  <div id="stage-body"></div>
+</div>
+<script>
+var P = [];
+function pg(id, group, title, body, pc) { P.push({id:id, group:group, title:title, body:body, pc:!!pc}); }
+
+/* ================= 学生端 ================= */
+/* PG-001 登录 */
+pg("PG-001","学生端 · 进入体验","启动及登录",
+'<div class="screen"><div style="padding:90px 32px 0;text-align:center">'
++'<div style="width:96px;height:96px;border-radius:26px;background:#534AB7;margin:0 auto;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px">小程序<br>LOGO</div>'
++'<div style="font-size:22px;font-weight:600;color:#3C3489;margin-top:18px">人生主角 HERO</div>'
++'<div style="font-size:13px;color:#888;margin-top:6px">大学生心理健康沉浸式互动平台</div>'
++'<div class="progress" style="margin:34px 20px 8px"><i style="width:70%"></i></div>'
++'<div style="font-size:11px;color:#999">资源加载中…（C-17 骨架/进度）</div>'
++'<button class="btn btn-wx" style="margin-top:26px">微信一键登录</button>'
++'<div style="font-size:11px;color:#999;margin-top:16px;line-height:1.8">登录即代表同意《用户协议》与《隐私政策》<br>仅面向课程名单内学生开放</div>'
++'<div style="margin-top:18px;background:#FCEBEB;border-radius:10px;padding:9px 12px;font-size:12px;color:#A32D2D;text-align:left">失败态示例：学号不在课程名单内，请联系任课教师（C-09/C-16）</div>'
++'</div></div>');
+
+/* PG-002 邀请函 */
+pg("PG-002","学生端 · 进入体验","邀请函（过场）",
+'<div class="screen"><div class="scene-img" style="height:100%;position:relative">'
++'<div style="position:absolute;top:60px;left:36px;right:36px;bottom:120px;background:#FFFDF6;border-radius:8px;padding:30px 26px;box-shadow:0 6px 24px rgba(0,0,0,.12)">'
++'<div style="text-align:center;font-size:17px;color:#854F0B;font-weight:600">邀 请 函</div>'
++'<div style="width:44px;height:44px;border-radius:50%;background:#BA7517;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;margin:16px auto">火漆印</div>'
++'<p style="font-size:14px;line-height:2.1;color:#4A4438;margin-top:10px">亲爱的同学：<br>栖光镇的灯已经亮起。这里珍藏着十四颗能力之星，等待一位主角用一年的时间逐一点亮。<br>我是阿达，你的引路人。请随我来。</p>'
++'<div style="text-align:right;font-size:12px;color:#999;margin-top:16px">—— 栖光镇居民 敬上</div></div>'
++'<button class="btn btn-gold" style="position:absolute;bottom:46px;left:60px;right:60px;width:auto">接受邀请，启程赴约</button>'
++'<div style="position:absolute;top:20px;right:16px;font-size:11px;color:#fff;background:rgba(0,0,0,.3);padding:3px 10px;border-radius:10px">场景与文字分层 · 未读/已读两态</div>'
++'</div></div>');
+
+/* PG-003 首次对话 */
+pg("PG-003","学生端 · 进入体验","首次 NPC 对话（阿达）",
+'<div class="screen"><div class="scene-img" style="height:46%;position:relative">场景·初到小镇（P0 母版）'
++'<div class="portrait" style="position:absolute;right:18px;bottom:-24px;width:130px;height:210px">阿达立绘<br>4表情切换<br>（C-13 同锚点）</div></div>'
++'<div style="padding:44px 18px 0">'
++'<div class="dlg"><span class="who">阿达</span><p>欢迎来到栖光镇。接下来的一年，我会陪你走完十四段旅程。别急，我们先认识一下彼此。</p><div class="next-hint">点击任意处继续 ▾</div></div>'
++'<div style="display:flex;justify-content:space-between;margin-top:14px;align-items:center">'
++'<span style="font-size:11px;color:#999">进度保存 · 中途退出可续看</span>'
++'<button class="btn btn-ghost" style="width:auto;padding:7px 18px;font-size:13px">跳过已读</button></div>'
++'</div></div>');
+
+/* PG-004 预设选择 */
+pg("PG-004","学生端 · 进入体验","主角预设选择",
+'<div class="screen"><div style="padding:20px 18px">'
++'<div style="font-size:17px;font-weight:600;color:#3C3489">选择你的主角形象</div>'
++'<div style="font-size:12px;color:#999;margin:4px 0 14px">形象确认后本学年不可修改</div>'
++'<div class="portrait" style="height:230px;font-size:13px">大图预览区<br>（当前选中形象）</div>'
++'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0">'
++'<div class="portrait" style="height:74px;border:2.5px solid #534AB7">形象A</div>'
++'<div class="portrait" style="height:74px">形象B</div>'
++'<div class="portrait" style="height:74px">形象C</div>'
++'<div class="portrait" style="height:74px">形象D</div></div>'
++'<button class="btn btn-primary">确认形象</button>'
++'<div style="font-size:11px;color:#999;text-align:center;margin-top:10px">4—6 套预设 · 选中描边态（P0 素材）</div>'
++'</div></div>');
+
+/* PG-005 昵称 */
+pg("PG-005","学生端 · 进入体验","昵称与身份资料",
+'<div class="screen"><div style="padding:20px 18px">'
++'<div style="font-size:17px;font-weight:600;color:#3C3489">你的主角名字</div>'
++'<div class="field-label">昵称（2—12 字，仅自己可见）</div>'
++'<input class="input" value="追光者">'
++'<div class="err">校验示例：昵称长度需在 2—12 字之间</div>'
++'<div class="field-label">身份核验（名单自动匹配，只读）</div>'
++'<div class="card" style="font-size:14px;line-height:2">学号：2023****12<br>姓名：张*<br>班级：2026级心理1班</div>'
++'<button class="btn btn-primary" style="margin-top:22px">下一步</button>'
++'</div></div>');
+
+/* PG-006 一年之约 */
+pg("PG-006","学生端 · 进入体验","一年之约（分步表单）",
+'<div class="screen"><div style="padding:16px 18px">'
++'<div class="privacy-bar">本页内容属于你的私人记录，仅本人可见，教师端无法查看。</div>'
++'<div style="display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px">'
++'<div style="font-size:17px;font-weight:600;color:#3C3489">一年之约</div>'
++'<span style="font-size:12px;color:#999">第 1 / 4 步</span></div>'
++'<div class="step-dots" style="justify-content:flex-start;margin-bottom:6px"><i class="on"></i><i></i><i></i><i></i></div>'
++'<div class="field-label">这一年，你最想成长的方向是什么？</div>'
++'<textarea class="input" placeholder="例：希望能更从容地表达自己的想法……"></textarea>'
++'<div style="font-size:11px;color:#999;text-align:right;margin-top:4px">0 / 200</div>'
++'<div style="display:flex;gap:10px;margin-top:14px">'
++'<button class="btn btn-ghost" style="flex:1">存草稿</button>'
++'<button class="btn btn-primary" style="flex:2">下一步</button></div>'
++'<div style="font-size:11px;color:#999;margin-top:12px;line-height:1.8">步骤：成长方向 → 可观察行为锚点 → 可能的阻碍 → 第一小步<br>提交后生成「目标 V1」，绑定学年时间戳</div>'
++'</div></div>');
+
+/* PG-007 基线评分 */
+pg("PG-007","学生端 · 进入体验","初始 0—10 分（基线）",
+'<div class="screen"><div style="padding:16px 18px">'
++'<div class="privacy-bar">自评分数是个人目标的私人刻度，不是诊断结果，仅本人可见。</div>'
++'<div style="font-size:17px;font-weight:600;color:#3C3489;margin:16px 0 6px">此刻的你，离这个目标有多远？</div>'
++'<div style="font-size:13px;color:#888;margin-bottom:14px">0 = 还没有开始 ｜ 10 = 已经成为想要的样子</div>'
++'<div class="scale-row">'
++'<div class="sc">0</div><div class="sc">1</div><div class="sc">2</div><div class="sc">3</div><div class="sc">4</div><div class="sc">5</div></div>'
++'<div class="scale-row" style="margin-top:5px">'
++'<div class="sc">6</div><div class="sc on">7</div><div class="sc">8</div><div class="sc">9</div><div class="sc">10</div><div class="sc" style="visibility:hidden"></div></div>'
++'<div class="field-label">为什么是这个分数？（可选）</div>'
++'<textarea class="input" style="min-height:80px" placeholder="写下一句话就好……"></textarea>'
++'<button class="btn btn-primary" style="margin-top:18px">确认我的起点刻度</button>'
++'<div style="font-size:11px;color:#999;text-align:center;margin-top:10px">未选择刻度时按钮置灰（C-07）</div>'
++'</div></div>');
+
+/* PG-008 启程成功 */
+pg("PG-008","学生端 · 进入体验","启程成功",
+'<div class="screen"><div style="padding:40px 24px 0;text-align:center">'
++'<div style="width:110px;height:110px;border-radius:50%;background:#FAEEDA;border:3px solid #FAC775;margin:0 auto;display:flex;align-items:center;justify-content:center;color:#854F0B;font-size:12px">启程<br>纪念章</div>'
++'<div style="font-size:20px;font-weight:600;color:#3C3489;margin-top:18px">契约已立下，主角就位！</div>'
++'<div class="card" style="margin-top:22px;text-align:left;font-size:14px;line-height:2.1">'
++'<b>追光者</b>　<span class="tag tag-todo">Lv.1</span><br>能力之星：0 / 14<br>学年目标：已封存（V1 · 2026-10）<br>首个任务：第一关「认识栖光镇」</div>'
++'<button class="btn btn-gold" style="margin-top:24px">前往小镇</button>'
++'</div></div>');
+
+/* PG-009 主角广场 */
+pg("PG-009","学生端 · 导航","主角广场（首页）",
+'<div class="screen"><div class="topbar"><div class="ava"></div><span class="nm">追光者</span><span class="lv">Lv.1</span><span class="xp">★ 0 XP</span></div>'
++'<div style="padding:14px 14px 80px">'
++'<div class="card" style="display:flex;gap:10px;align-items:center"><span style="font-size:16px">📣</span><div style="flex:1;font-size:13px;color:#555">公告：第一关已于今日开放，截止 10-20 24:00</div><span style="font-size:11px;color:#999">›</span></div>'
++'<div class="card" style="margin-top:12px;border-left:4px solid #BA7517">'
++'<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:15px">当前任务</b><span class="tag tag-doing">进行中</span></div>'
++'<div style="font-size:14px;margin-top:8px">第一关 · 环节② 知识试炼</div>'
++'<div class="progress" style="margin:10px 0"><i style="width:20%"></i></div>'
++'<button class="btn btn-primary" style="padding:9px 0;font-size:14px">继续闯关</button></div>'
++'<div class="scene-img" style="height:170px;border-radius:14px;margin-top:12px;position:relative">场景·主角广场（点击进地图）'
++'<span style="position:absolute;bottom:10px;right:12px;background:rgba(83,74,183,.9);color:#fff;font-size:12px;padding:5px 14px;border-radius:14px">进入小镇地图 ›</span></div>'
++'<div class="card" style="margin-top:12px;display:flex;gap:10px;align-items:center"><span style="font-size:15px">✉</span><div style="flex:1;font-size:13px;color:#555">居民信箱：你有 1 封未读来信</div><span class="tag tag-doing">新</span></div>'
++'</div>'
++'<div class="tabbar"><div class="tb on"><i></i>主页</div><div class="tb"><i></i>地图</div><div class="tb"><i></i>任务</div><div class="tb"><i></i>档案</div></div>'
++'</div>');
+
+/* PG-011 地图 */
+pg("PG-011","学生端 · 导航","小镇地图",
+'<div class="screen"><div class="topbar"><span style="font-size:16px;color:#534AB7">‹</span><span class="nm">栖光镇地图</span></div>'
++'<div class="scene-img" style="height:calc(100% - 118px);position:relative">横版全景 · 竖屏局部裁切（1920×1080 母版）'
++'<div style="position:absolute;top:18%;left:12%;text-align:center"><div style="width:56px;height:56px;border-radius:14px;background:#534AB7;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;border:3px solid #FAC775">十四星塔</div><span style="font-size:11px;background:#fff;padding:1px 8px;border-radius:8px;display:inline-block;margin-top:4px">当前关 ✦</span></div>'
++'<div style="position:absolute;top:50%;left:55%;text-align:center"><div style="width:52px;height:52px;border-radius:14px;background:#B4B2A9;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px">行动工坊</div><span style="font-size:11px;background:#F1EFE8;color:#888;padding:1px 8px;border-radius:8px;display:inline-block;margin-top:4px">🔒 未开放</span></div>'
++'<div style="position:absolute;top:64%;left:20%;text-align:center"><div style="width:52px;height:52px;border-radius:14px;background:#B4B2A9;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px">心绪湖</div><span style="font-size:11px;background:#F1EFE8;color:#888;padding:1px 8px;border-radius:8px;display:inline-block;margin-top:4px">🔒 未开放</span></div>'
++'<div style="position:absolute;top:30%;left:68%;text-align:center"><div style="width:52px;height:52px;border-radius:14px;background:#7F77DD;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px">主角之家</div><span style="font-size:11px;background:#fff;padding:1px 8px;border-radius:8px;display:inline-block;margin-top:4px">可进入</span></div>'
++'</div>'
++'<div class="tabbar"><div class="tb"><i></i>主页</div><div class="tb on"><i></i>地图</div><div class="tb"><i></i>任务</div><div class="tb"><i></i>档案</div></div>'
++'</div>');
+
+/* PG-014 星总览 */
+pg("PG-014","学生端 · 第一关 CH01","十四颗星总览",
+'<div class="screen"><div class="topbar"><span style="font-size:16px;color:#534AB7">‹</span><span class="nm">十四星塔</span></div>'
++'<div style="padding:18px">'
++'<div style="font-size:13px;color:#888;margin-bottom:14px">逐关解锁 · 每完成一关点亮一颗能力之星</div>'
++'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">'
++'<div style="text-align:center"><div class="star lit" style="width:52px;height:52px;margin:0 auto">CH01</div><div style="font-size:11px;color:#854F0B;margin-top:5px">进行中</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">CH02</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">CH03</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">CH04</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">CH05</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">…</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">…</div></div>'
++'<div style="text-align:center"><div class="star" style="width:52px;height:52px;margin:0 auto">🔒</div><div style="font-size:11px;color:#B4B2A9;margin-top:5px">CH14</div></div></div>'
++'<div class="card" style="margin-top:22px;font-size:13px;color:#666;line-height:1.9">💡 首版仅开放 CH01，其余关卡由教师按教学进度逐班开放。</div>'
++'</div></div>');
+
+/* PG-015 单关说明 */
+pg("PG-015","学生端 · 第一关 CH01","单关说明",
+'<div class="screen"><div class="topbar"><span style="font-size:16px;color:#534AB7">‹</span><span class="nm">第一关 · 认识栖光镇</span></div>'
++'<div style="padding:16px 16px 90px">'
++'<div class="scene-img" style="height:110px;border-radius:12px">场景·十四星塔（P0）</div>'
++'<div class="card" style="margin-top:12px"><b style="font-size:14px">学习目标</b>'
++'<div style="font-size:13px;color:#555;line-height:2;margin-top:6px">① 认识小镇与居民，理解「主动求助」的意义<br>② 掌握知识点：心理求助渠道与误区</div></div>'
++'<div class="card" style="margin-top:12px"><b style="font-size:14px">闯关环节</b>'
++'<div style="font-size:13px;line-height:2.3;margin-top:6px">① 剧情导入 <span class="tag tag-done">已完成</span><br>② 知识试炼 <span class="tag tag-doing">进行中</span><br>③ 人生抉择 <span class="tag tag-todo">未开始</span><br>④ 现实行动 <span class="tag tag-todo">未开始</span><br>⑤ 星光结算 <span class="tag tag-lock">未解锁</span></div></div>'
++'<div style="font-size:12px;color:#A32D2D;margin-top:12px">⏰ 截止时间：2026-10-20 24:00（教师配置）</div>'
++'<button class="btn btn-primary" style="margin-top:14px">继续闯关</button>'
++'</div></div>');
+
+/* PG-016 剧情 */
+pg("PG-016","学生端 · 第一关 CH01","环节① 剧情导入",
+'<div class="screen"><div class="scene-img" style="height:46%;position:relative">场景·星光茶馆（P0）'
++'<div class="portrait" style="position:absolute;right:18px;bottom:-24px;width:130px;height:210px">星野立绘<br>（P0 角色）</div></div>'
++'<div style="padding:44px 18px 0">'
++'<div class="dlg"><span class="who" style="background:#0F6E56">星野</span><p>欢迎光临……抱歉，今天店里有点忙乱。你是刚搬来的新邻居吗？</p><div class="next-hint">点击继续 ▾</div></div>'
++'<div class="step-dots" style="margin-top:16px"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>'
++'<div style="display:flex;justify-content:space-between;margin-top:12px;align-items:center"><span style="font-size:11px;color:#999">剧情 2/6 · 进度自动保存</span><button class="btn btn-ghost" style="width:auto;padding:7px 18px;font-size:13px">跳过已读</button></div>'
++'</div></div>');
+
+/* PG-017 单选 */
+pg("PG-017","学生端 · 第一关 CH01","环节② 知识试炼 · 单选",
+'<div class="screen"><div style="padding:18px">'
++'<div style="display:flex;justify-content:space-between;font-size:12px;color:#999"><span>知识试炼 1/4</span><span>单选题</span></div>'
++'<div class="progress" style="margin:8px 0 16px"><i style="width:25%"></i></div>'
++'<div class="card" style="font-size:15px;line-height:1.8">当你持续两周感到情绪低落、难以集中注意力时，更合适的做法是？</div>'
++'<div style="margin-top:14px">'
++'<div class="opt wrong">A. 硬撑过去，不告诉任何人</div>'
++'<div class="opt right">B. 主动联系学校心理中心或可信任的人</div>'
++'<div class="opt">C. 在网上对号入座自我诊断</div></div>'
++'<div class="card" style="background:#E1F5EE;font-size:13px;line-height:1.9;color:#085041">✔ 回答正确<br><b>解析：</b>主动求助是有效且被鼓励的方式；自我诊断容易放大焦虑。（服务端判分 + 解析配置化）</div>'
++'<button class="btn btn-primary" style="margin-top:16px">下一题</button>'
++'</div></div>');
+
+/* PG-018 判断 */
+pg("PG-018","学生端 · 第一关 CH01","环节② 知识试炼 · 判断",
+'<div class="screen"><div style="padding:18px">'
++'<div style="display:flex;justify-content:space-between;font-size:12px;color:#999"><span>知识试炼 2/4</span><span>判断题</span></div>'
++'<div class="progress" style="margin:8px 0 16px"><i style="width:50%"></i></div>'
++'<div class="card" style="font-size:15px;line-height:1.8">「寻求心理帮助说明一个人心理脆弱。」这种说法对吗？</div>'
++'<div style="display:flex;gap:12px;margin-top:18px">'
++'<button class="btn btn-ghost" style="flex:1;border-color:#0F6E56;color:#0F6E56">✔ 对</button>'
++'<button class="btn btn-ghost" style="flex:1;border-color:#A32D2D;color:#A32D2D">✘ 错</button></div>'
++'<div style="font-size:12px;color:#999;margin-top:14px;text-align:center">提交后显示正误反馈与解析（同单选组件 C-10）</div>'
++'</div></div>');
+
+/* PG-019 填空 */
+pg("PG-019","学生端 · 第一关 CH01","环节② 知识试炼 · 填空",
+'<div class="screen"><div style="padding:18px">'
++'<div style="display:flex;justify-content:space-between;font-size:12px;color:#999"><span>知识试炼 3/4</span><span>填空题</span></div>'
++'<div class="progress" style="margin:8px 0 16px"><i style="width:75%"></i></div>'
++'<div class="card" style="font-size:15px;line-height:2">学校为同学们提供的免费心理支持机构叫做「心理______中心」。</div>'
++'<div class="field-label">你的答案</div>'
++'<input class="input" placeholder="请输入">'
++'<button class="btn btn-primary" style="margin-top:16px">提交</button>'
++'<div class="card" style="background:#FAEEDA;font-size:13px;color:#854F0B;margin-top:14px;line-height:1.8">纠正态示例：参考答案「健康教育与咨询」—— 同义表达可由题库配置判定（C-10 填空模式）</div>'
++'</div></div>');
+
+/* PG-020 情境选择 */
+pg("PG-020","学生端 · 第一关 CH01","环节③ 人生抉择",
+'<div class="screen"><div class="scene-img" style="height:34%;position:relative">场景·茶馆内景'
++'<div class="portrait" style="position:absolute;right:18px;bottom:-20px;width:110px;height:176px">星野<br>为难表情</div></div>'
++'<div style="padding:36px 18px 0">'
++'<div class="dlg"><span class="who" style="background:#0F6E56">星野</span><p>店里实在忙不过来了……可我又不好意思开口请人帮忙。</p></div>'
++'<div style="font-size:13px;color:#888;margin:14px 0 8px">你会怎么回应她？</div>'
++'<div class="opt sel">A.「我可以搭把手，你也可以直接告诉大家需要什么。」</div>'
++'<div class="opt">B.「要不今天提前打烊吧。」</div>'
++'<div class="opt">C.（默默帮她收拾桌子，不说话）</div>'
++'<div style="font-size:11px;color:#999;margin-top:6px">2—3 分支 · 差异反馈后合流回主线（C-05 + C-04）</div>'
++'</div></div>');
+
+/* PG-022 现实行动 */
+pg("PG-022","学生端 · 第一关 CH01","环节④ 现实行动（文本作业）",
+'<div class="screen"><div style="padding:16px 18px">'
++'<div class="card" style="border-left:4px solid #534AB7"><b style="font-size:14px">现实行动任务</b>'
++'<p style="font-size:13px;color:#555;line-height:1.9;margin-top:6px">本周内向一位可信任的人，主动表达一次自己的真实感受（任何小事都可以），然后记录你的感受。</p></div>'
++'<div class="privacy-bar" style="margin-top:12px">本反思为「课程提交」，教师端可见；如选择「私人记录」则仅本人可见（D4 双通道）。</div>'
++'<div class="field-label">行动反思（草稿每 30 秒自动保存）</div>'
++'<textarea class="input" placeholder="我向___表达了___，当时我的感受是……"></textarea>'
++'<div style="display:flex;justify-content:space-between;font-size:11px;color:#999;margin-top:4px"><span>已自动保存草稿 17:02</span><span>0 / 500</span></div>'
++'<button class="btn btn-primary" style="margin-top:16px">提交反思</button>'
++'<div style="font-size:11px;color:#999;text-align:center;margin-top:8px">提交中按钮转 loading，防重复提交（幂等）</div>'
++'</div></div>');
+
+/* PG-023 结算 */
+pg("PG-023","学生端 · 第一关 CH01","环节⑤ 星光结算",
+'<div class="screen"><div style="padding:36px 24px 0;text-align:center;position:relative;height:100%;background:linear-gradient(180deg,#26215C,#3C3489)">'
++'<div style="width:120px;height:120px;border-radius:50%;background:#FAC775;margin:20px auto 0;display:flex;align-items:center;justify-content:center;color:#854F0B;font-size:15px;font-weight:600;border:6px solid #FAEEDA">第一颗星<br>点亮！</div>'
++'<div style="color:#FAEEDA;font-size:13px;margin-top:14px">「主动求助之星」· 星星点亮动效（C-12）</div>'
++'<div class="card" style="margin-top:24px;text-align:left;font-size:14px;line-height:2.2">'
++'<b>结算明细</b>（event_id 幂等，重复进入不重发）<br>能力之星 +1（1/14）<br>经验值 XP +100<br>启程纪念章 ×1</div>'
++'<div class="card" style="margin-top:12px;text-align:left;font-size:13px;line-height:2;color:#639922">✔ 剧情导入　✔ 知识试炼　✔ 人生抉择<br>✔ 现实行动　✔ 星光结算</div>'
++'<button class="btn btn-gold" style="margin-top:20px">收下星光，回到主角之家</button>'
++'</div></div>');
+
+/* PG-031 任务中心 */
+pg("PG-031","学生端 · 行动工坊","任务中心",
+'<div class="screen"><div class="topbar"><span class="nm">任务中心</span></div>'
++'<div style="padding:14px 14px 80px">'
++'<div class="card" style="border-left:4px solid #BA7517;margin-bottom:12px">'
++'<div style="display:flex;justify-content:space-between"><b style="font-size:14px">第一关 · 现实行动</b><span class="tag tag-doing">必做·进行中</span></div>'
++'<div style="font-size:12px;color:#888;margin-top:6px">截止 10-20 24:00 ｜ 点击进入环节④</div></div>'
++'<div class="card" style="border-left:4px solid #639922;margin-bottom:12px;opacity:.85">'
++'<div style="display:flex;justify-content:space-between"><b style="font-size:14px">第一关 · 知识试炼</b><span class="tag tag-done">已完成</span></div>'
++'<div style="font-size:12px;color:#888;margin-top:6px">完成于 10-12 15:40</div></div>'
++'<div class="card" style="text-align:center;padding:30px;color:#B4B2A9;font-size:13px">空态示例：暂无新任务，去小镇逛逛吧（C-16）</div>'
++'</div>'
++'<div class="tabbar"><div class="tb"><i></i>主页</div><div class="tb"><i></i>地图</div><div class="tb on"><i></i>任务</div><div class="tb"><i></i>档案</div></div>'
++'</div>');
+
+/* PG-051 主角之家 */
+pg("PG-051","学生端 · 主角之家","主角之家（档案）",
+'<div class="screen"><div class="scene-img" style="height:150px;position:relative">场景·主角之家（P0）'
++'<div class="portrait" style="position:absolute;left:50%;transform:translateX(-50%);bottom:-30px;width:72px;height:72px;border-radius:50%;border:3px solid #fff">形象</div></div>'
++'<div style="padding:40px 16px 80px">'
++'<div style="text-align:center"><b style="font-size:17px">追光者</b>　<span class="tag tag-todo">Lv.1</span></div>'
++'<div style="display:flex;align-items:center;gap:8px;margin-top:12px"><span style="font-size:12px;color:#888">XP 100/300</span><div class="progress" style="flex:1"><i style="width:33%"></i></div></div>'
++'<div class="card" style="margin-top:14px"><b style="font-size:14px">能力之星 1/14</b>'
++'<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:10px">'
++'<div class="star lit"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div></div>'
++'<div class="card" style="margin-top:12px;display:flex;align-items:center;gap:12px"><div style="width:44px;height:44px;border-radius:50%;background:#FAEEDA;border:2px solid #FAC775;display:flex;align-items:center;justify-content:center;font-size:9px;color:#854F0B">启程章</div><div style="font-size:13px">启程纪念章<br><span style="color:#999;font-size:11px">2026-10-12 获得</span></div></div>'
++'<div class="card" style="margin-top:12px"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:14px">一年之约（V1）</b><span class="tag tag-lock">仅本人可见</span></div>'
++'<div style="font-size:13px;color:#666;margin-top:6px;line-height:1.8">希望能更从容地表达自己…… 起点刻度 7/10</div></div>'
++'<div class="card" style="margin-top:12px;display:flex;justify-content:space-between;align-items:center"><span style="font-size:14px">帮助与求助（校内真实渠道）</span><span style="color:#999">›</span></div>'
++'</div>'
++'<div class="tabbar"><div class="tb"><i></i>主页</div><div class="tb"><i></i>地图</div><div class="tb"><i></i>任务</div><div class="tb on"><i></i>档案</div></div>'
++'</div>');
+
+/* PG-057 求助 */
+pg("PG-057","学生端 · 主角之家","帮助与求助",
+'<div class="screen"><div class="topbar"><span style="font-size:16px;color:#534AB7">‹</span><span class="nm">帮助与求助</span></div>'
++'<div style="padding:16px">'
++'<div class="card" style="margin-bottom:12px"><b style="font-size:14px">校心理健康教育与咨询中心</b><div style="font-size:13px;color:#555;line-height:2;margin-top:6px">预约电话：000-00000000<br>地址：学生服务中心 3 层<br>开放时间：周一至周五 9:00—17:00</div></div>'
++'<div class="card" style="margin-bottom:12px"><b style="font-size:14px">辅导员 / 任课教师</b><div style="font-size:13px;color:#555;line-height:2;margin-top:6px">企业微信直连（由学校配置）</div></div>'
++'<div class="card" style="margin-bottom:12px"><b style="font-size:14px">全国心理援助热线</b><div style="font-size:13px;color:#555;line-height:2;margin-top:6px">12356（24 小时）</div></div>'
++'<div class="privacy-bar">本应用是成长陪伴工具，不能替代专业心理服务；如有紧急困扰，请直接联系上方渠道。</div>'
++'</div></div>');
+
+/* ================= 教师端 ================= */
+var side = '<div class="pc-side"><div class="t">HERO 教师端</div><div class="it">仪表盘</div><div class="it">班级与学生</div><div class="it">任务开放</div><div class="it">完成查看</div><div class="it">报表导出</div></div>';
+var top = '<div class="pc-top"><span>2026级心理1班 ▾</span><span>王老师</span><span style="color:#A32D2D">退出</span></div>';
+function pcwrap(url, main, onIdx) {
+  var items = ["仪表盘","班级与学生","任务开放","完成查看","报表导出"];
+  var s = '<div class="pc-side"><div class="t">HERO 教师端</div>';
+  for (var i=0;i<items.length;i++) s += '<div class="it'+(i===onIdx?' on':'')+'">'+items[i]+'</div>';
+  s += '</div>';
+  return '<div class="pc"><div class="pc-browser"><i></i><i></i><i></i><div class="pc-url">'+url+'</div></div>'
+    + '<div style="flex:1;display:flex;flex-direction:column;overflow:hidden">' + top
+    + '<div class="pc-body">' + s + '<div class="pc-main">' + main + '</div></div></div></div>';
+}
+
+/* PG-064 */
+pg("PG-064","教师端 · PC Web","教师登录",
+'<div class="pc"><div class="pc-browser"><i></i><i></i><i></i><div class="pc-url">hero.school.edu/teacher/login</div></div>'
++'<div style="flex:1;display:flex;align-items:center;justify-content:center;background:#F7F7F4">'
++'<div style="width:360px;background:#fff;border-radius:12px;padding:34px;box-shadow:0 4px 20px rgba(0,0,0,.08)">'
++'<div style="font-size:19px;font-weight:600;color:#0F6E56;text-align:center">人生主角 HERO · 教师端</div>'
++'<div class="field-label">教师账号</div><input class="input" value="wang.laoshi">'
++'<div class="field-label">密码</div><input class="input" type="password" value="******">'
++'<button class="btn btn-teal" style="width:100%;margin-top:20px;padding:11px 0;font-size:15px">登录</button>'
++'<div class="err" style="margin-top:10px">失败态示例：账号不存在或无教师角色，请联系平台管理员</div>'
++'</div></div></div>', true);
+
+/* PG-065 */
+pg("PG-065","教师端 · PC Web","教师主页仪表盘",
+pcwrap("hero.school.edu/teacher/dashboard",
+'<div style="display:flex;gap:14px">'
++'<div class="num-card"><div class="n">42</div><div class="l">本班学生</div></div>'
++'<div class="num-card"><div class="n">1</div><div class="l">开放中任务</div></div>'
++'<div class="num-card"><div class="n">61%</div><div class="l">第一关完成率</div></div>'
++'<div class="num-card"><div class="n">3</div><div class="l">临期未交提醒</div></div></div>'
++'<div class="card" style="margin-top:16px"><b style="font-size:14px">最近动态</b>'
++'<table class="tbl" style="margin-top:10px"><tr><th>时间</th><th>学生</th><th>事件</th></tr>'
++'<tr><td>10-12 16:40</td><td>张*</td><td>完成 第一关·知识试炼</td></tr>'
++'<tr><td>10-12 15:12</td><td>李**</td><td>提交 现实行动反思</td></tr>'
++'<tr><td>10-12 14:03</td><td>王*</td><td>完成角色创建</td></tr></table></div>'
++'<div style="font-size:12px;color:#888;margin-top:14px">隐私红线：本端不展示任何私人记录（一年之约、自评分数、私人反思）。</div>', 0), true);
+
+/* PG-067 */
+pg("PG-067","教师端 · PC Web","班级与学生名单",
+pcwrap("hero.school.edu/teacher/students",
+'<div style="display:flex;gap:10px;margin-bottom:14px"><input class="input" style="width:240px" placeholder="搜索学号 / 姓名"><button class="btn btn-teal">搜索</button>'
++'<span style="margin-left:auto;font-size:12px;color:#888;align-self:center">仅显示已授权班级（越权请求被服务端拒绝）</span></div>'
++'<table class="tbl"><tr><th>学号</th><th>姓名</th><th>角色创建</th><th>一年之约</th><th>注册时间</th></tr>'
++'<tr><td>2023**01</td><td>张*</td><td><span class="tag tag-done">已创建</span></td><td><span class="tag tag-done">已提交</span></td><td>10-12 13:58</td></tr>'
++'<tr><td>2023**02</td><td>李**</td><td><span class="tag tag-done">已创建</span></td><td><span class="tag tag-doing">草稿</span></td><td>10-12 14:20</td></tr>'
++'<tr><td>2023**03</td><td>王*</td><td><span class="tag tag-todo">未创建</span></td><td><span class="tag tag-lock">—</span></td><td>—</td></tr></table>'
++'<div style="font-size:12px;color:#999;margin-top:10px">分页 1 / 5 ｜ 名单由技术侧预导入，教师端只读</div>', 1), true);
+
+/* PG-068 */
+pg("PG-068","教师端 · PC Web","单生学习进度",
+pcwrap("hero.school.edu/teacher/students/2023xx01",
+'<div class="card" style="display:flex;gap:14px;align-items:center"><div style="width:46px;height:46px;border-radius:50%;background:#E1F5EE"></div>'
++'<div><b>张*（2023**01）</b><div style="font-size:12px;color:#888">2026级心理1班</div></div>'
++'<div style="margin-left:auto;font-size:13px;color:#0F6E56">第一关进度 80%</div></div>'
++'<div class="card" style="margin-top:14px"><b style="font-size:14px">环节完成状态</b>'
++'<table class="tbl" style="margin-top:10px"><tr><th>环节</th><th>状态</th><th>完成时间</th></tr>'
++'<tr><td>① 剧情导入</td><td><span class="tag tag-done">已完成</span></td><td>10-12 14:10</td></tr>'
++'<tr><td>② 知识试炼</td><td><span class="tag tag-done">已完成</span></td><td>10-12 16:40</td></tr>'
++'<tr><td>③ 人生抉择</td><td><span class="tag tag-done">已完成</span></td><td>10-12 16:45</td></tr>'
++'<tr><td>④ 现实行动</td><td><span class="tag tag-doing">进行中</span></td><td>—</td></tr>'
++'<tr><td>⑤ 星光结算</td><td><span class="tag tag-lock">未解锁</span></td><td>—</td></tr></table></div>'
++'<div class="card" style="margin-top:14px;font-size:13px;color:#854F0B;background:#FFF6E5">课程提交可见：现实行动反思（提交后可查看）；私人记录（一年之约、自评分数）按隐私原则不展示。</div>', 1), true);
+
+/* PG-069 */
+pg("PG-069","教师端 · PC Web","任务开放（布置/截止）",
+pcwrap("hero.school.edu/teacher/tasks/publish",
+'<div class="card"><b style="font-size:15px">开放关卡任务</b>'
++'<div class="field-label">选择关卡</div><input class="input" value="第一关 · 认识栖光镇（首版仅此关）" readonly>'
++'<div class="field-label">开放状态</div><div style="display:flex;gap:10px;align-items:center"><span class="tag tag-done" style="font-size:13px;padding:5px 16px">已开放</span><span style="font-size:12px;color:#888">关闭后学生不可进入且不可领奖</span></div>'
++'<div class="field-label">截止时间</div><input class="input" value="2026-10-20 24:00">'
++'<div class="field-label">任务说明（学生端可见）</div><textarea class="input" style="min-height:80px">请在截止前完成第一关全部五个环节。</textarea>'
++'<div style="display:flex;gap:10px;margin-top:18px"><button class="btn btn-teal">保存并发布</button><button class="btn btn-ghost" style="width:auto;padding:8px 18px;font-size:13px;border-color:#888;color:#666">关闭任务</button></div></div>'
++'<div class="card" style="margin-top:14px;font-size:12px;color:#888">发布/修改/关闭均二次确认并写操作留痕（审计日志）。</div>', 2), true);
+
+/* PG-071 */
+pg("PG-071","教师端 · PC Web","作业审阅（完成查看）",
+pcwrap("hero.school.edu/teacher/review",
+'<div style="display:flex;gap:10px;margin-bottom:14px"><span class="tag tag-done" style="font-size:13px;padding:6px 16px;cursor:pointer">按学生</span><span class="tag tag-lock" style="font-size:13px;padding:6px 16px;cursor:pointer">按任务</span>'
++'<span style="margin-left:auto;font-size:12px;color:#888;align-self:center">应交 42 · 已交 26 · 未交 16</span></div>'
++'<table class="tbl"><tr><th>学生</th><th>第一关状态</th><th>现实行动反思</th><th>提交时间</th><th>操作</th></tr>'
++'<tr><td>张*</td><td><span class="tag tag-doing">进行中</span></td><td><span class="tag tag-todo">未提交</span></td><td>—</td><td style="color:#0F6E56">查看进度</td></tr>'
++'<tr><td>李**</td><td><span class="tag tag-done">已完成</span></td><td><span class="tag tag-done">已提交</span></td><td>10-12 15:12</td><td style="color:#0F6E56">查看反思</td></tr>'
++'<tr><td>王*</td><td><span class="tag tag-todo">未开始</span></td><td><span class="tag tag-lock">—</span></td><td>—</td><td>—</td></tr></table>'
++'<div class="card" style="margin-top:14px;font-size:13px;color:#854F0B;background:#FFF6E5">固定提示：私人记录（一年之约、0—10 自评、私人通道反思）按隐私原则不可见，本列表仅含「课程提交」数据。</div>', 3), true);
+
+/* PG-074 */
+pg("PG-074","教师端 · PC Web","班级报表导出",
+pcwrap("hero.school.edu/teacher/export",
+'<div class="card"><b style="font-size:15px">导出本班完成报表</b>'
++'<div class="field-label">班级</div><input class="input" value="2026级心理1班" readonly>'
++'<div class="field-label">任务范围</div><input class="input" value="第一关 · 认识栖光镇">'
++'<div class="field-label">时间范围</div><input class="input" value="2026-10-01 ~ 2026-10-12">'
++'<button class="btn btn-teal" style="margin-top:18px">导出 Excel</button></div>'
++'<div class="card" style="margin-top:14px;font-size:12px;color:#888;line-height:2">导出内容仅含课程完成数据（状态/时间/课程提交）；不含任何私人记录字段。导出失败显示重试（C-16）。</div>', 4), true);
+
+/* ===== 渲染导航 ===== */
+var groups = [], seen = {};
+P.forEach(function(p){ if(!seen[p.group]){seen[p.group]=1;groups.push(p.group);} });
+var html = "";
+groups.forEach(function(g){
+  html += '<div class="nav-group">'+g+'</div>';
+  P.forEach(function(p,i){
+    if(p.group===g) html += '<div class="nav-item" data-i="'+i+'"><span class="pg">'+p.id+'</span>'+p.title+'</div>';
+  });
+});
+document.getElementById("nav-list").innerHTML = html;
+function show(i){
+  var p = P[i];
+  document.getElementById("stage-title").innerHTML = "<b>"+p.id+"</b> · "+p.title;
+  document.getElementById("stage-body").innerHTML = p.pc ? p.body : '<div class="phone">'+p.body+'</div>';
+  var items = document.querySelectorAll(".nav-item");
+  items.forEach(function(el){ el.classList.toggle("active", el.getAttribute("data-i")==i); });
+}
+document.getElementById("nav-list").addEventListener("click", function(e){
+  var t = e.target.closest(".nav-item");
+  if(t) show(+t.getAttribute("data-i"));
+});
+show(0);
+</script>
+</body>
+</html>

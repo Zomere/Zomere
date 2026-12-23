@@ -1,0 +1,33 @@
+【节气卡高清版升级步骤】（约 2 分钟）
+
+这次升的是什么：
+  渲染器背景从旧版 480×640 小图，换成 new-chat《岁时来信》24 张
+  1086×1448 高清原画；版式同步改为素材包正式规范（深色墨字、
+  标题→称呼→文化线索→引文→心理→祝福→落款）。
+  之前你看到的"画面发虚、跟素材包不一样"，根因就是背景用了旧小图。
+
+升级三步：
+
+第 1 步：放置文件
+  把本包里的 assets 文件夹整个复制到 D:\qiguangzhen\apps\server\ 下
+  （合并后应存在 D:\qiguangzhen\apps\server\assets\terms_hd\01_lichun.jpg
+    ……共 24 张）。
+  再把 app\services\term_service.py 覆盖到
+  D:\qiguangzhen\apps\server\app\services\term_service.py（直接替换）。
+
+第 2 步：清掉今天已领的旧卡（不清的话重复领取会被拦截，看不到新卡）
+  在 D:\qiguangzhen\apps\server 目录打开黑窗口，执行：
+      D:\python\python.exe 重新领卡.py
+
+第 3 步：重启后端
+  Ctrl+C 停掉原来的 uvicorn，然后重新执行：
+      D:\python\python.exe -m uvicorn app.main:app --port 8000
+
+  然后进小程序 → 点节气卡"收下"→ 看到的新卡就是高清原画 + 正式版式
+  （标题"小雪"、称呼"致 人生主角02："、居中引文、右下落款）。
+
+常见问题：
+  Q: 图片还是发虚？——确认 terms_hd 里是 24 张 jpg；确认 term_service.py
+     已被覆盖（文件里能搜到"terms_hd"这个词）。
+  Q: 还是旧卡面？——第 2 步没执行，或后端没重启。
+  Q: 想换素材位置？——可在 .env 里加一行 TERM_CARD_BG_DIR=你的目录路径。

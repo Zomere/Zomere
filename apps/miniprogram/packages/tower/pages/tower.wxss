@@ -1,0 +1,353 @@
+/* ══════════════════════════════════════════════════
+   十四星塔 · 塔内场景（金色大厅 + 中央星链 + 纸卡档案）
+   ══════════════════════════════════════════════════ */
+.tower-page {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #2a2115;
+}
+
+/* 塔内全景 */
+/* 上下渐隐：保证名牌与进度可读，但不压住大厅的金色 */
+.tower-shade {
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 0;
+  z-index: 1;
+  /* 只做氛围，不拦截触摸：否则长卷拖不动、星星点不了 */
+  pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(24, 18, 8, 0.66) 0%, rgba(24, 18, 8, 0.10) 16%,
+    rgba(24, 18, 8, 0) 38%, rgba(24, 18, 8, 0) 62%,
+    rgba(24, 18, 8, 0.16) 82%, rgba(24, 18, 8, 0.72) 100%);
+}
+
+/* 塔名牌 */
+.tower-head {
+  position: absolute;
+  left: 0; right: 0;
+  top: calc(var(--sat, 20px) + 14px);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+.tower-head .en { font-size: 10.8px; letter-spacing: 0.3em; color: #f2ddb4; }
+.tower-head .cn { margin-top: 3px; font-size: 19px; font-weight: 700; letter-spacing: 0.14em; color: #ffe9bf; }
+
+/* 14 星层 */
+/* 塔内宽幅长卷：铺满屏高，左右拖动看全厅 */
+.tower-pan {
+  position: fixed;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  z-index: 0;
+  white-space: nowrap;
+}
+.tower-film {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+}
+.tower-img { display: block; width: 100%; height: 100%; }
+.star-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+}
+.star-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 点击热区外扩 16px：星星可视区只有 36~46px，真机手指稍带滑动就被
+   scroll-view 判成拖长卷而吞掉 tap；扩大热区后轻点边缘也能命中 */
+.star-node::before {
+  content: '';
+  position: absolute;
+  inset: -16px;
+}
+.star-img { width: 100%; height: 100%; filter: drop-shadow(0 3px 8px rgba(40, 24, 4, 0.55)); }
+/* 未解锁：银灰素材本身已足够暗淡，几乎不透明以盖住原画星，避免叠影 */
+.star-node.locked .star-img { opacity: 0.94; filter: grayscale(0.95) brightness(0.8) drop-shadow(0 2px 5px rgba(40, 24, 4, 0.5)); transform: scale(0.92); }
+.star-node.current .star-img { animation: starBreath 2.4s ease-in-out infinite; }
+/* 当前可点亮的星：金环脉动提示，一眼与未解锁区分 */
+.star-node.current::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 56px; height: 56px;
+  margin: -28px 0 0 -28px;
+  border-radius: 50%;
+  border: 2px solid rgba(232, 189, 115, 0.85);
+  box-shadow: 0 0 16px rgba(232, 189, 115, 0.5);
+  animation: ringPulse 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes ringPulse {
+  0%, 100% { transform: scale(0.94); opacity: 0.65; }
+  50%      { transform: scale(1.06); opacity: 1; }
+}
+.star-node.picked .star-img { transform: scale(1.22); }
+@keyframes starBreath {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.13); }
+}
+.star-halo {
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 226, 150, 0.5) 0%, rgba(255, 226, 150, 0) 68%);
+  animation: haloPulse 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes haloPulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+/* 底部进度 */
+.tower-foot {
+  position: absolute;
+  left: 22px; right: 22px;
+  bottom: calc(var(--sab, 0px) + 16px);
+  z-index: 5;
+}
+.star-track { background: rgba(60, 44, 20, 0.55); }
+.star-track > view { background: linear-gradient(90deg, #e8bd73, #ffd98a); }
+.foot-note {
+  display: block;
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12.6px;
+  color: #f2ddb4;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* 星之档案 · 纸卡弹层 */
+.star-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(18, 12, 4, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+.star-card {
+  width: 86%;
+  max-width: 340px;
+  border-radius: 12px;
+  padding: 16px 18px 14px;
+  position: relative;
+  overflow: hidden;
+  animation: cardIn 0.26s ease-out;
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.card-img { width: 56px; height: 56px; flex-shrink: 0; }
+.card-title { display: flex; flex-direction: column; gap: 2px; }
+.card-num { font-size: 10.8px; letter-spacing: 0.22em; color: #a47e53; }
+.card-name { font-size: 19px; font-weight: 700; color: #5d412e; letter-spacing: 0.08em; }
+.card-state {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 1.5px 8px;
+  border-radius: 999px;
+  font-size: 11.4px;
+}
+.card-row {
+  display: flex;
+  gap: 10px;
+  padding: 5px 0;
+  border-top: 1px dashed rgba(169, 139, 95, 0.45);
+}
+.row-key { font-size: 13.2px; color: #9b7754; width: 44px; flex-shrink: 0; }
+.row-val { font-size: 14.4px; color: #54402c; font-weight: 700; }
+.card-desc {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: #5b4632;
+  border-top: 1px dashed rgba(169, 139, 95, 0.45);
+  padding-top: 8px;
+}
+.card-rule { margin-top: 8px; font-size: 11.4px; color: #9a8467; }
+.card-close { margin-top: 12px; }
+
+/* 三态标签配色（与纸卡同色系） */
+.card-state.complete { background: rgba(232, 189, 115, 0.28); color: #7a5417; }
+.card-state.current  { background: rgba(141, 184, 161, 0.3); color: #3f6b55; }
+.card-state.locked   { background: rgba(120, 108, 92, 0.16); color: #857463; }
+
+/* ══════════ 星塔试炼（答题） ══════════ */
+/* 落位：右下角。14 星全部分布在长卷中央竖带（x 32%~64%，y ≤ 74%），
+   右下角是无星安全区；原右上角位置压住星链，已弃用 */
+.quiz-entry {
+  position: fixed;
+  right: 20rpx;
+  bottom: calc(var(--sab, 0px) + 92px);
+  z-index: 10;
+  /* 两块牌匾同尺寸：430rpx 下「✦ 学期考核」（34rpx 字号）落在无金饰安全区
+     （宽度的 23%~81.6%）内且两侧余量对称（各约 31rpx）；底图宽高比 3:1 */
+  width: 430rpx;
+  filter: drop-shadow(0 3px 10px rgba(10, 16, 40, 0.55));
+}
+/* 试炼主入口（更常用）：贴近拇指热区，放在最下方；与上方牌匾同宽同款 */
+.quiz-entry.quiz-main {
+  bottom: calc(var(--sab, 0px) + 24px);
+}
+.quiz-entry-btn { display: block; width: 100%; }
+.quiz-entry-text {
+  position: absolute;
+  left: 0; right: 0;   top: 0; bottom: 0;
+  /* 底图金饰左大右小（左饰侵入 26.6%、右饰自 80.3% 起），
+     补偿 20rpx 让文字对准蓝色安全区中心而非几何中心 */
+  padding-left: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #f8f1de;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 4px rgba(10, 16, 40, 0.8);
+  padding-left: 0.16em;
+}
+.quiz-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(12, 16, 34, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.quiz-card {
+  position: relative;
+  width: 86vw;
+  /* 纸卡保持底图原始比例（437×351 ≈ 1:0.803，86vw 宽 → 高 69vw），不再拉长 */
+  min-height: 69vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.quiz-panel {
+  position: absolute;
+  left: 0; top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  border-radius: 18px;
+}
+.quiz-plate-wrap { position: relative; width: 46%; margin-top: -34px; }
+.quiz-plate { display: block; width: 100%; }
+.quiz-plate-text {
+  position: absolute;
+  left: 0; right: 0;   top: 0; bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* 光学居中：横牌右侧云纹比左侧罗盘宽，蓝色卡面中心比图片几何中心偏左约 4.5%，
+     用 padding-right 把文字中心左移回卡面中心；padding-left 补 letter-spacing 尾距 */
+  padding-right: 9%;
+  font-size: 15.6px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
+  color: #f8f1de;
+  text-shadow: 0 1px 5px rgba(10, 16, 40, 0.9);
+  padding-left: 0.16em;
+}
+.quiz-body {
+  width: 78%;
+  /* 选项列表：固定可视高度（适配纸卡原始比例），内容超长时像列表一样在纸卡内滑动 */
+  max-height: 44vw;
+  padding: 14px 4px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+/* 字号保持舒适；纸卡不再拉长，题目/选项超长在纸卡内部滑动查看 */
+.quiz-q { font-size: 16px; font-weight: 600; line-height: 1.7; color: #43331f; margin-bottom: 6px; }
+.quiz-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 13px;
+  border: 1px solid #c9b28c;
+  border-radius: 10px;
+  background: rgba(255, 251, 240, 0.75);
+  font-size: 14.6px;
+  line-height: 1.6;
+  color: #4c3b24;
+}
+.quiz-note-title { font-size: 16px; font-weight: 700; color: #4a3822; text-align: center; letter-spacing: 0.1em; }
+.quiz-note { font-size: 14.4px; line-height: 1.75; color: #5d4a30; text-align: center; }
+.quiz-note.sub { font-size: 12.6px; color: #8a7358; }
+.quiz-q-meta { font-size: 12px; color: #8a7358; letter-spacing: 0.08em; }
+.quiz-opt.right { border-color: #b8892f; background: rgba(255, 233, 178, 0.85); font-weight: 600; }
+.quiz-opt.wrong { border-color: #b0563c; background: rgba(238, 189, 176, 0.7); }
+.quiz-opt-key {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  border: 1px solid #b08a55;
+  font-size: 12px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.quiz-opt-text { flex: 1; line-height: 1.5; }
+.quiz-opt-mark { font-weight: 800; color: #9a742a; }
+.quiz-opt-mark.bad { color: #a34a32; }
+.quiz-explain { font-size: 13.2px; line-height: 1.7; color: #7c6244; padding: 0 4px; }
+.quiz-go {
+  align-self: center;
+  margin-top: 4px;
+  padding: 9px 26px;
+  border-radius: 999rpx;
+  background: linear-gradient(180deg, #2b3a68, #1c2748);
+  border: 1px solid rgba(201, 162, 75, 0.85);
+  color: #f4e9c9;
+  font-size: 15px;
+  letter-spacing: 0.14em;
+}
+.quiz-go.mute { opacity: 0.45; }
+.quiz-score { font-size: 30px; font-weight: 800; color: #4a3822; text-align: center; letter-spacing: 0.06em; }
+.quiz-score-track { height: 7px; margin: 0 12px; }
+
+/* 本星试炼入口（星星详情卡内） */
+.card-quiz {
+  align-self: center;
+  padding: 9px 22px;
+  border-radius: 999rpx;
+  background: linear-gradient(180deg, #2b3a68, #1c2748);
+  border: 1px solid rgba(201, 162, 75, 0.85);
+  color: #f4e9c9;
+  font-size: 14.4px;
+  letter-spacing: 0.12em;
+  margin-top: 4px;
+}
+.card-quiz.done {
+  background: rgba(255, 233, 178, 0.75);
+  border-color: #b8892f;
+  color: #8a6a24;
+  font-weight: 600;
+}
+
+/* 期中入口不再用负 margin 叠在试炼入口上（fixed 定位下 margin-top 无错位效果，只会重叠） */
+.midterm-entry { opacity: 0.92; }

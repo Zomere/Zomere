@@ -1,0 +1,343 @@
+<!-- 场景内页：全屏外景图 + 底部手帐面板（世界观 / 在场居民 / 功能入口） -->
+<view class="scene-page page-turn" style="{{safeStyle}}">
+  <!-- 内景：横向长卷，可左右拖动看全（按原图比例铺满屏高，不再裁切成一张卡） -->
+  <scroll-view
+    wx:if="{{panorama}}"
+    class="scene-pan"
+    scroll-x
+    bindscroll="onPanScroll"
+  >
+    <view class="pan-film" style="width: {{panW}}px; height: {{panH}}px;">
+      <image class="pan-img" src="{{bg}}" mode="aspectFill" binderror="onBgError" />
+    </view>
+  </scroll-view>
+
+  <!-- 外景：整幅 aspectFill 铺满（竖构图外景没有可横滑的余量） -->
+  <image wx:else class="scene-bg" src="{{bg}}" mode="aspectFill" binderror="onBgError" />
+
+  <!-- 内景滑到尽头时的提示（左侧 / 右侧还有画面） -->
+  <block wx:if="{{panorama}}">
+    <view class="pan-hint left" wx:if="{{panHintLeft}}">‹</view>
+    <view class="pan-hint right" wx:if="{{panHintRight}}">›</view>
+  </block>
+
+  <view class="scene-shade {{panelOpen ? '' : 'soft'}}"></view>
+
+  <!-- 返回地图 -->
+  <view class="back-btn" style="top: {{navTop}}px;" bindtap="goBack">‹ 镇上</view>
+  <!-- BGM 开关：胶囊正下方右侧（不与返回键、系统胶囊抢位置） -->
+  <view class="back-btn bgm-btn {{bgmOff ? 'off' : ''}}" bindtap="toggleBgm">♪</view>
+
+  <!-- 地点名牌 -->
+  <view class="head-scrim"></view>
+  <view class="scene-head" style="padding-top: {{headPad}}px;">
+    <view class="scene-name-wrap">
+      <image class="deco-knot" src="{{ui.knot}}" mode="aspectFit" />
+      <text class="scene-name">{{scene.name}}</text>
+    </view>
+    <view class="scene-tagline">{{scene.tagline}}</view>
+  </view>
+
+  <!-- 沉浸式两段式：默认只露提手条，内景全屏可赏；点提手条展开手帐面板 -->
+  <view class="panel-handle" bindtap="togglePanel">
+    <view class="handle-grip"></view>
+    <text class="handle-text">✦ {{residents.length ? residents.length + ' 位居民在场 · ' : ''}}关于这里与可以做的事</text>
+    <text class="handle-arrow">{{panelOpen ? '▾' : '▴'}}</text>
+  </view>
+
+  <!-- 金边框外壳（不滚动）：边框/四角贴在固定外壳上，内容在内层滚动，
+       彻底解决「边框悬在内容中间」的问题 -->
+  <view class="journal-shell {{panelOpen ? 'open' : ''}}" wx:if="{{panelOpen}}">
+    <view class="frame-overlay paper"></view>
+    <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+    <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+    <view class="journal-panel ornate-paper">
+
+    <view class="block">
+      <view class="block-title">关于这里</view>
+      <view class="about-text">{{scene.about}}</view>
+    </view>
+
+    <image class="deco-divider" src="{{ui.divider}}" mode="aspectFit" />
+
+    <view class="block" wx:if="{{residents.length}}">
+      <view class="block-title">{{scene.npcIntro}}</view>
+      <view class="residents">
+        <view class="resident" wx:for="{{residents}}" wx:key="id" bindtap="goDialogue" data-id="{{item.id}}">
+          <view class="avatar-ring">
+            <image class="avatar" src="{{item.avatar}}" mode="aspectFill" />
+          </view>
+          <view class="resident-name">{{item.name}}</view>
+          <view class="resident-role">{{item.role}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="block">
+      <view class="block-title">正在发生的事</view>
+      <view
+        class="entry story-entry"
+        wx:for="{{storyEntries}}"
+        wx:key="label"
+        bindtap="goEntry"
+        data-type="{{item.type}}"
+        data-url="{{item.url}}"
+        data-label="{{item.label}}"
+        data-feature="{{item.feature}}"
+        data-view="{{item.view}}"
+      >
+        <view class="entry-label">{{item.label}}</view>
+        <view class="entry-arrow">›</view>
+      </view>
+      <!-- 该场景暂无可进入剧情时，告知下一段在哪里、什么条件 -->
+      <view class="entry entry-muted" wx:if="{{!storyEntries.length && nextHint}}">
+        <view class="entry-label">下一段：{{nextHint.title}}（{{nextHint.week}}）· {{nextHint.state}}</view>
+      </view>
+      <view class="entry entry-muted" wx:if="{{!storyEntries.length && !nextHint}}">
+        <view class="entry-label">这里的剧情都已走过一遍，可以到别处看看</view>
+      </view>
+    </view>
+
+    <view class="block">
+      <view class="block-title">可以做的事</view>
+      <view
+        class="entry"
+        wx:for="{{scene.entries}}"
+        wx:key="label"
+        bindtap="goEntry"
+        data-type="{{item.type}}"
+        data-url="{{item.url}}"
+        data-label="{{item.label}}"
+        data-feature="{{item.feature}}"
+        data-view="{{item.view}}"
+      >
+        <view class="entry-label">{{item.label}}</view>
+        <view class="entry-arrow">›</view>
+      </view>
+    </view>
+    </view>
+  </view>
+
+  <!-- 场景小功能浮层（一年之约 / 静坐 / 陪坐 / 公告 / 任务板） -->
+  <view class="feature-mask" wx:if="{{feature}}" bindtap="closeFeature">
+    <view class="feature-shell {{feature.type === 'term' ? 'term-full' : ''}}" catchtap="noop">
+      <view class="frame-overlay paper"></view>
+      <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+      <view class="feature-panel ornate-paper">
+
+      <view class="feature-head">
+        <text class="feature-title">{{feature.title}}</text>
+        <view class="feature-close" bindtap="closeFeature">✕</view>
+      </view>
+
+      <!-- 一年之约 -->
+      <block wx:if="{{feature.type === 'pledge'}}">
+        <view class="feature-tip">写给一年后的自己。收进成长手帐后，旅途中随时可以回来看。</view>
+        <textarea
+          class="pledge-input"
+          value="{{pledgeText}}"
+          placeholder="一年之后，我想……"
+          placeholder-class="pledge-ph"
+          maxlength="120"
+          bindinput="onPledgeInput"
+        ></textarea>
+        <view class="pledge-meta" wx:if="{{pledgeSaved}}">上一次写下于 {{pledgeSaved.date}} · 可以重新写</view>
+        <view class="ornate-btn primary compact" bindtap="savePledge">收进成长手帐</view>
+      </block>
+
+      <!-- 湖边静坐 -->
+      <block wx:elif="{{feature.type === 'sit'}}">
+        <view class="feature-tip">跟着圆圈呼吸：变大时吸气，变小时呼气。</view>
+        <view class="breath-wrap">
+          <view class="breath-ring {{sitDone ? 'still' : ''}}"></view>
+          <view class="breath-core {{sitDone ? 'still' : ''}}"></view>
+          <text class="breath-num" wx:if="{{!sitDone}}">{{sitLeft}}</text>
+          <text class="breath-done" wx:else>✧ 这一分钟，是你的</text>
+        </view>
+        <view class="ornate-btn secondary compact" wx:if="{{!sitDone}}" bindtap="finishSit">先到这里</view>
+        <view class="ornate-btn primary compact" wx:else bindtap="closeFeature">回到湖边</view>
+      </block>
+
+      <!-- 和星野坐一会儿 -->
+      <block wx:elif="{{feature.type === 'coffee'}}">
+        <view class="feature-tip">靠窗的位置，阳光落在桌上。星野把这句话推给你：</view>
+        <view class="quote-card">{{quote}}</view>
+        <view class="feature-row">
+          <view class="ornate-btn secondary compact" bindtap="drawQuote">再听一句</view>
+          <view class="ornate-btn primary compact" bindtap="closeFeature">慢慢来</view>
+        </view>
+      </block>
+
+      <!-- 心绪湖 · 把心情说给湖听 -->
+      <block wx:elif="{{feature.type === 'moods'}}">
+        <view class="mood-row">
+          <view
+            class="mood-chip {{moodSel && moodSel.key === item.key ? 'on' : ''}}"
+            wx:for="{{moods}}"
+            wx:key="key"
+            bindtap="onMoodTap"
+            data-key="{{item.key}}"
+          >{{item.label}}</view>
+        </view>
+        <view class="mood-lake" wx:if="{{moodSel}}">
+          <image class="mood-lake-img" src="{{ui.lake}}" mode="aspectFill" />
+          <view class="mood-lake-tint" style="background: {{moodSel.tint}};"></view>
+          <view class="mood-lake-ripple"></view>
+          <view class="mood-respond">
+            <text class="mood-respond-label">湖听见了「{{moodSel.label}}」</text>
+            <text class="mood-respond-text">{{moodSel.response}}</text>
+          </view>
+        </view>
+        <view class="feature-tip" wx:else>选一个此刻的心情，湖会用它的样子回应你。</view>
+      </block>
+
+      <!-- 节气手记卡：卡片满幅展示 + 浮层按钮，点卡片可放大 -->
+      <block wx:elif="{{feature.type === 'term'}}">
+        <view class="term-stage">
+          <!-- 远程成品卡（后端渲染器新版卡面）就绪时优展示；未就绪回退 Canvas 本地绘制 -->
+          <image wx:if="{{termRemoteUrl}}" class="term-canvas term-canvas-fit" src="{{termRemoteUrl}}" mode="aspectFill" bindtap="previewRemoteCard" binderror="onRemoteCardError" />
+          <canvas wx:else type="2d" id="termCard" class="term-canvas term-canvas-fit" bindtap="previewTermCard"></canvas>
+          <view class="term-float">
+            <view class="ornate-btn secondary compact" catchtap="closeFeature">收好</view>
+            <view class="ornate-btn primary compact" catchtap="saveTermCard">存入相册</view>
+          </view>
+        </view>
+      </block>
+
+      <!-- 回响信箱 · 星光回响墙 -->
+      <block wx:elif="{{feature.type === 'echo'}}">
+        <view class="feature-tip">墙上亮着的每一块木牌，都是被老师举荐、管理员上架的心声。你写下的回响会先收进信箱，被举荐后才能上墙，让全镇都看见。</view>
+        <view class="notice-list">
+          <view class="notice-item" wx:for="{{echoBoard}}" wx:key="text">
+            <view class="notice-title">「{{item.text}}」</view>
+            <view class="notice-body">—— {{item.author}} · {{item.via}}</view>
+          </view>
+        </view>
+        <textarea
+          class="pledge-input"
+          value="{{echoText}}"
+          placeholder="把此刻的心情，留给这面墙……"
+          placeholder-class="pledge-ph"
+          maxlength="60"
+          bindinput="onEchoInput"
+        ></textarea>
+        <view class="pledge-meta" wx:if="{{echoMine}}">我的回响：{{echoMine.text}} · {{echoMine.statusLabel || (echoMine.status === 'approved' ? '已上墙' : '待老师举荐')}}（{{echoMine.date}}）</view>
+        <view class="echo-submit" wx:if="{{echoMine && echoMine.serverId && (echoMine.status === 'draft')}}">
+          <view class="ornate-btn primary compact {{echoMine.applying ? 'disabled' : ''}}" bindtap="applyEcho">申请公开上墙</view>
+        </view>
+        <view class="echo-submit" wx:if="{{echoMine && echoMine.serverId && (echoMine.status === 'published' || echoMine.status === 'pending_teacher' || echoMine.status === 'pending_admin')}}">
+          <view class="ornate-btn secondary compact" bindtap="withdrawEcho">撤回</view>
+        </view>
+        <view class="echo-submit"><view class="ornate-btn primary compact" bindtap="submitEcho">投进回响信箱</view></view>
+      </block>
+
+      <!-- 徽章墙（S-H-04） -->
+      <block wx:elif="{{feature.type === 'badges'}}">
+        <view class="feature-tip">六类徽章，走一步亮一枚。灰的是还没点亮的样子。</view>
+        <view class="badge-grid">
+          <view class="badge-cell {{item.got ? 'got' : ''}}" wx:for="{{badges}}" wx:key="name">
+            <text class="badge-icon">{{item.icon}}</text>
+            <text class="badge-name">{{item.name}}</text>
+            <text class="badge-desc">{{item.desc}}</text>
+          </view>
+        </view>
+        <view class="ornate-btn secondary compact" bindtap="closeFeature">收好</view>
+      </block>
+
+      <!-- 时间胶囊（S-H-05） -->
+      <block wx:elif="{{feature.type === 'capsule'}}">
+        <view class="feature-tip">写给一年后的自己。封存之后，明年才会打开。</view>
+        <textarea class="pledge-input" value="{{capsuleText}}" placeholder="一年后的我，你好吗……" placeholder-class="pledge-ph" maxlength="120" bindinput="onCapsuleInput"></textarea>
+        <view class="pledge-meta" wx:if="{{capsuleSaved}}">已封存于 {{capsuleSaved.date}} · {{capsuleSaved.openAt}}</view>
+        <view class="ornate-btn primary compact" bindtap="saveCapsule">封存进胶囊</view>
+      </block>
+
+      <!-- HERO 年度成长手札（S-H-07）：学年结束由服务端生成，平时展示本年足迹预告 -->
+      <block wx:elif="{{feature.type === 'yearbook'}}">
+        <view class="feature-tip">学年结束时，栖光镇会把这一年的成长整理成一册手札送给你。</view>
+        <view class="yearbook-card">
+          <view class="yb-item" wx:for="{{yearbook}}" wx:key="label">
+            <text class="yb-label">{{item.label}}</text>
+            <text class="yb-value">{{item.value}}</text>
+          </view>
+          <view class="yb-note" wx:if="{{yearbookReady}}">✦ 手札已生成，可在老师端下载完整版</view>
+          <view class="yb-note" wx:else>此刻的足迹会一直记着，学年末来看它长成的样子</view>
+        </view>
+        <view class="ornate-btn secondary compact" bindtap="closeFeature">收好</view>
+      </block>
+
+      <!-- 我的基板值（S-H-06，仅本人可见） -->
+      <block wx:elif="{{feature.type === 'baseline'}}">
+        <view class="feature-tip">基板值是你此刻的起点记录，只有你自己能看到。</view>
+        <view class="baseline-card" wx:if="{{baseline}}">
+          <text class="bl-total">{{baseline.total}}</text>
+          <view class="bl-parts">
+            <view class="bl-part" wx:for="{{baseline.parts}}" wx:key="key">
+              <text class="bl-name">{{item.label}}</text>
+              <view class="track"><view style="width: {{item.percent}}%"></view></view>
+              <text class="bl-got">{{item.got}}/{{item.w}}</text>
+            </view>
+          </view>
+        </view>
+        <view class="ornate-btn secondary compact" bindtap="closeFeature">知道了</view>
+      </block>
+
+      <!-- 微行动打卡（S-E-05/06） -->
+      <block wx:elif="{{feature.type === 'checkin'}}">
+        <view class="feature-tip">一个小行动就算数：早睡十分钟、给家人发条消息、把桌子收拾了。</view>
+        <textarea class="pledge-input" value="{{checkinText}}" placeholder="今天我做的微小行动是……" placeholder-class="pledge-ph" maxlength="60" bindinput="onCheckinInput"></textarea>
+        <view class="ornate-btn primary compact" bindtap="saveCheckin">打卡 ✓</view>
+        <view class="notice-list" wx:if="{{checkinList.length}}">
+          <view class="notice-item" wx:for="{{checkinList}}" wx:key="at">
+            <view class="notice-title">✓ {{item.text}}</view>
+            <view class="notice-body">{{item.date}}</view>
+          </view>
+        </view>
+        <view class="feature-tip" wx:else>还没有打卡记录 · 从一件小事开始</view>
+      </block>
+
+      <!-- 正念练习（S-F-03） -->
+      <block wx:elif="{{feature.type === 'mindful'}}">
+        <view class="feature-tip">跟着圆圈呼吸一分钟：变大吸气，变小呼气。走神了也没关系，回来就好。</view>
+        <view class="breath-wrap">
+          <view class="breath-ring {{mindfulDone ? 'still' : ''}}"></view>
+          <view class="breath-core {{mindfulDone ? 'still' : ''}}"></view>
+          <text class="breath-num" wx:if="{{!mindfulDone}}">{{mindfulLeft}}</text>
+          <text class="breath-done" wx:else>✧ 湖面平了，你也一样</text>
+        </view>
+        <view class="ornate-btn secondary compact" wx:if="{{!mindfulDone}}" bindtap="stopMindful">先到这里</view>
+        <view class="ornate-btn primary compact" wx:else bindtap="closeFeature">回到湖边</view>
+      </block>
+
+      <!-- 广场公告栏 -->
+      <block wx:elif="{{feature.type === 'notice'}}">
+        <view class="notice-list">
+          <view class="notice-item" wx:for="{{notices}}" wx:key="title">
+            <view class="notice-title">· {{item.title}}</view>
+            <view class="notice-body">{{item.body}}</view>
+          </view>
+        </view>
+      </block>
+
+      <!-- 本周任务板 -->
+      <block wx:elif="{{feature.type === 'board'}}">
+        <view class="notice-list" wx:if="{{boardTasks.length}}">
+          <view class="notice-item" wx:for="{{boardTasks}}" wx:key="label">
+            <view class="notice-title">{{item.done ? '☑' : '☐'}} {{item.label}}</view>
+            <view class="notice-body" wx:if="{{item.done}}">已完成，装置箱里又多了一个亮过的零件。</view>
+          </view>
+        </view>
+        <view class="notice-item" wx:else>
+          <view class="notice-title">☑ 52 周的旅程全部走完了</view>
+          <view class="notice-body">七封信都已送达。想回味哪一周，去首页「故事线」重温就好。</view>
+        </view>
+      </block>
+    </view>
+    </view>
+  </view>
+</view>

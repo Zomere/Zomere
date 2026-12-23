@@ -1,0 +1,93 @@
+# ============================================================
+# 栖光镇 ·《人生主角 HERO》游戏化心理教育平台
+# 提交前请确认：这个文件里列出的内容一律不要提交进仓库
+# ============================================================
+
+# ---------- 依赖 ----------
+node_modules/
+**/node_modules/
+miniprogram_npm/
+**/miniprogram_npm/
+.pnpm-store/
+
+# ---------- 构建产物 / 打包输出 ----------
+dist/
+**/dist/
+build/
+**/build/
+output/
+**/output/
+unpackage/
+**/unpackage/
+*.vsix
+
+# ---------- 环境变量与密钥（重要！泄密高发区） ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+secrets/
+**/secrets/
+config/private/
+**/private.config.json
+
+# ---------- 微信开发者工具 ----------
+# project.private.config.json 里存的是各人本地的 appid / 编译模式，不要提交
+project.private.config.json
+**/project.private.config.json
+
+# ---------- 编辑器 / IDE ----------
+.idea/
+.vscode/
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# ---------- 日志 / 缓存 ----------
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.cache/
+.temp/
+*.tmp
+*.bak
+
+# ---------- Python（后端） ----------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Windows 下误重定向产生的幻影文件
+NUL
+
+# 后端运行时产物：节气卡合成图（每次渲染生成，不进仓库）
+apps/server/static/cards/
+**/static/cards/
+# 后端运行时产物：作业图片上传（本地开发用，正式走 COS）
+apps/server/static/uploads/
+**/static/uploads/
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- WorkBuddy / CodeBuddy 本地个人配置（团队共享的规则要提交，个人本地配置不提交） ----------
+.codebuddy/settings.local.json
+.codebuddy/*.local.md
+CODEBUDDY.local.md
+
+# WorkBuddy 本地工作数据（会话记忆、临时产物）——属于个人本地数据，不进团队仓库
+.workbuddy/

@@ -1,0 +1,61 @@
+<!-- 羁绊详情：一位居民与你的关系手记 -->
+<view class="bond-page">
+  <image class="bond-bg" src="{{ui.bondBg}}" mode="aspectFill" />
+  <view class="bond-veil"></view>
+
+  <view class="bond-back" style="top: {{backTop}}px;" bindtap="goBack"><text>‹ 镇上</text></view>
+
+  <scroll-view class="bond-scroll" scroll-y style="padding-top: {{backTop + 40}}px;">
+    <!-- 头像 + 名字 -->
+    <view class="bond-hero">
+      <view class="bond-ring">
+        <image class="bond-ava" src="{{npc.avatar}}" mode="aspectFill" />
+        <image class="bond-badge" src="{{ui.badgePre}}{{badge}}{{ui.badgeSuf}}" mode="aspectFit" />
+      </view>
+      <text class="bond-name">{{npc.name}}</text>
+      <text class="bond-role">{{npc.role}} · {{npc.place === 'lake' ? '心绪湖' : npc.place === 'cafe' ? '星光咖啡' : npc.place === 'bookhouse' ? '传灯书屋' : npc.place === 'workshop' ? '行动工坊' : npc.place === 'square' ? '主角广场' : '旅人中心'}}</text>
+      <text class="bond-desc">{{npc.desc}}</text>
+    </view>
+
+    <!-- 羁绊进度 -->
+    <view class="bond-card">
+      <view class="bc-head">
+        <text class="bc-title">羁绊 · {{lvName}}</text>
+        <text class="bc-num">{{bond}}<text class="bc-max">/100</text></text>
+      </view>
+      <view class="bc-track"><view class="bc-fill" style="width: {{percent}}%"></view></view>
+      <text class="bc-tip" wx:if="{{!maxed}}">再积 {{toNext}} 点，就升到「{{nextName}}」</text>
+      <text class="bc-tip maxed" wx:else>已是最高羁绊 · 同行者</text>
+
+      <!-- 四级台阶 -->
+      <view class="lv-steps">
+        <view class="lv-step {{item.reached ? 'on' : ''}}" wx:for="{{levels}}" wx:key="lv">
+          <image class="lv-dot" src="{{ui.badgePre}}{{item.badge}}{{ui.badgeSuf}}" mode="aspectFit" />
+          <text class="lv-name">{{item.name}}</text>
+          <text class="lv-min">{{item.min}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 一起经历过的事 -->
+    <view class="bond-card">
+      <text class="bc-title">一起经历过的事</text>
+      <view class="mem-item" wx:for="{{diary}}" wx:key="index">
+        <text class="mem-dot">✦</text>
+        <text class="mem-text">{{item.text}}</text>
+      </view>
+      <text class="mem-empty" wx:if="{{!diary.length}}">还没有留下痕迹。去 {{npc.name}} 常在的地方聊一聊，手记会慢慢写满。</text>
+      <text class="mem-note" wx:if="{{note}}">{{note}}</text>
+    </view>
+
+    <!-- 星塔关联 -->
+    <view class="bond-card" wx:if="{{star}}">
+      <text class="bc-title">在十四星塔里</text>
+      <text class="star-line">本星试炼 · {{star}}</text>
+      <text class="star-sub">已完成整星试炼 {{starSolved}} 星</text>
+    </view>
+
+    <view class="ornate-btn primary bond-go" bindtap="goPlace"><text>去 {{npc.name}} 常在的地方 →</text></view>
+    <view class="bond-space"></view>
+  </scroll-view>
+</view>

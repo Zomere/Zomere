@@ -1,0 +1,44 @@
+<script setup lang="ts">
+import { computed, onMounted, ref } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import { House, User, Reading, ChatDotRound, Guide, EditPen, Collection, DataAnalysis, Document, Lock, Setting, ArrowRight, SwitchButton, Bell, Search, School, Sunny } from '@element-plus/icons-vue'
+import { useAuthStore } from '@/stores/auth'
+import { useDirectoryStore } from '@/stores/directory'
+import DisclaimerText from '@/components/DisclaimerText.vue'
+import { isMock } from '@/api/client'
+const auth=useAuthStore(), directory=useDirectoryStore(), route=useRoute(),router=useRouter()
+const query=ref(''),ready=ref(false),failed=ref(false)
+const roles={teacher:'任课教师',admin:'学校管理员',tech:'技术维护'}
+const menus=computed(()=>auth.user?.role==='tech'?[{label:'运维工具',items:[{title:'系统状态',path:'/system',icon:Setting}]}]:[
+  {label:'教学空间',items:[{title:'教学工作台',path:'/dashboard',icon:House},{title:'班级与学生',path:`/classes/${directory.classes[0]?.id||'c1'}/students`,icon:User}]},
+  {label:'课程管理',items:[{title:'十四星塔',path:'/answers/tower',icon:Reading},{title:'NPC 对话答题',path:'/answers/npc',icon:ChatDotRound},{title:'剧情与学习进度',path:'/story',icon:Guide},{title:'行动工坊',path:'/homework',icon:EditPen},{title:'感悟墙审核',path:'/reflections',icon:Collection}]},
+  {label:'教学支持',items:[{title:'统计与教学提醒',path:'/stats',icon:DataAnalysis},{title:'报表与导出',path:'/reports',icon:Document},...(auth.isAdmin?[{title:'班级维护',path:'/classes-manage',icon:School},{title:'教师管理',path:'/teachers',icon:School},{title:'权限与数据安全',path:'/security',icon:Lock}]:[])]}
+])
+const matches=computed(()=>query.value?directory.students.filter(s=>s.name.includes(query.value)||s.studentNo.includes(query.value)).slice(0,6):[])
+function active(path:string){return route.path===path||(path.startsWith('/classes')&&(route.path.startsWith('/classes')||route.path.startsWith('/students')))}
+async function init(){try{failed.value=false;if(auth.user?.role!=='tech')await directory.load();ready.value=true}catch{failed.value=true}}
+function logout(){auth.logout();directory.reset();void router.replace('/login')}
+function openStudent(id:string){query.value='';void router.push(`/students/${id}`)}
+onMounted(init)
+</script>
+<template>
+<div class="app-shell">
+  <aside class="sidebar">
+    <router-link :to="auth.home" class="brand"><span class="brand-mark"><el-icon :size="23"><Sunny /></el-icon></span><div><b>栖光镇</b><small>教师教学管理平台</small></div></router-link>
+    <div class="workspace-chip"><el-icon :size="18"><School /></el-icon><div><strong>心理健康教育课程</strong><small>2026—2027 学年 · 第一学期</small></div></div>
+    <nav><section v-for="group in menus" :key="group.label" class="menu-group"><div class="menu-label">{{group.label}}</div><router-link v-for="item in group.items" :key="item.path" :to="item.path" :class="['menu-link',{active:active(item.path)}]"><el-icon :size="17"><component :is="item.icon" /></el-icon><span>{{item.title}}</span><span v-if="active(item.path)" class="active-dot" /></router-link></section></nav>
+    <div class="sidebar-bottom"><div class="privacy-note"><el-icon><Lock /></el-icon><div><b>让每一份成长被温柔看见</b><small>仅查看教学所需的授权数据</small></div></div><span class="version">栖光镇教师端 <span>v1.0.0</span></span></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar"><div class="breadcrumb">教学管理 <el-icon><ArrowRight /></el-icon><span>{{route.meta.title}}</span></div><div class="top-tools">
+      <div v-if="auth.user?.role!=='tech'" class="global-search"><el-icon><Search /></el-icon><input v-model="query" aria-label="搜索学生姓名或学号" placeholder="搜索学生姓名 / 学号"/><div v-if="query" class="search-results"><button v-for="s in matches" :key="s.id" @click="openStudent(s.id)"><b>{{s.name}}</b><span>{{s.className}} · {{s.studentNo}}</span></button><p v-if="!matches.length">没有找到学生</p></div></div>
+      <span class="mock-badge">{{isMock?'MOCK 演示':'真实接口模式'}}</span><button v-if="auth.user?.role!=='tech'" class="icon-button" aria-label="教学提醒" @click="router.push('/stats?tab=reminders')"><el-icon :size="19"><Bell /></el-icon><i /></button><span class="top-divider"/><div class="user-avatar">{{auth.user?.name.slice(0,1)}}</div><div class="user-info"><b>{{auth.user?.name}}</b><small>{{roles[auth.user?.role||'teacher']}}</small></div><button class="icon-button" aria-label="退出登录" title="退出登录" @click="logout"><el-icon><SwitchButton /></el-icon></button>
+    </div></header>
+    <main class="app-main"><div v-if="failed" class="panel empty-error">班级目录加载失败。<el-button @click="init">重新加载</el-button></div><el-skeleton v-else-if="!ready" :rows="8" animated /><router-view v-else /></main>
+    <footer class="app-footer"><DisclaimerText/><span>栖光镇 · 陪伴每一步成长</span></footer>
+  </div>
+</div>
+</template>
+<style scoped>
+.sidebar{position:fixed;inset:0 auto 0 0;width:224px;background:#fff;border-right:1px solid #e7ecf4;display:flex;flex-direction:column;z-index:20}.brand{height:91px;display:flex;align-items:center;gap:12px;padding:0 25px;color:#233454}.brand-mark{display:flex;align-items:center;justify-content:center;width:39px;height:42px;border-radius:12px;background:#2563eb;color:white;box-shadow:0 5px 12px #2563eb22}.brand b{font-size:21px;letter-spacing:2px}.brand small{display:block;font-size:10px;color:#8d9ab0;letter-spacing:1px;margin-top:4px}.workspace-chip{margin:0 17px 19px;padding:13px 10px;background:#f8fafc;border:1px solid #ecf0f6;border-radius:7px;display:flex;align-items:center;gap:9px;color:#8397b6}.workspace-chip strong{display:block;font-size:11px;font-weight:500;color:#63748e}.workspace-chip small{font-size:9px;color:#a2afc0}.menu-group{margin-bottom:21px}.menu-label{font-size:10px;color:#a1acbe;letter-spacing:1px;margin:0 28px 9px}.menu-link{position:relative;display:flex;align-items:center;gap:12px;margin:3px 15px;padding:12px 15px;font-size:12px;color:#7a889e;border-radius:7px;transition:background .15s}.menu-link:hover{background:#f6f8fc}.menu-link.active{background:#edf3ff;color:#2563eb;font-weight:550}.active-dot{height:5px;width:5px;background:#2563eb;border-radius:50%;margin-left:auto}.sidebar nav{overflow-y:auto;scrollbar-width:thin}.sidebar-bottom{margin-top:auto;padding:16px 22px}.privacy-note{display:flex;align-items:center;gap:8px;color:#a2b0c4;margin-bottom:24px}.privacy-note b{font-size:10px;font-weight:400;color:#8c9bb0}.privacy-note small{display:block;font-size:9px;margin-top:5px}.version{font-size:9px;color:#acb6c6;display:flex;justify-content:space-between}.main-shell{margin-left:224px;min-height:100vh;display:flex;flex-direction:column}.topbar{height:70px;background:#fff;border-bottom:1px solid #e7ecf4;display:flex;align-items:center;justify-content:space-between;padding:0 33px;gap:15px;position:sticky;top:0;z-index:15}.breadcrumb{display:flex;align-items:center;gap:13px;font-size:11px;color:#9faabc;white-space:nowrap}.breadcrumb span{color:#596a84}.breadcrumb .el-icon{font-size:9px}.top-tools{display:flex;align-items:center;gap:14px}.global-search{display:flex;align-items:center;gap:9px;color:#a7b3c7;position:relative}.global-search input{border:none;outline:none;width:166px;font-size:11px;background:none;color:#526987}.global-search input::placeholder{color:#a4b0c2}.search-results{position:absolute;top:33px;right:0;width:310px;background:#fff;box-shadow:0 10px 30px #20325120;border-radius:8px;border:1px solid #e6ebf3;padding:8px}.search-results button{display:block;text-align:left;width:100%;padding:12px;background:transparent;border:0}.search-results button:hover{background:#f4f7ff}.search-results b{font-size:12px}.search-results span{display:block;margin-top:4px;font-size:10px;color:#8b9bb4}.search-results p{font-size:12px;text-align:center;margin:12px}.mock-badge{font-size:9px;letter-spacing:.5px;color:#8d7a49;background:#faf6e9;border:1px solid #f0e8cf;border-radius:4px;padding:3px 7px;white-space:nowrap}.icon-button{display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:#8391a8;position:relative;width:25px;height:30px}.icon-button>i:not(.el-icon){position:absolute;width:4px;height:4px;background:#d89c6b;top:4px;right:3px;border:1px solid white;border-radius:50%}.top-divider{height:25px;border-left:1px solid #e9edf4;margin:0 3px}.user-avatar{width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#849aaa;background:#eaf0ee;font-size:13px}.user-info b{font-size:11px;font-weight:500}.user-info small{display:block;font-size:9px;color:#a0adbf;margin-top:4px}.app-main{padding:31px 34px 28px;flex:1;max-width:1880px;width:100%;margin:auto}.app-footer{display:flex;align-items:center;justify-content:space-between;padding:16px 34px;border-top:1px solid #e9edf4;font-size:10px;color:#aab5c5}.app-footer :deep(.disclaimer){font-size:10px}@media(max-width:1280px){.sidebar{width:205px}.main-shell{margin-left:205px}.app-main{padding:26px 24px}.topbar{padding:0 24px}.global-search input{width:136px}}
+</style>

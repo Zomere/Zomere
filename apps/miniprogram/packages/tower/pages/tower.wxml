@@ -1,0 +1,136 @@
+<!-- M3 十四星塔 · 塔内场景：金色大厅 + 中央星链 + 14 星 + 纸卡详情 -->
+<view class="tower-page page-turn" style="{{safeStyle}}">
+  <scroll-view class="tower-pan" scroll-x bounces="{{false}}" scroll-left="{{panScrollLeft}}">
+    <view class="tower-film" style="width: {{panW}}px; height: {{panH}}px;">
+      <image class="tower-img" src="{{ui.towerJpg}}" mode="scaleToFill" />
+      <!-- 14 星沿中央螺旋星链（坐标为长卷百分比） -->
+      <view
+        wx:for="{{stars}}"
+        wx:key="id"
+        class="star-node {{item.state}} {{selected === index ? 'picked' : ''}}"
+        style="left: {{item.left}}%; top: {{item.top}}%; width: {{item.size}}px; height: {{item.size}}px;"
+        bindtap="tapStar"
+        data-index="{{index}}"
+      >
+        <image class="star-img" src="{{item.img}}" mode="aspectFit" />
+        <view class="star-halo" wx:if="{{item.state === 'lit'}}"></view>
+      </view>
+    </view>
+  </scroll-view>
+  <view class="tower-shade"></view>
+
+  <view class="back-btn" bindtap="goBack">‹ 镇上</view>
+  <!-- 塔内主题 BGM 开关 -->
+  <view class="back-btn bgm-btn {{bgmOff ? 'off' : ''}}" bindtap="toggleBgm">♪</view>
+  <!-- 星塔试炼（答题入口，常驻） -->
+  <view class="quiz-entry midterm-entry" bindtap="openMidterm">
+    <image class="quiz-entry-btn" src="{{ui.quizBtn}}" mode="aspectFill" style="height:{{imgH.entrybtn}}px" bindload="onImgFix" data-sel=".quiz-entry-btn" data-key="entrybtn" />
+    <text class="quiz-entry-text">✦ 学期考核</text>
+  </view>
+  <view class="quiz-entry quiz-main" bindtap="openMainQuiz">
+    <image class="quiz-entry-btn" src="{{ui.quizBtn}}" mode="aspectFill" style="height:{{imgH.entrybtn}}px" bindload="onImgFix" data-sel=".quiz-entry-btn" data-key="entrybtn" />
+    <text class="quiz-entry-text">✦ 星塔试炼</text>
+  </view>
+
+  <!-- 塔名牌 -->
+  <view class="tower-head">
+    <text class="en">✦ THE FOURTEEN STARS ✦</text>
+    <text class="cn">十四星塔 · 塔内</text>
+  </view>
+
+  <!-- 底部进度 -->
+  <view class="tower-foot">
+    <view class="track star-track"><view style="width: {{litPercent}}%"></view></view>
+    <text class="foot-note">已完成整星试炼 {{litCount}} / 14 · 点一颗星，看看它的故事</text>
+  </view>
+
+  <!-- 星之档案（手帐纸卡弹层） -->
+  <view class="star-mask" wx:if="{{sel}}" bindtap="closeCard">
+    <view class="star-card ornate-paper" catchtap="noop">
+      <view class="frame-overlay paper"></view>
+      <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+      <view class="card-head">
+        <image class="card-img" src="{{sel.img}}" mode="aspectFit" />
+        <view class="card-title">
+          <text class="card-num">{{sel.num}}</text>
+          <text class="card-name">{{sel.name}}</text>
+          <text class="card-state {{sel.stateClass}}">{{sel.stateLabel}}</text>
+        </view>
+      </view>
+      <view class="card-row"><text class="row-key">象征</text><text class="row-val">{{sel.symbol}}</text></view>
+      <view class="card-row"><text class="row-key">同行者</text><text class="row-val">{{sel.guardian}}</text></view>
+      <view class="card-desc">{{sel.desc}}</view>
+      <view class="card-rule">点亮条件：完成对应课程关卡（知识 + 行动，双证据齐备）。</view>
+      <!-- 本星试炼：每题仅一次作答机会（客户口径：暂不允许重答）；答完即完成 -->
+      <view class="card-quiz {{sel.quizSolved ? 'done' : ''}}" wx:if="{{sel.quizSolved}}" bindtap="noop">✓ 本星试炼已完成（答对 {{sel.quizCorrectN}} / {{sel.quizAnswered}}）</view>
+      <view class="card-quiz" wx:else bindtap="openStarQuiz">{{sel.quizAnswered ? '✦ 继续本星试炼（已答 ' + sel.quizAnswered + ' 题）→' : '✦ 进入本星试炼 →'}}</view>
+      <view class="ornate-btn secondary card-close" bindtap="closeCard">收 起</view>
+    </view>
+  </view>
+
+  <!-- ═══ 星塔试炼（答题弹层） ═══ -->
+  <view class="quiz-mask" wx:if="{{quizOpen}}" bindtap="closeQuiz">
+    <view class="quiz-card" catchtap="noop">
+      <image class="quiz-panel" src="{{ui.quizPanel}}" mode="aspectFill" />
+      <view class="quiz-plate-wrap">
+        <image class="quiz-plate" src="{{ui.quizPlate}}" mode="aspectFill" style="height:{{imgH.plate}}px" bindload="onImgFix" data-sel=".quiz-plate" data-key="plate" />
+        <text class="quiz-plate-text">✦ 星塔试炼 ✦</text>
+      </view>
+
+      <!-- 载入中 -->
+      <scroll-view class="quiz-body" scroll-y enhanced show-scrollbar="{{true}}" wx:if="{{quizLoading}}">
+        <text class="quiz-note">正在打开题库…</text>
+      </scroll-view>
+
+      <!-- 题库未开放：老师导入题目并开放后即可作答 -->
+      <scroll-view class="quiz-body" scroll-y enhanced show-scrollbar="{{true}}" wx:elif="{{!quizOpenFlag && !quizAlreadySolved}}">
+        <text class="quiz-note-title">题目录入中</text>
+        <text class="quiz-note">老师把题目导入题库、开放答题之后，就可以在这里作答了。</text>
+        <text class="quiz-note sub">本星全部题目作答完成，塔的守望者知远的羁绊就会加深。每题仅一次作答机会，请认真作答。</text>
+      </scroll-view>
+
+      <!-- 该星已全部作答：锁定（客户口径：暂不允许重答） -->
+      <scroll-view class="quiz-body" scroll-y enhanced show-scrollbar="{{true}}" wx:elif="{{quizAlreadySolved}}">
+        <text class="quiz-note-title">✓ 本星试炼已完成</text>
+        <text class="quiz-note">这一颗星的答案已经收进塔里了。按需求约定暂时不支持重答，去完成下一颗星的试炼吧。</text>
+      </scroll-view>
+
+      <!-- 逐题作答（长题干/多选项时在纸卡内滚动，不再溢出） -->
+      <scroll-view class="quiz-body" scroll-y enhanced show-scrollbar="{{true}}" wx:elif="{{!quizDone}}">
+        <text class="quiz-q-meta">第 {{quizIndex + 1 + (quizAnsweredN || 0)}} / {{quizAnsweredN + quizTotal}} 题 · {{quizItem.starName}}{{quizTerm ? ' · 本星试炼' : ' · 试炼漫游'}}</text>
+        <text class="quiz-q">{{quizItem.question}}</text>
+        <view
+          wx:for="{{quizItem.options}}"
+          wx:key="index"
+          class="quiz-opt {{quizItem.answered && index === quizItem.answer ? 'right' : ''}} {{quizItem.answered && index === quizItem.picked && !quizItem.right ? 'wrong' : ''}}"
+          bindtap="pickOption"
+          data-index="{{index}}"
+        >
+          <text class="quiz-opt-key">{{quizKeys[index]}}</text>
+          <text class="quiz-opt-text">{{item}}</text>
+          <text class="quiz-opt-mark" wx:if="{{quizItem.answered && index === quizItem.answer}}">✓</text>
+          <text class="quiz-opt-mark bad" wx:if="{{quizItem.answered && index === quizItem.picked && !quizItem.right}}">✕</text>
+        </view>
+        <text class="quiz-explain" wx:if="{{quizItem.judging}}">判定中…</text>
+        <text class="quiz-explain" wx:if="{{quizItem.answered && !quizItem.judging}}">{{quizItem.explain}}</text>
+        <view class="quiz-go {{quizItem.answered ? '' : 'mute'}}" bindtap="{{quizItem.answered ? 'quizNext' : 'noop'}}">
+          {{quizIndex + 1 < quizTotal ? '下一题 →' : '收卷 →'}}
+        </view>
+      </scroll-view>
+
+      <!-- 结果页 -->
+      <scroll-view class="quiz-body" scroll-y enhanced show-scrollbar="{{true}}" wx:else>
+        <text class="quiz-note-title">{{quizResult.passed ? '✓ 本星试炼完成' : '本轮作答记录'}}</text>
+        <text class="quiz-score">{{quizResult.correct}} / {{quizResult.total}}</text>
+        <view class="track quiz-score-track"><view style="width: {{quizResult.percent}}%"></view></view>
+        <text class="quiz-note" wx:if="{{quizBonus}}">{{quizBonus}}</text>
+        <text class="quiz-note sub">按需求约定，每题仅有一次作答机会，暂时不支持重答。</text>
+        <text class="quiz-note sub" wx:if="{{quizResult.solvedAll}}">已完成 {{quizResult.solvedAll}} / 14 颗星的试炼。</text>
+        <view class="quiz-go" bindtap="closeQuiz">回 到 塔 中</view>
+      </scroll-view>
+    </view>
+  </view>
+</view>

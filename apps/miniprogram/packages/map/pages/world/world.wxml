@@ -1,0 +1,529 @@
+<!-- 栖光镇 · World 壳：没有 tabBar、没有原生导航，一切都在场景里 -->
+<view class="world" style="{{safeStyle}}">
+
+  <!-- ══════════ 视图一：镇上地图（三屏连续长卷，像素级无接缝） ══════════ -->
+  <block wx:if="{{view === 'map'}}">
+    <view class="map-view {{night ? 'is-night' : ''}} anim-in">
+      <!-- 不用 enhanced：iOS 真机上 enhanced scroll-view + 内部绝对定位/毛玻璃曾出现整片空白的兼容问题 -->
+      <!-- bounces=false：iOS 回弹会把页面底色拉出来，读成「黑边」 -->
+      <scroll-view class="map-scroll" scroll-x bounces="{{false}}" bindscroll="onMapScroll" style="height: {{mapH}}px;" wx:if="{{screens.length}}">
+        <view class="map-film" style="width: {{filmW}}px; height: {{mapH}}px;">
+          <image
+            wx:for="{{screens}}"
+            wx:key="index"
+            class="map-slice"
+            src="{{night ? item.nightSrc : item.src}}"
+            mode="scaleToFill"
+            style="width: {{item.w}}px; height: {{mapH}}px;"
+            binderror="onSliceError"
+            data-src="{{item.src}}"
+          />
+          <!-- 建筑热区：整栋建筑的轮廓矩形都可点（点屋顶/墙面/门都进这个场景） -->
+          <view
+            wx:for="{{spots}}"
+            wx:key="id"
+            class="hotspot"
+            hover-class="hs-hover"
+            hover-stay-time="90"
+            style="left: {{item.left}}px; top: {{item.top}}px; width: {{item.bw}}px; height: {{item.bh}}px;"
+            bindtap="onHotspotTap"
+            data-id="{{item.id}}"
+            data-name="{{item.name}}"
+          >
+            <view class="hs-glow"></view>
+            <!-- 木牌：自己的点击态（点牌子才亮牌子），点击同样跳转 -->
+            <view
+              class="plaque {{item.enterable ? 'open' : ''}}"
+              hover-class="plaque-hover"
+              hover-stay-time="90"
+              catchtap="onPlaqueTap"
+              data-id="{{item.id}}"
+              data-name="{{item.name}}"
+              style="left: {{item.plaqLeft}}px; top: {{item.plaqTop}}px;"
+            >{{item.name}}</view>
+            <view class="arrow {{item.enterable ? '' : 'mute'}}" wx:if="{{item.enterable}}" style="left: {{item.plaqLeft}}px; top: {{item.plaqTop + 16}}px;">›</view>
+          </view>
+          <!-- 塔身 14 星：完成整星试炼后金色发光，未完成灰暗（大地图上也能看到试炼进度） -->
+          <view
+            wx:for="{{towerStars}}"
+            wx:key="index"
+            class="map-star {{item.lit ? 'lit' : ''}}"
+            style="left: {{item.left}}px; top: {{item.top}}px;"
+          ></view>
+        </view>
+      </scroll-view>
+
+      <view class="swipe-hint {{hintGone ? 'gone' : ''}}">
+        <text>← 左右滑动，逛一逛栖光镇 →</text>
+      </view>
+    </view>
+  </block>
+
+  <!-- ══════════ 视图二：主角手帐（UI V3 journey 手帐模板） ══════════ -->
+  <block wx:elif="{{view === 'journal'}}">
+    <view class="journal-view anim-in">
+      <image class="view-bg" src="{{ui.homeJpg}}" mode="aspectFill" />
+      <view class="view-bg-shade"></view>
+      <view class="back-btn" bindtap="switchView" data-view="map">‹ 镇上</view>
+
+      <scroll-view class="journal-scroll" scroll-y>
+        <view class="scene-tag j-tag"><text>✦ 主角之家 · 今日旅程</text><text class="sub">01 / 03</text></view>
+
+        <view class="notebook ornate-paper">
+          <view class="frame-overlay paper"></view>
+          <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+          <!-- 装订环 -->
+          <view class="binding">
+            <text wx:for="{{[0,1,2,3,4,5]}}" wx:key="*this">◎</text>
+          </view>
+
+          <view class="journal-heading">
+            <text class="script-num">JOURNEY 01</text>
+            <text class="title">旅程手札</text>
+            <text class="sub">愿望在远方，选择在眼前。</text>
+          </view>
+
+          <!-- 手帐页签 -->
+          <view class="book-tabs">
+            <view class="paper-tab {{journalTab === 'me' ? 'on' : ''}}" bindtap="setJournalTab" data-tab="me">我的旅程</view>
+            <view class="paper-tab {{journalTab === 'residents' ? 'on' : ''}}" bindtap="setJournalTab" data-tab="residents">镇上居民</view>
+            <view class="paper-tab {{journalTab === 'growth' ? 'on' : ''}}" bindtap="setJournalTab" data-tab="growth">成长记录</view>
+          </view>
+
+          <!-- 页一：我的旅程 -->
+          <block wx:if="{{journalTab === 'me'}}">
+            <view class="me-card">
+              <view class="me-portrait-ring">
+                <image class="me-portrait" src="{{heroAvatar || '/assets/heroes/hero_m01_avatar_travel_v3.jpg'}}" mode="aspectFill" />
+              </view>
+              <view class="me-info">
+                <text class="me-name">{{heroName}}</text>
+                <text class="me-sub">栖光镇的旅人 · 已完成整星试炼 {{litCount}} / 14</text>
+                <text class="me-no">{{heroNo}}</text>
+              </view>
+            </view>
+
+            <!-- 本周签到：绑定剧情完成状态（教师端 D2 口径，不单设签到入口） -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">本周签到</text></view>
+              <view class="sign-strip">
+                <view class="sign-week {{item.state}}" wx:for="{{signWeeks}}" wx:key="index">
+                  <text class="sw-no">{{item.week}}</text>
+                  <text class="sw-dot">{{item.state === 'done' ? '✓' : (item.state === 'open' ? '·' : '')}}</text>
+                </view>
+              </view>
+              <text class="sign-tip">{{signTip}}</text>
+            </view>
+
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">今天的一件小事</text></view>
+              <view class="task-items">
+                <view class="task-item" wx:for="{{tasks}}" wx:key="index" bindtap="goPlace" data-place="{{item.place}}">
+                  <view class="check-box {{item.done ? 'done' : ''}}"></view>
+                  <text class="task-text">{{item.name}}</text>
+                </view>
+              </view>
+            </view>
+
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">镜子里还有 11 个可能的你</text></view>
+              <scroll-view class="album-scroll" scroll-x>
+                <view class="album-row">
+                  <view class="album-cell {{player.id === item.id ? 'picked' : ''}}" wx:for="{{heroes}}" wx:key="id" bindtap="pickHero" data-id="{{item.id}}">
+                    <image class="album-face" src="{{ui.avatarPre}}{{item.id}}{{ui.avatarSuf}}" mode="aspectFill" />
+                    <text class="album-name">{{item.label}}</text>
+                  </view>
+                </view>
+              </scroll-view>
+            </view>
+
+            <view class="journal-bottom">
+              <view class="track"><view style="width: {{litPercent}}%"></view></view>
+              <text class="privacy-note">私密记录仅本人可见 · 课程提交需单独授权</text>
+              <view class="ornate-btn primary" bindtap="openStoryLine"><text>继续故事线 →</text></view>
+              <view class="ornate-btn secondary" bindtap="goTower"><text>前往十四星塔 →</text></view>
+            </view>
+          </block>
+
+          <!-- 页二：镇上居民（羁绊面板 · UI 定稿标题牌 + 四级徽章） -->
+          <block wx:elif="{{journalTab === 'residents'}}">
+            <view class="story-digest" wx:if="{{storyDigest.latestNote}}">
+              <text class="digest-note">{{storyDigest.latestNote}}</text>
+              <text class="digest-pose">小满 · {{storyDigest.xiaomanPose}}</text>
+            </view>
+            <view class="bond-plate-wrap">
+              <image class="bond-plate" src="{{ui.plate}}" mode="aspectFill" style="height:{{imgH.bondplate}}px" bindload="onImgFix" data-sel=".bond-plate" data-key="bondplate" />
+              <text class="bond-plate-text">羁绊手记</text>
+            </view>
+            <view class="resident-grid">
+              <view class="resident" wx:for="{{residents}}" wx:key="id" bindtap="openBond" data-id="{{item.id}}" data-place="{{item.place}}">
+                <view class="resident-top">
+                  <image class="resident-avatar" src="{{item.avatar}}" mode="aspectFill" />
+                  <image class="resident-badge" src="{{ui.badgePre}}{{item.badge}}{{ui.badgeSuf}}" mode="aspectFit" />
+                </view>
+                <text class="resident-name">{{item.name}}</text>
+                <text class="resident-role">{{item.role}} · {{item.lvName}}</text>
+                <view class="bond-row">
+                  <view class="track bond-track"><view style="width: {{item.percent}}%"></view></view>
+                  <text class="bond-num">{{item.bond}}</text>
+                </view>
+                <text class="bond-next" wx:if="{{item.toNext > 0}}">再积 {{item.toNext}} 点升「{{item.nextName}}」</text>
+                <text class="bond-next full" wx:else>已是最高羁绊 · 同行者</text>
+                <text class="resident-go" catchtap="goResident" data-place="{{item.place}}">去 TA 常在的地方 ›</text>
+              </view>
+            </view>
+            <text class="resident-tip">聊天、同行、答题都会积累羁绊 · 点名片看羁绊手记，点下方小字直接走去 TA 常在的地方</text>
+          </block>
+
+          <!-- 页三：成长记录（学习记录 · 老师作业 · 徽章 · 能力之星） -->
+          <block wx:else>
+            <!-- 平时分：仅个人展示，三部分构成与权重公开（校方确认 334，剧情 40%） -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">我的平时分</text></view>
+              <view class="score-card">
+                <view class="score-head">
+                  <text class="score-total">{{score.total}}</text>
+                  <view class="score-aside">
+                    <text class="score-label">当前平时分</text>
+                    <text class="score-weight">{{score.weightText}}</text>
+                  </view>
+                </view>
+                <view class="score-part" wx:for="{{score.parts}}" wx:key="key">
+                  <view class="sp-row">
+                    <text class="sp-name">{{item.label}}</text>
+                    <text class="sp-detail">{{item.detail}}</text>
+                    <text class="sp-got">{{item.got}}/{{item.w}}</text>
+                  </view>
+                  <view class="track sp-track"><view style="width: {{item.percent}}%"></view></view>
+                </view>
+                <text class="score-note">分数只给你自己和老师看。口径：{{score.weightText}}；作业待批改暂不计分，批改通过后计满分。</text>
+              </view>
+            </view>
+
+            <!-- 公告栏（S-B-05）：管理员与任课教师公告 -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">公告栏</text></view>
+              <view class="notice-list">
+                <view class="notice-item" wx:for="{{notices}}" wx:key="title">
+                  <view class="notice-title">· {{item.title}}</view>
+                  <view class="notice-body">{{item.body}}</view>
+                  <view class="notice-body">—— {{item.from}} · {{item.date}}</view>
+                </view>
+              </view>
+            </view>
+
+            <!-- 学习进度概览（S-K-02）：仅本人数据 -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">学习进度概览</text></view>
+              <view class="prog-card">
+                <view class="prog-row" wx:for="{{[progress.story, progress.quiz, progress.hw]}}" wx:key="index">
+                  <text class="prog-name">{{['主线剧情','星塔试炼','行动工坊作业'][index]}}</text>
+                  <view class="track prog-track"><view style="width: {{item.percent}}%"></view></view>
+                  <text class="prog-num">{{item.done}}/{{item.total}}</text>
+                </view>
+              </view>
+            </view>
+
+            <!-- 老师的作业：老师发布 → 学生提交 → 老师人工审核（个人呈现，不做班级统计） -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">老师的作业</text></view>
+              <view class="hw-card {{item.review === 'approved' ? 'ok' : ''}}" wx:for="{{assignments}}" wx:key="id">
+                <view class="hw-head">
+                  <text class="hw-title">{{item.title}}</text>
+                  <text class="hw-review {{item.review}}">{{item.reviewLabel}}</text>
+                </view>
+                <text class="hw-desc">{{item.desc}}</text>
+                <view class="hw-meta">
+                  <text class="hw-due">截止 · {{item.due}}</text>
+                  <text class="hw-term" wx:if="{{item.term}}">关联能力星 {{item.term}}</text>
+                </view>
+                <view class="hw-mine" wx:if="{{item.submitted}}">
+                  <image class="hw-shot" wx:if="{{item.image}}" src="{{item.image}}" mode="aspectFill" bindtap="previewShot" data-src="{{item.image}}" />
+                  <text class="hw-mine-text" wx:if="{{item.myText}}">我的提交：{{item.myText}}</text>
+                  <text class="hw-mine-text" wx:elif="{{item.image}}">已提交一张照片作业</text>
+                  <text class="hw-mine-text" wx:if="{{item.review === 'approved' && item.score != null}}">老师评分：{{item.score}} 分</text>
+                  <view class="hw-resubmit" wx:if="{{item.review === 'rejected'}}" bindtap="submitHw" data-id="{{item.id}}" data-edit="1">修改再交</view>
+                </view>
+                <block wx:else>
+                  <view class="hw-submit {{item.submitted && item.review !== 'rejected' ? 'mute' : ''}}" bindtap="submitHw" data-id="{{item.id}}">写下我的回答</view>
+                  <!-- 图片类作业（教师端 F10）：拍照 / 相册提交 -->
+                  <view class="hw-photo" bindtap="submitHwPhoto" data-id="{{item.id}}">📷 拍一张 / 从相册选</view>
+                </block>
+              </view>
+              <text class="paper-caption">作业只呈现给你自己和老师；班级全员不做横向统计。</text>
+            </view>
+
+            <!-- 我的学习记录：答题日记（个人计分呈现） -->
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">我的学习记录</text></view>
+              <view class="learn-summary">
+                <text class="learn-num">{{quizSolved}} / 14</text>
+                <text class="learn-cap">试炼完成 · 答对锁定不重置</text>
+              </view>
+              <view class="learn-item {{item.correct ? '' : 'miss'}}" wx:for="{{learnLog}}" wx:key="index">
+                <text class="learn-time">{{item.timeText}}</text>
+                <text class="learn-text">{{item.text}}</text>
+              </view>
+              <text class="learn-empty" wx:if="{{!learnLog.length}}">还没有答题记录 · 去十四星塔点开一颗星，进入本星试炼</text>
+
+              <!-- NPC 对话里的情境一问（当周有效，过期不补答） -->
+              <view class="nq-list" wx:if="{{npcQuizList.length}}">
+                <text class="nq-list-title">对话里的情境一问</text>
+                <view class="nq-row" wx:for="{{npcQuizList}}" wx:key="id">
+                  <text class="nq-row-who">{{item.npcName}} · {{item.topic}}</text>
+                  <text class="nq-row-st {{item.answered ? 'done' : (item.overdue ? 'over' : 'wait')}}">
+                    {{item.answered ? (item.correct ? '答对' : '已答·待讲评') : (item.overdue ? '已过期未答' : '本周内可答')}}
+                  </text>
+                </view>
+              </view>
+            </view>
+
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">成长徽章 · 四级</text></view>
+              <view class="badge-grid">
+                <view class="badge-cell" wx:for="{{badges}}" wx:key="n">
+                  <image class="badge {{item.unlocked ? '' : 'locked'}}" src="{{ui.badgePre}}{{item.n}}{{ui.badgeSuf}}" mode="aspectFit" />
+                  <text class="badge-cap">{{item.unlocked ? '已获得' : '未解锁'}}</text>
+                </view>
+              </view>
+            </view>
+
+            <view class="journal-section">
+              <view class="section-title"><text class="little-star">✦</text><text class="st-text">能力之星</text></view>
+              <text class="paper-caption">已完成整星试炼 {{litCount}} / 14 颗，塔身会随着你的每一步亮起来。</text>
+              <view class="track star-progress"><view style="width: {{litPercent}}%"></view></view>
+            </view>
+
+            <view class="journal-bottom">
+              <view class="ornate-btn primary" bindtap="openStoryLine"><text>继续故事线 →</text></view>
+              <view class="ornate-btn secondary" bindtap="goTower"><text>进入十四星塔 →</text></view>
+            </view>
+          </block>
+        </view>
+        <view class="journal-space"></view>
+      </scroll-view>
+    </view>
+  </block>
+
+  <!-- ══════════ 视图三：星光回响墙 ══════════ -->
+  <block wx:elif="{{view === 'wall'}}">
+    <view class="wall-view anim-in">
+      <image class="view-bg" src="{{ui.echoJpg}}" mode="aspectFill" />
+      <view class="view-bg-shade"></view>
+      <view class="back-btn" bindtap="switchView" data-view="map">‹ 镇上</view>
+
+      <scroll-view class="wall-scroll" scroll-y>
+        <view class="scene-tag j-tag"><text>✦ 星光回响墙</text><text class="sub">02 / 03</text></view>
+        <view class="wall-title-wrap">
+          <text class="wall-title">星光回响墙</text>
+          <text class="wall-sub">镇上的人把想说的话，留在了这面墙上</text>
+        </view>
+
+        <!-- 赠言：钉在墙上的小纸条 -->
+        <view class="note-wall">
+          <view class="note" wx:for="{{quotes}}" wx:key="index" style="transform: rotate({{(index % 3 - 1) * 1.6}}deg)">
+            <image class="note-pin" src="{{ui.ring}}" mode="aspectFit" />
+            <view class="note-who">
+              <image class="note-avatar" src="{{item.avatar}}" mode="aspectFill" wx:if="{{item.avatar}}" />
+              <text>{{item.who}}</text>
+            </view>
+            <view class="note-say">{{item.say}}</view>
+          </view>
+        </view>
+
+        <!-- 来信：七张明信片 -->
+        <view class="wall-section-title">居民来信（{{letters.length}} 封）</view>
+        <view class="postcards">
+          <view class="postcard" wx:for="{{letters}}" wx:key="id" style="transform: rotate({{(index % 2 ? 1 : -1) * 1.2}}deg)" bindtap="openLetter" data-index="{{index}}">
+            <image class="postcard-bg" src="{{ui.postcard}}" mode="aspectFill" />
+            <view class="postcard-body">
+              <image class="postcard-avatar" src="{{item.avatar}}" mode="aspectFill" />
+              <view class="postcard-name">{{item.label}}</view>
+              <image class="postcard-seal" src="{{ui.seal}}" mode="aspectFit" />
+            </view>
+          </view>
+        </view>
+        <view class="wall-bottom-space"></view>
+      </scroll-view>
+    </view>
+  </block>
+
+  <!-- ══════════ 视图四：故事线（全部已写剧本的总入口） ══════════ -->
+  <block wx:else>
+    <view class="story-view anim-in">
+      <image class="view-bg" src="{{ui.scrollNight2}}" mode="aspectFill" />
+      <view class="view-bg-shade"></view>
+
+      <scroll-view class="story-scroll" scroll-y>
+        <view class="scene-tag j-tag"><text>✦ 故事线</text><text class="sub">03 / 03</text></view>
+        <view class="story-head">
+          <text class="story-title">一年之约 · 故事线</text>
+          <text class="story-sub">已走过 {{storyDone}} / {{storyTotal}} 段 · 点开就能继续</text>
+        </view>
+
+        <view class="story-list">
+          <view
+            class="story-row {{item.state}}"
+            wx:for="{{storyLine}}"
+            wx:key="id"
+            bindtap="goStoryEvent"
+            data-event="{{item.id}}"
+            data-state="{{item.state}}"
+          >
+            <view class="story-node">
+              <text wx:if="{{item.state === 'done'}}">✦</text>
+              <text wx:elif="{{item.state === 'open'}}">◇</text>
+              <text wx:else>·</text>
+            </view>
+            <view class="story-body">
+              <view class="story-name">{{item.title}}</view>
+              <view class="story-meta">{{item.week}}{{item.place ? ' · ' + item.place : ''}}</view>
+              <view class="story-state">{{item.stateLabel}}</view>
+            </view>
+          </view>
+        </view>
+        <view class="wall-bottom-space"></view>
+      </scroll-view>
+    </view>
+  </block>
+
+  <!-- ══════════ 信纸展开层（回响墙） ══════════ -->
+  <view class="letter-mask" wx:if="{{openLetter}}" bindtap="closeLetter">
+    <view class="letter-sheet ornate-paper" catchtap="">
+      <view class="frame-overlay paper"></view>
+          <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+      <view class="sheet-head">
+        <image class="sheet-avatar" src="{{openLetter.avatar}}" mode="aspectFill" />
+        <view class="sheet-title">{{openLetter.label}}</view>
+        <image class="sheet-seal" src="{{ui.seal}}" mode="aspectFit" />
+      </view>
+      <scroll-view class="sheet-body" scroll-y>
+        <text class="sheet-text">{{openLetter.text}}</text>
+      </scroll-view>
+      <view class="ornate-btn secondary sheet-close" bindtap="closeLetter">收好信纸</view>
+    </view>
+  </view>
+
+  <!-- ══════════ 全局氛围层：萤火 + 暗角 ══════════ -->
+  <view class="fx-fireflies">
+    <view class="ff" wx:for="{{[0,1,2,3,4,5,6,7]}}" wx:key="*this"></view>
+  </view>
+  <view class="fx-vignette"></view>
+
+  <!-- ══════════ 顶部 HUD（游戏内，非导航栏） ══════════ -->
+  <view class="hud-top">
+    <view class="hud-player">
+      <image class="hud-face" src="{{heroAvatar || '/assets/heroes/hero_m01_avatar_travel_v3.jpg'}}" mode="aspectFill" />
+      <view class="hud-player-info">
+        <view class="hud-player-name">{{heroName}}</view>
+        <view class="hud-player-sub">{{heroNo}} · 羁绊与故事正在书写</view>
+      </view>
+    </view>
+    <view class="hud-cluster">
+    <view class="hud-right" wx:if="{{view === 'map'}}">
+      <text class="hud-star">✦ {{litCount}}/14</text>
+      <!-- 跳转诊断入口：点 ⚠ 查看最近跳转失败记录（真机定位用） -->
+      <view class="daynight-pill" catchtap="showNavDiag">⚠</view>
+      <view class="daynight-pill" bindtap="toggleDayNight">{{night ? '☾' : '☀'}}</view>
+    </view>
+    <view class="hud-right" wx:elif="{{view === 'story'}}" bindtap="goStoryLineHome">
+      <text class="hud-star">✦ {{litCount}}/14</text>
+      <view class="daynight-pill">‹</view>
+    </view>
+    <view class="hud-right" wx:else>
+      <text class="hud-star">✦ {{litCount}}/14</text>
+    </view>
+    <view class="music-pill {{bgmOff ? 'off' : ''}}" bindtap="toggleBgm">
+      <text class="music-note">♪</text>
+    </view>
+    </view>
+  </view>
+
+  <!-- ══════════ 悬浮菜单按钮（替代底部 dock：主界面不再压深蓝横杠，还长卷于画境） ══════════ -->
+  <view class="menu-fab" bindtap="toggleMenu">
+    <view class="menu-fab-disc"><text class="menu-fab-ico">☰</text></view>
+    <text class="menu-fab-label">菜单</text>
+  </view>
+
+  <!-- 菜单弹层（手帐纸材质） -->
+  <view class="menu-mask" wx:if="{{menuPop}}" bindtap="toggleMenu">
+    <view class="menu-sheet ornate-paper" catchtap="noop">
+      <view class="frame-overlay paper"></view>
+          <image class="deco-corner tl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner tr" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner bl" src="{{ui.corner}}" mode="aspectFit" />
+          <image class="deco-corner br" src="{{ui.corner}}" mode="aspectFit" />
+      <image class="deco-corner-tl" src="{{ui.corner}}" mode="aspectFit" />
+      <view class="menu-head">
+        <text class="menu-title">旅程菜单</text>
+        <view class="menu-close" bindtap="toggleMenu">✕</view>
+      </view>
+
+      <view class="menu-item {{view === 'journal' ? 'on' : ''}}" bindtap="goMenu" data-view="journal">
+        <image class="menu-ico" src="{{heroAvatar || '/assets/heroes/hero_m01_avatar_travel_v3.jpg'}}" mode="aspectFill" />
+        <view class="menu-txt">
+          <text class="menu-name">成长手帐</text>
+          <text class="menu-sub">今日旅程 · 镇上居民 · 成长记录</text>
+        </view>
+        <view class="state-pill complete" wx:if="{{view === 'journal'}}">当前</view>
+      </view>
+
+      <view class="menu-item {{view === 'map' ? 'on' : ''}}" bindtap="goMenu" data-view="map">
+        <image class="menu-ico" src="{{ui.scrollDay2}}" mode="aspectFill" />
+        <view class="menu-txt">
+          <text class="menu-name">栖光镇</text>
+          <text class="menu-sub">回到小镇长卷，逛一逛</text>
+        </view>
+        <view class="state-pill complete" wx:if="{{view === 'map'}}">当前</view>
+      </view>
+
+      <view class="menu-item {{view === 'wall' ? 'on' : ''}}" bindtap="goMenu" data-view="wall">
+        <image class="menu-ico" src="{{ui.lantern}}" mode="aspectFit" />
+        <view class="menu-txt">
+          <text class="menu-name">星光回响墙</text>
+          <text class="menu-sub">镇民的赠言与来信</text>
+        </view>
+        <view class="state-pill complete" wx:if="{{view === 'wall'}}">当前</view>
+      </view>
+
+      <view class="menu-item {{view === 'story' ? 'on' : ''}}" bindtap="goMenu" data-view="story">
+        <image class="menu-ico" src="{{ui.avatarM01}}" mode="aspectFill" />
+        <view class="menu-txt">
+          <text class="menu-name">故事线</text>
+          <text class="menu-sub">{{storyDone}} / {{storyTotal}} 段已走过 · 继续旅程</text>
+        </view>
+        <view class="state-pill complete" wx:if="{{view === 'story'}}">当前</view>
+      </view>
+
+      <!-- 账号：换一位主角（回归启程页，本机进度全部保留） -->
+      <view class="menu-item" bindtap="switchHero">
+        <image class="menu-ico" src="{{heroAvatar}}" mode="aspectFill" />
+        <view class="menu-txt">
+          <text class="menu-name">换一位主角</text>
+          <text class="menu-sub">回到启程页重新选，旅程进度不会丢</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 节气手记卡 · 当天首次进入自动弹出（一天一次）；卡片满幅展示，按钮浮在卡面下缘，点卡片可放大 -->
+  <view class="term-mask" wx:if="{{termPop}}">
+    <view class="term-panel">
+      <view class="term-stage">
+        <!-- 远程成品卡（后端渲染器合成的新版卡面）就绪时优展示；未就绪回退 Canvas 本地绘制 -->
+        <image wx:if="{{termRemoteUrl}}" class="term-canvas" src="{{termRemoteUrl}}" mode="aspectFill" bindtap="previewRemoteCard" binderror="onRemoteCardError" />
+        <canvas wx:else type="2d" id="termCardPop" class="term-canvas" bindtap="previewTermCard"></canvas>
+        <view class="term-float">
+          <view class="term-btn ghost" catchtap="closeTermPop">收下</view>
+          <view class="term-btn solid" catchtap="saveTermCard">存入相册</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
